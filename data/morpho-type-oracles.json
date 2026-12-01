@@ -2151,6 +2151,13 @@
         "collateralAssetDecimals": 6
       },
       {
+        "oracle": "0xB962ecE4655CC4d9c8FC564C02F91154e0832d72",
+        "loanAsset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "collateralAsset": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "loanAssetDecimals": 6,
+        "collateralAssetDecimals": 8
+      },
+      {
         "oracle": "0xDCc04fFaCD7B49035cCdBbbA59a5f955944129DB",
         "loanAsset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
         "collateralAsset": "0x8236a87084f8b84306f72007f36f2618a5634494",
