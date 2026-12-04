@@ -31,6 +31,7 @@ import {
   LENDER_BRAND_NAMES,
   lenderBrandKey,
 } from "@1delta/margin-fetcher-sol";
+import { createSvmRpc } from "@1delta/svm-kit";
 import { writeTextIfChanged } from "./io.js";
 import { readJsonFile } from "./fetch/utils/index.js";
 import { sortRecord } from "./utils.js";
@@ -84,9 +85,13 @@ async function main() {
     .filter(Boolean);
   const tokenList = await fetchTokenList();
 
-  // no `rpc`: margin-fetcher-sol's default pool (the measured public roster)
+  // `rpc` is required, not optional: without it Jupiter Lend serves only the
+  // vaults its API lists and skips the on-chain enumeration that finds the
+  // smart (DEX-leg) and unlisted vaults, so those keys went unlabelled.
+  // createSvmRpc() with no endpoints is the measured public roster.
   const bundles = await getLenderPublicDataAll("solana", families, {
     tokenList,
+    rpc: createSvmRpc(),
   });
   const keys = Object.keys(bundles);
   if (keys.length === 0) {
@@ -123,13 +128,28 @@ async function main() {
       data: bundle.data,
       params: bundle.params,
     });
+    // a Jupiter Lend smart side is a DEX position, which describeBasket names
+    // by the DEX address prefix ("DQfk… / USDC"); name it by its pair instead
+    let basketName = basket.name;
+    const symbolOf: Record<string, string> = {};
+    for (const row of Object.values(bundle.data) as any[])
+      if (row.asset?.symbol) symbolOf[row.underlying] = row.asset.symbol;
+    for (const side of [bundle.params?.vault?.collateral, bundle.params?.vault?.loan]) {
+      if (!side?.dex) continue;
+      const syms = (side.assets ?? []).map((a: any) => symbolOf[a.underlying]);
+      if (syms.length && syms.every(Boolean))
+        basketName = basketName.replace(
+          new RegExp(`${side.dex.slice(0, 4)}…\\S*`),
+          syms.join("-"),
+        );
+    }
     const brand =
       LENDER_BRAND_NAMES[lenderBrandKey(key) as Lender] ?? basket.brandName;
     // a basket named after its brand (Zodial's one group) must not read "Zodial Zodial"
-    names[key] = basket.name.startsWith(brand)
-      ? basket.name
-      : `${brand} ${basket.name}`.trim();
-    shortNames[key] = basket.name;
+    names[key] = basketName.startsWith(brand)
+      ? basketName
+      : `${brand} ${basketName}`.trim();
+    shortNames[key] = basketName;
     protocols[key] = brand;
   }
 
