@@ -6,7 +6,7 @@ decided by THIS repo's data:
 
 | path | chains | name source | curator-name source |
 |------|--------|-------------|---------------------|
-| **Morpho API** (`blue-api.morpho.org`) | chains the API indexes (Ethereum, Base, Arbitrum, …) | API `vaults.name` | API `state.curators[].name` — authoritative, per vault |
+| **Morpho Read API** (`api.morpho.org`; roster = `data/morpho-factory-vaults.json` + the API's listed vaults) | chains the Read API indexes (Ethereum, Base, Arbitrum, …) | on-chain `name()` | `/v0/curators`, joined on the vault's `curator()` then `owner()` |
 | **On-chain registry** (`data/morpho-type-vaults.json`) | chains the API does NOT index (Robinhood 4663, Flare, Celo, Sei, Lisk, Soneium, TAC, Hemi, Kaia, Plume, …) | on-chain `name()`, falling back to the entry's `name` | the entry's `curatorName`, filled by `update:vault-curators` (below) |
 
 **The routing rule is "registry entries exist ⇒ on-chain path".** Never add an
@@ -18,10 +18,12 @@ registry does not exist for consumers at all.
 Verify a chain's API coverage before deciding where it belongs:
 
 ```bash
-curl -s https://blue-api.morpho.org/graphql -H 'Content-Type: application/json' \
-  -d '{"query":"query { vaults(first: 5, where: { chainId_in: [<CHAIN>] }) { items { address } } }"}'
-# empty items ⇒ no API coverage ⇒ registry chain
+curl -s 'https://api.morpho.org/v0/blue/markets?chain_id=<CHAIN>&limit=5'
+# empty data ⇒ no Read API coverage ⇒ registry chain
 ```
+
+(blue-api GraphQL, the API path's source until 2026-12, is removed on
+2027-01-31; see lending-sdks `docs/lending/MORPHO_READ_API_MIGRATION.md`.)
 
 ## 1. How vault entries (and their names) get into the registry
 

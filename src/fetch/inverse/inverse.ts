@@ -97,6 +97,28 @@ const CONTROLLER_ABI = [
   },
 ] as any;
 
+// ALE.markets(market) → (buySellToken, collateral, helper, useProxy). The
+// `buySellToken` is the one token besides the collateral the ALE accepts as
+// loop margin (DOLA on every helper market that converts DOLA, the helper's
+// own input on the 4626 / Yearn ones), so the worker's pay-asset rule reads it
+// off the row instead of guessing per market shape.
+const ALE_ABI = [
+  {
+    type: "function",
+    name: "markets",
+    stateMutability: "view",
+    inputs: [{ name: "", type: "address" }],
+    outputs: [
+      { name: "buySellToken", type: "address" },
+      { name: "collateral", type: "address" },
+      { name: "helper", type: "address" },
+      { name: "useProxy", type: "bool" },
+    ],
+  },
+] as any;
+
+const ZERO_ADDRESS = "0x0000000000000000000000000000000000000000";
+
 function readConfig(): InverseConfig {
   try {
     return JSON.parse(readFileSync(CONFIG_FILE, "utf8"));
@@ -182,6 +204,31 @@ async function fetchChain(
     allowFailure: true,
   })) as any[];
 
+  // Fail open: a failed read (or no ALE in the config) omits the field, and a
+  // market the ALE does not register has none.
+  const aleAddr = (cfg as any).ale as string | undefined;
+  const aleRows = aleAddr
+    ? ((await multicallRetryUniversal({
+        chain: chainId,
+        calls: candidates.map((m: any) => ({
+          address: aleAddr,
+          name: "markets",
+          args: [m.address],
+        })),
+        abi: ALE_ABI,
+        allowFailure: true,
+      }).catch(() => [])) as any[])
+    : [];
+  const aleBuySellToken = (i: number): string | undefined => {
+    const row = aleRows[i];
+    const t = Array.isArray(row) ? row[0] : row?.buySellToken;
+    return typeof t === "string" &&
+      /^0x[0-9a-fA-F]{40}$/.test(t) &&
+      t.toLowerCase() !== ZERO_ADDRESS
+      ? t.toLowerCase()
+      : undefined;
+  };
+
   const markets: any[] = [];
   candidates.forEach((m: any, i: number) => {
     const base = i * MARKET_READS.length;
@@ -231,6 +278,7 @@ async function fetchChain(
           ? r.borrowPaused
           : m.borrowPaused === true,
       name: m.name,
+      ...(aleBuySellToken(i) ? { aleBuySellToken: aleBuySellToken(i) } : {}),
       ...(m.isPendle
         ? {
             collateralExpiry: ptExpiry(m),

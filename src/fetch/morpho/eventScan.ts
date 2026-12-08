@@ -33,6 +33,11 @@ const MAX_LOG_CALLS = Number(process.env.EVENT_SCAN_MAX_CALLS) || 600;
 // accepts far larger ranges (Pharos: 500 blocks on rpc.pharos.xyz vs 10k on the
 // originstake fallback), turning a 15k-call scan into a ~750-call one.
 const MAX_RPCS_TO_PROBE = Number(process.env.EVENT_SCAN_MAX_RPCS) || 4;
+// An incremental scan probes further down the list: its probes are single
+// tries and it stops at the first RPC that covers the range, while the RPC that
+// can serve it is often not among the first four (Polygon: publicnode is 6th
+// behind a dead polygon-rpc.com, a 100-block drpc and a 521, 2026-12-08).
+const MAX_RPCS_TO_PROBE_INCREMENTAL = 8;
 // Small delay before each getLogs call. Public RPCs that accept a wide block
 // range (e.g. Pharos' originstake fallback) trip their own circuit breaker when
 // hammered with hundreds of back-to-back calls; a light pace avoids that while
@@ -112,22 +117,51 @@ const SPAN_CANDIDATES = [
   50_000n,
   10_000n,
 ];
+// An incremental scan (`fromBlock` given) covers days, not years, so an RPC
+// that caps `eth_getLogs` at a few thousand blocks still finishes it in a few
+// dozen calls. A full-history scan at these spans would not, which is why they
+// are offered only then.
+const INCREMENTAL_SPAN_CANDIDATES = [...SPAN_CANDIDATES, 5_000n, 2_000n, 1_000n];
 
-/** Largest candidate span `client` accepts for a getLogs call (probed at head). */
+/**
+ * Largest candidate span `client` accepts for a getLogs call. A full scan
+ * probes at head. An incremental scan probes at its START block instead: a
+ * node that serves recent logs only (publicnode answers "Archive requests
+ * require a personal token" a day back on Unichain) passes a head probe and
+ * then fails every chunk. It also tries each span once, no retries, so a slow
+ * RPC is skipped rather than waited on.
+ */
 async function probeSpan(
   client: any,
   address: string,
   event: AbiEvent,
   latest: bigint,
   state: { calls: number },
+  spans: readonly bigint[],
+  fromBlock?: bigint,
 ): Promise<bigint | null> {
-  for (const span of SPAN_CANDIDATES) {
-    const from = latest > span ? latest - span : 0n;
+  // An incremental scan needs no span wider than its own range, and asking
+  // for one only costs time (a 5M-block probe can run into a timeout).
+  const need = fromBlock !== undefined ? latest - fromBlock : undefined;
+  const candidates =
+    need === undefined
+      ? spans
+      : [need > 0n ? need : 1n, ...spans.filter((s) => s < need)];
+  for (const span of candidates) {
+    let from: bigint;
+    let to: bigint;
+    if (fromBlock === undefined) {
+      from = latest > span ? latest - span : 0n;
+      to = latest;
+    } else {
+      from = fromBlock;
+      to = fromBlock + span > latest ? latest : fromBlock + span;
+    }
+    const call = () =>
+      client.getLogs({ address, event, fromBlock: from, toBlock: to });
     try {
       state.calls++;
-      await withRetry(() =>
-        client.getLogs({ address, event, fromBlock: from, toBlock: latest }),
-      );
+      await (fromBlock === undefined ? withRetry(call) : call());
       return span;
     } catch {
       // range rejected (or too many results) — try a smaller span
@@ -150,6 +184,8 @@ async function pickWidestRpc(
   address: string,
   event: AbiEvent,
   state: { calls: number },
+  spans: readonly bigint[],
+  fromBlock?: bigint,
 ): Promise<{ client: any; latest: bigint; span: bigint }> {
   let best: { client: any; latest: bigint; span: bigint } | null = null;
   let lastErr: unknown;
@@ -163,14 +199,24 @@ async function pickWidestRpc(
     try {
       const client = getEvmClientWithCustomRpcsUniversal({ chain: chainId, rpcs } as any);
       const latest = await withRetry<bigint>(() => client.getBlockNumber());
-      const span = await probeSpan(client, address, event, latest, state);
+      const span = await probeSpan(
+        client,
+        address,
+        event,
+        latest,
+        state,
+        spans,
+        fromBlock,
+      );
       if (span != null) return { client, latest, span };
     } catch (err) {
       lastErr = err; // fall through to the configured RPCs
     }
   }
 
-  for (let rpcId = 0; rpcId < MAX_RPCS_TO_PROBE; rpcId++) {
+  const maxRpcs =
+    fromBlock === undefined ? MAX_RPCS_TO_PROBE : MAX_RPCS_TO_PROBE_INCREMENTAL;
+  for (let rpcId = 0; rpcId < maxRpcs; rpcId++) {
     let client: any;
     let latest: bigint;
     try {
@@ -180,11 +226,24 @@ async function pickWidestRpc(
       lastErr = err;
       continue; // RPC unreachable — try the next one
     }
-    const span = await probeSpan(client, address, event, latest, state);
+    const span = await probeSpan(
+      client,
+      address,
+      event,
+      latest,
+      state,
+      spans,
+      fromBlock,
+    );
     if (span != null && (!best || span > best.span)) {
       best = { client, latest, span };
-      // A wide span (>= 100k) is plenty; stop probing to save calls.
+      // A wide span (>= 100k), or one covering the whole incremental range,
+      // is plenty; stop probing to save calls.
       if (span >= 100_000n) break;
+      // An incremental range this RPC covers in a few dozen calls is fine too:
+      // probing the next RPC can cost more than the scan (slow public RPCs
+      // retry every timeout).
+      if (fromBlock !== undefined && (latest - fromBlock) / span <= 50n) break;
     }
   }
   if (!best) {
@@ -230,19 +289,35 @@ async function scanChunk(
   for (const l of logs) onLog(l);
 }
 
+export interface ScanOptions {
+  /**
+   * Scan from this block instead of the contract's deploy block: an
+   * INCREMENTAL scan, resumed from a cursor. It skips the deploy-block search,
+   * which is what fails on a pruned node (a full scan there "succeeds" over an
+   * empty recent range: Arbitrum and Unichain returned 0 vaults that way on
+   * 2026-12-08), and it accepts narrower `eth_getLogs` spans.
+   */
+  fromBlock?: bigint;
+}
+
 /**
  * Invoke `onLog` for every `event` log emitted by `address` on `chainId`, from
- * the contract's deploy block to head. Probes the RPC's max block-range once,
- * then walks fixed chunks of that size. Throws if the chain's RPC is
- * unreachable or too restrictive to scan within the call budget — callers
- * should catch per-chain and continue.
+ * the contract's deploy block (or `opts.fromBlock`) to head. Probes the RPC's
+ * max block-range once, then walks fixed chunks of that size. Throws if the
+ * chain's RPC is unreachable or too restrictive to scan within the call
+ * budget — callers should catch per-chain and continue.
+ *
+ * Resolves to the last block scanned (`toBlock`), the cursor to resume from.
+ * The explorer path reads the whole index in one request and returns no
+ * `toBlock`.
  */
 export async function scanContractEvents(
   chainId: string,
   address: string,
   event: AbiEvent,
   onLog: (log: any) => void,
-): Promise<void> {
+  opts: ScanOptions = {},
+): Promise<{ toBlock?: bigint }> {
   // Chains whose node cannot serve this scan read the same events out of the
   // explorer's index instead — one request, whole history. See explorerLogs.ts
   // for why the node path fails on each of them; the short version is that a
@@ -250,7 +325,12 @@ export async function scanContractEvents(
   // then completes cleanly having seen nothing.
   if (hasExplorerLogApi(chainId)) {
     const topic0 = encodeEventTopics({ abi: [event] })[0] as string;
-    const logs = await fetchLogsFromExplorer(chainId, address, topic0);
+    const logs = await fetchLogsFromExplorer(
+      chainId,
+      address,
+      topic0,
+      opts.fromBlock,
+    );
     for (const log of logs) {
       const { args } = decodeEventLog({
         abi: [event],
@@ -259,17 +339,24 @@ export async function scanContractEvents(
       });
       onLog({ args, blockNumber: BigInt(log.blockNumber) });
     }
-    return;
+    return {};
   }
 
+  const incremental = opts.fromBlock !== undefined;
   const state = { calls: 0, budget: MAX_LOG_CALLS };
   const { client, latest, span } = await pickWidestRpc(
     chainId,
     address,
     event,
     state,
+    incremental ? INCREMENTAL_SPAN_CANDIDATES : SPAN_CANDIDATES,
+    opts.fromBlock,
   );
-  const deploy = await findDeployBlock(client, address);
+  const deploy = incremental
+    ? opts.fromBlock! < 0n
+      ? 0n
+      : opts.fromBlock!
+    : await findDeployBlock(client, address);
 
   // Raise the call budget so a wide history at a modest chunk size still
   // completes: chunks are fixed-size and only bisect on error, so the call
@@ -281,4 +368,5 @@ export async function scanContractEvents(
     const to = from + span > latest ? latest : from + span;
     await scanChunk(client, address, event, from, to, onLog, state);
   }
+  return { toBlock: latest };
 }

@@ -11,7 +11,7 @@ import {
 const getListUrl = (chainId: string) =>
   `https://raw.githubusercontent.com/1delta-DAO/token-lists/main/${chainId}.json`;
 
-async function getDeltaTokenList(chain: string) {
+export async function getDeltaTokenList(chain: string) {
   const data = await fetch(getListUrl(chain));
   // @ts-ignore
   const list = (await data.json()).list as GenericTokenList;
@@ -31,7 +31,7 @@ const unwrapResult = (r: unknown) =>
  * decimals cannot be read is left out (its market stays unresolved, as before):
  * the triplet needs exact decimals, a guess would misprice the oracle check.
  */
-async function readErc20Meta(
+export async function readErc20Meta(
   chainId: string,
   addresses: string[]
 ): Promise<Map<string, { address: string; symbol: string; decimals: number }>> {

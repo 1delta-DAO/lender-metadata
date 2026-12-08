@@ -11,7 +11,7 @@
 
 import { parseAbi, parseAbiItem } from "viem";
 import { multicallRetryUniversal } from "@1delta/providers";
-import { scanContractEvents } from "./eventScan.js";
+import { scanContractEvents, type ScanOptions } from "./eventScan.js";
 import { detectVaultVersions } from "./vaultVersion.js";
 import type { MorphoTypeVault } from "./vaultTypes.js";
 
@@ -27,6 +27,11 @@ const CREATE_VAULT_V2 = parseAbiItem(
   "event CreateVaultV2(address indexed owner, address indexed asset, bytes32 salt, address indexed vaultV2)",
 );
 
+export interface VaultScanOptions extends ScanOptions {
+  /** Called with the last block scanned, the cursor to resume from. */
+  onScanned?: (toBlock: bigint) => void;
+}
+
 /**
  * Return every MetaMorpho vault created by `factory` on `chainId`, read from
  * its `CreateMetaMorpho` events. Only covers MetaMorpho v1.0 / v1.1 factories
@@ -38,9 +43,10 @@ const CREATE_VAULT_V2 = parseAbiItem(
 export async function fetchMorphoVaultsByEvents(
   chainId: string,
   factory: string,
+  opts: VaultScanOptions = {},
 ): Promise<MorphoTypeVault[]> {
   const out = new Map<string, MorphoTypeVault>();
-  await scanContractEvents(chainId, factory, CREATE_META_MORPHO, (l) => {
+  const onLog = (l: any) => {
     const vault = String(l.args?.metaMorpho ?? "").toLowerCase();
     const underlying = String(l.args?.asset ?? "").toLowerCase();
     if (!/^0x[0-9a-f]{40}$/.test(vault) || !/^0x[0-9a-f]{40}$/.test(underlying))
@@ -55,7 +61,15 @@ export async function fetchMorphoVaultsByEvents(
       ...(name ? { name } : {}),
       version: "v1",
     });
-  });
+  };
+  const { toBlock } = await scanContractEvents(
+    chainId,
+    factory,
+    CREATE_META_MORPHO,
+    onLog,
+    opts,
+  );
+  if (toBlock !== undefined) opts.onScanned?.(toBlock);
   return [...out.values()];
 }
 
@@ -77,15 +91,24 @@ const ERC4626_META_ABI = parseAbi([
 export async function fetchMorphoVaultV2ByEvents(
   chainId: string,
   factory: string,
+  opts: VaultScanOptions = {},
 ): Promise<MorphoTypeVault[]> {
   const assetOf = new Map<string, string>(); // vault -> underlying
-  await scanContractEvents(chainId, factory, CREATE_VAULT_V2, (l) => {
+  const onLog = (l: any) => {
     const vault = String(l.args?.vaultV2 ?? "").toLowerCase();
     const underlying = String(l.args?.asset ?? "").toLowerCase();
     if (!/^0x[0-9a-f]{40}$/.test(vault) || !/^0x[0-9a-f]{40}$/.test(underlying))
       return;
     assetOf.set(vault, underlying);
-  });
+  };
+  const { toBlock } = await scanContractEvents(
+    chainId,
+    factory,
+    CREATE_VAULT_V2,
+    onLog,
+    opts,
+  );
+  if (toBlock !== undefined) opts.onScanned?.(toBlock);
 
   const vaults = [...assetOf.keys()];
   if (vaults.length === 0) return [];

@@ -77,13 +77,14 @@ export async function fetchLogsFromExplorer(
   chainId: string,
   address: string,
   topic0: string,
+  startBlock: bigint = 0n,
 ): Promise<ExplorerLog[]> {
   const base = EXPLORER_LOG_API[chainId];
   if (!base) throw new Error(`no explorer log API for chain ${chainId}`);
 
   const out: ExplorerLog[] = [];
   const seen = new Set<string>();
-  let fromBlock = 0;
+  let fromBlock = Number(startBlock < 0n ? 0n : startBlock);
 
   for (let page = 0; page < MAX_PAGES; page++) {
     const url =

@@ -21,6 +21,7 @@ import { InverseUpdater } from "./fetch/inverse/inverse.js";
 import { ResupplyLabelsUpdater } from "./fetch/resupply/labels.js";
 import { ResupplyConfigUpdater } from "./fetch/resupply/config.js";
 import { FlexConfigUpdater } from "./fetch/flex/config.js";
+import { MorphoFactoryVaultsUpdater } from "./fetch/morpho/factoryVaults.js";
 
 // ============================================================================
 // Usage Examples & Main Function
@@ -79,6 +80,11 @@ async function main(): Promise<void> {
   // Flex: the endorsed-market roster (config/flex.json) + labels, from the
   // Flex Registry, so a newly endorsed market needs no SDK release.
   manager.registerUpdater(new FlexConfigUpdater());
+  // Morpho vaults on the Morpho-API chains, from the factories: the Read API
+  // lists listed vaults only, and GraphQL (the source of the unlisted ones)
+  // is removed 2027-01-31. Incremental from per-factory cursors. Writes
+  // data/morpho-factory-vaults.json + its scan state.
+  manager.registerUpdater(new MorphoFactoryVaultsUpdater());
 
   // You can now update from specific sources:
   // await manager.updateFromSource("Morpho Blue Markets", { appendOnly: true });

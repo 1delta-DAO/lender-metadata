@@ -20,6 +20,7 @@ import {
 import { Lender } from "@1delta/lender-registry";
 import { computeMorphoMarketId } from "./morphoMarketId.js";
 import { fetchVaultFundedUnlistedMarkets } from "./vaultFunded.js";
+import { fetchMarketsFromReadApi } from "./marketsFromReadApi.js";
 
 const labelsFile = "./data/lender-labels.json";
 const oraclesFile = "./data/morpho-type-oracles.json";
@@ -27,10 +28,10 @@ const poolsFile = "./config/morpho-pools.json";
 const marketsFile = "./config/morpho-type-markets.json";
 const curatorsFile = "./data/morpho-curators.json";
 
-// Morpho's API no longer serves `Curator.id` (dropped late 2026), so the id is
-// derived from the name. Ids already in the curators file win, so curators
-// whose id was never their slugified name (e.g. Waterline = "eco-vaults-shf")
-// keep it and consumers see no churn.
+// GraphQL stopped serving `Curator.id` (late 2026); the Read API's
+// `/v0/curators` carries it again as `curator_id`, and that id wins. These
+// helpers name a curator that arrives without one: ids already in the curators
+// file first (Waterline = "eco-vaults-shf"), else the slugified name.
 function loadCuratorIds(): Map<string, string> {
   const ids = new Map<string, string>();
   let existing: any = {};
@@ -185,6 +186,15 @@ export const cannotUseApi = (chainId: string, fork: string) => {
   return true; // can't use api for moolah
 };
 
+/**
+ * Morpho Blue chains with Morpho-API coverage: the main updater walks them AND
+ * `cannotUseApi` is false. Their vaults came from GraphQL; from 2027-01-31 the
+ * unlisted ones come from `factoryVaults.ts`. The same set as margin-fetcher's
+ * `MORPHO_READ_API_BLUE_CHAINS`.
+ */
+export const MORPHO_API_CHAIN_IDS: readonly string[] =
+  MORPHO_MAIN_CHAIN_IDS.filter((c) => !cannotUseApi(c, "MORPHO_BLUE"));
+
 type Entry = {
   id: string;
   image: string;
@@ -331,89 +341,6 @@ function mergeMarketsAppendOnly(oldData: any, newData: any) {
 export class MorphoBlueUpdater implements DataUpdater {
   name = "Morpho Blue Markets";
 
-  // to-do: add this to supplyingVaults.state and check the market.id and calculate correctly
-  // allocation {
-  //   supplyAssets
-  //   supplyAssetsUsd
-  //   market {
-  //     id
-  //   }
-  // }
-  // NB: order by `UniqueKey`, NOT a numeric metric. The blue-api excludes
-  // markets with a null metric from the result set when you order by it, so
-  // `orderBy: SupplyAssetsUsd` silently drops every zero-supply (idle)
-  // market — ~700 on Base alone — and they never get a label. `UniqueKey` is
-  // present on every market, so pagination stays stable and complete.
-  private query(first: number, skip: number, chainId: string): string {
-    return `
-    query GetMarkets {
-      markets(first: ${first}, skip: ${skip}, where:  {
-         chainId_in: [${chainId}]
-      },
-      orderBy: UniqueKey,
-      orderDirection: Asc
-      ) {
-        items {
-          marketId
-          lltv
-          oracle {
-            address
-          }
-          irmAddress
-          listed
-          loanAsset {
-            address
-            symbol
-            decimals
-          }
-          collateralAsset {
-            address
-            symbol
-            decimals
-          }
-          supplyingVaults {
-            state {
-              curators {
-                image,
-                verified,
-                name
-              }
-            }
-          }
-        }
-      }
-    }
-    `;
-  }
-
-  private async fetchMorphoMarkets(chainId: string): Promise<any> {
-    const BASE_URL = "https://blue-api.morpho.org/graphql";
-    const PAGE_SIZE = 500;
-    const allItems: any[] = [];
-    let skip = 0;
-
-    while (true) {
-      const response = await fetch(BASE_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ query: this.query(PAGE_SIZE, skip, chainId), variables: {} }),
-      });
-
-      if (!response.ok) {
-        throw new Error(`Network error: ${response.status} - ${response.statusText}`);
-      }
-
-      const data: any = await response.json();
-      const items: any[] = data.data?.markets?.items ?? [];
-      allItems.push(...items);
-
-      if (items.length < PAGE_SIZE) break;
-      skip += PAGE_SIZE;
-    }
-
-    return { markets: { items: allItems } };
-  }
-
   async fetchData(): Promise<any> {
     const scope = morphoChainScope();
     const chainids = scope
@@ -435,6 +362,7 @@ export class MorphoBlueUpdater implements DataUpdater {
       for (const chainId of chainids) {
         if (!forkConfig[chainId]) continue;
         let marketData: any;
+        const vaultFunded = await vaultFundedMarketIds(chainId, fork);
 
         try {
           if (cannotUseApi(chainId, fork)) {
@@ -479,7 +407,12 @@ export class MorphoBlueUpdater implements DataUpdater {
               );
             }
           } else {
-            marketData = await this.fetchMorphoMarkets(chainId);
+            // Morpho's Read API (blue-api GraphQL is removed 2027-01-31).
+            // Symbols, decimals and curators are resolved for the markets
+            // served below only.
+            marketData = await fetchMarketsFromReadApi(chainId, {
+              served: SERVES_UNLISTED_CHAINS.has(chainId) ? "all" : vaultFunded,
+            });
           }
         } catch (error) {
           console.warn(
@@ -490,7 +423,6 @@ export class MorphoBlueUpdater implements DataUpdater {
         }
 
         const items = marketData.markets?.items || [];
-        const vaultFunded = await vaultFundedMarketIds(chainId, fork);
 
         for (const el of items) {
           const hash: string = el.marketId ?? el.uniqueKey;
@@ -598,8 +530,11 @@ export class MorphoBlueUpdater implements DataUpdater {
                 el.supplyingVaults
                   .flatMap((vault: any) => vault?.state?.curators || [])
                   .map((curator: any) => {
-                    const id = curatorId(curator.name, curatorIds);
-                    return [id, { id, ...curator }];
+                    const id =
+                      typeof curator.id === "string"
+                        ? curator.id
+                        : curatorId(curator.name, curatorIds);
+                    return [id, { ...curator, id }];
                   })
               ).values()
             );
@@ -741,15 +676,14 @@ export async function fetchMorphoMarketRowsForChain(
           );
         }
       } else {
-        // API-capable chain: try the Morpho blue-api, but fall back to subgraph /
-        // on-chain on failure so a schema change (e.g. a 400 from a renamed field)
-        // doesn't silently drop the entire chain's markets.
+        // API-capable chain: Morpho's Read API (config only, every market),
+        // falling back to subgraph / on-chain so an API failure does not
+        // silently drop the entire chain's markets.
         try {
-          const updater = new MorphoBlueUpdater();
-          marketData = await (updater as any).fetchMorphoMarkets(chainId);
+          marketData = await fetchMarketsFromReadApi(chainId);
         } catch (apiError) {
           console.warn(
-            `Morpho API fetch failed for chain ${chainId}, falling back to on-chain:`,
+            `Morpho Read API fetch failed for chain ${chainId}, falling back to on-chain:`,
             apiError instanceof Error ? apiError.message : apiError
           );
           if (fork === "MORPHO_BLUE" && hasSubgraph(chainId)) {
