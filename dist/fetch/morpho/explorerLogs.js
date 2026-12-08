@@ -61,13 +61,13 @@ export function hasExplorerLogApi(chainId) {
  * suspicious for a contract known to exist, so it is returned as-is and the
  * caller decides; see `fetchMorphoMarketsByEvents`.
  */
-export async function fetchLogsFromExplorer(chainId, address, topic0) {
+export async function fetchLogsFromExplorer(chainId, address, topic0, startBlock = 0n) {
     const base = EXPLORER_LOG_API[chainId];
     if (!base)
         throw new Error(`no explorer log API for chain ${chainId}`);
     const out = [];
     const seen = new Set();
-    let fromBlock = 0;
+    let fromBlock = Number(startBlock < 0n ? 0n : startBlock);
     for (let page = 0; page < MAX_PAGES; page++) {
         const url = `${base}/api?module=logs&action=getLogs` +
             `&fromBlock=${fromBlock}&toBlock=latest` +

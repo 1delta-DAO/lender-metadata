@@ -12,26 +12,29 @@ importers:
         specifier: ^0.0.57
         version: 0.0.57
       '@1delta/calldata-sdk':
-        specifier: ^0.0.247
-        version: 0.0.247(typescript@6.0.3)
+        specifier: ^0.0.251
+        version: 0.0.251(typescript@6.0.3)
       '@1delta/chain-registry':
         specifier: ^0.0.10
         version: 0.0.10
       '@1delta/data-sdk':
-        specifier: ^0.0.70
-        version: 0.0.70
+        specifier: ^0.0.73
+        version: 0.0.73
       '@1delta/lender-registry':
         specifier: ^0.0.56
         version: 0.0.56
       '@1delta/margin-fetcher':
-        specifier: ^5.0.162
-        version: 5.0.162(@types/node@25.9.5)(typescript@6.0.3)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12))
+        specifier: ^5.0.178
+        version: 5.0.178(@types/node@25.9.5)(typescript@6.0.3)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12))
       '@1delta/margin-fetcher-sol':
-        specifier: ^0.0.31
-        version: 0.0.31(@1delta/margin-fetcher@5.0.162(@types/node@25.9.5)(typescript@6.0.3)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12)))
+        specifier: ^0.0.34
+        version: 0.0.34(@1delta/margin-fetcher@5.0.178(@types/node@25.9.5)(typescript@6.0.3)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12)))
       '@1delta/providers':
         specifier: ^0.0.78
         version: 0.0.78(@types/node@25.9.5)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12))
+      '@1delta/svm-kit':
+        specifier: 0.0.4
+        version: 0.0.4
       '@morpho-org/midnight-sdk':
         specifier: ^1.3.0
         version: 1.3.0(@morpho-org/morpho-ts@2.10.0)(viem@2.56.0(typescript@6.0.3))
@@ -61,8 +64,8 @@ packages:
     resolution: {integrity: sha512-aIE4X6HOGPUiijEMQfKgaNfV4SWs/dogRz76fh/ZkYSox1vaLZXowLm5SrCPvtgrSMI9TL8tDqsqtmvO9VwCag==}
     engines: {node: '>=20'}
 
-  '@1delta/calldata-sdk@0.0.247':
-    resolution: {integrity: sha512-acbR8uq4qqLbJLl29oMZSMimSME+j8/eGKUDyobr1vIho88viZF9nVbHnr0HPHDYHQZ0kQ8czKGIvLwzX+8dCw==}
+  '@1delta/calldata-sdk@0.0.251':
+    resolution: {integrity: sha512-VDm4KnhLwKWpNnSqKB9TnlL53TeDxnRGe2p5hj57N5NAmWfmTaB7LDj0lS/IpYJpBVoFf68ydgUAAmtPtCpdBw==}
     engines: {node: '>=20'}
     peerDependencies:
       '@1delta/universal-router': '*'
@@ -86,8 +89,8 @@ packages:
     resolution: {integrity: sha512-p1SNzy/opr2W4xI2Qr/ZrVpDGjgdxu7kIFMI+XUj9yXBAOCAe+ff/aJKr+wGsjEvY4tXKDPdzJuLELNRcmHy9A==}
     engines: {node: '>=20'}
 
-  '@1delta/data-sdk@0.0.70':
-    resolution: {integrity: sha512-Qe9xti3atuk4eIF+S8Nv59UGTsMmlGcFw5wcGfRPky3GHr7HcqtTx9errbuME33LvZ4Y+WS/sPZp++P4uvV2zA==}
+  '@1delta/data-sdk@0.0.73':
+    resolution: {integrity: sha512-ZBTO7HnrNW0Hkr3JvjpLNyb949sK91DJgA4oJIbqEK8IPPxy8izAYbVtyOgVRRToSiy7jdiQ0YB5sI4ktaOBHw==}
     engines: {node: '>=20'}
 
   '@1delta/dex-registry@0.0.109':
@@ -98,16 +101,16 @@ packages:
     resolution: {integrity: sha512-BtgXCFm8lUeC4F7CFfpp59w1d13P/9AMxj8FTjwHSDZHutbbHeGSfTpG/TX5PXwlK0JxRl0ygOaDXnpWhCBahQ==}
     engines: {node: '>=20'}
 
-  '@1delta/margin-fetcher-sol@0.0.31':
-    resolution: {integrity: sha512-XfE7TfYt0OQDSAo1qKKl8psQm4yepTrBlRo0gSYH2p/uf+cFIOtTpjc8Qr+2J6fW46Cn3PxtIQBOjTcWiJ62aA==}
+  '@1delta/margin-fetcher-sol@0.0.34':
+    resolution: {integrity: sha512-LoVC9HZAY+sDc8+CQ6NPPxBC9dUkEZiAzaiylvBtcUQlHXr3qnp3H4Wu5rE6Adt0ul5SIcRm96tqHa3LLrHjQQ==}
     peerDependencies:
-      '@1delta/margin-fetcher': 5.0.155
+      '@1delta/margin-fetcher': 5.0.170
     peerDependenciesMeta:
       '@1delta/margin-fetcher':
         optional: true
 
-  '@1delta/margin-fetcher@5.0.162':
-    resolution: {integrity: sha512-xueMaewaYgSaSH3PhM9mQ9ZNn6WtbbA7rKd8a1zq5vO7Z2wdqi8jQNaYgPmWbabeNDl8n3NJm2komPsZct0rNA==}
+  '@1delta/margin-fetcher@5.0.178':
+    resolution: {integrity: sha512-2wkamBR7zbeucNCI3Zgm20PPDfOAe2GN3RY0wYldKetAWOE2da2s/d5ZgJfnLEBbFYpL4m2ruZ58GbtWb6r19A==}
 
   '@1delta/providers@0.0.78':
     resolution: {integrity: sha512-bxni3U598YV94h5/dzqze1oMYjx0rWuUDvXa8F2/5sr0Cmp+PmZhnwnAKj82c7JReR+bLfk5aA6BmcXJVXXWNw==}
@@ -798,12 +801,12 @@ snapshots:
 
   '@1delta/abis@0.0.57': {}
 
-  '@1delta/calldata-sdk@0.0.247(typescript@6.0.3)':
+  '@1delta/calldata-sdk@0.0.251(typescript@6.0.3)':
     dependencies:
       '@1delta/abis': 0.0.57
       '@1delta/calldatalib': 0.0.57(viem@2.56.0(typescript@6.0.3))
       '@1delta/chain-registry': 0.0.10
-      '@1delta/data-sdk': 0.0.70
+      '@1delta/data-sdk': 0.0.73
       '@1delta/dex-registry': 0.0.109
       '@1delta/lender-registry': 0.0.56
       '@1delta/wnative': 0.0.14
@@ -827,7 +830,7 @@ snapshots:
 
   '@1delta/data-sdk@0.0.65': {}
 
-  '@1delta/data-sdk@0.0.70': {}
+  '@1delta/data-sdk@0.0.73': {}
 
   '@1delta/dex-registry@0.0.109':
     dependencies:
@@ -836,20 +839,20 @@ snapshots:
 
   '@1delta/lender-registry@0.0.56': {}
 
-  '@1delta/margin-fetcher-sol@0.0.31(@1delta/margin-fetcher@5.0.162(@types/node@25.9.5)(typescript@6.0.3)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12)))':
+  '@1delta/margin-fetcher-sol@0.0.34(@1delta/margin-fetcher@5.0.178(@types/node@25.9.5)(typescript@6.0.3)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12)))':
     dependencies:
       '@1delta/chain-registry': 0.0.10
       '@1delta/lender-registry': 0.0.56
       '@1delta/svm-kit': 0.0.4
     optionalDependencies:
-      '@1delta/margin-fetcher': 5.0.162(@types/node@25.9.5)(typescript@6.0.3)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12))
+      '@1delta/margin-fetcher': 5.0.178(@types/node@25.9.5)(typescript@6.0.3)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12))
 
-  '@1delta/margin-fetcher@5.0.162(@types/node@25.9.5)(typescript@6.0.3)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12))':
+  '@1delta/margin-fetcher@5.0.178(@types/node@25.9.5)(typescript@6.0.3)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12))':
     dependencies:
       '@1delta/abis': 0.0.57
-      '@1delta/calldata-sdk': 0.0.247(typescript@6.0.3)
+      '@1delta/calldata-sdk': 0.0.251(typescript@6.0.3)
       '@1delta/chain-registry': 0.0.10
-      '@1delta/data-sdk': 0.0.70
+      '@1delta/data-sdk': 0.0.73
       '@1delta/dex-registry': 0.0.109
       '@1delta/lender-registry': 0.0.56
       '@1delta/providers': 0.0.78(@types/node@25.9.5)(vite@8.2.2(@types/node@25.9.5)(esbuild@0.28.2)(tsx@4.23.12))

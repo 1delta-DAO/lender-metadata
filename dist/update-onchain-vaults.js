@@ -28,15 +28,17 @@
 import { writeTextIfChanged } from "./io.js";
 import { readJsonFile } from "./fetch/utils/index.js";
 import { fetchMorphoVaultsByAddress, fetchMorphoVaultsByEvents, fetchMorphoVaultV2ByEvents, } from "./fetch/morpho/fetchMorphoVaultsByEvents.js";
-import { MORPHO_MAIN_CHAIN_IDS, cannotUseApi } from "./fetch/morpho/morpho.js";
+import { MORPHO_API_CHAIN_IDS } from "./fetch/morpho/morpho.js";
 import { FEATHER_CHAIN_IDS } from "./fetch/morpho/fetchFeatherApi.js";
 import { dropStubUnderlyings } from "./fetch/morpho/stubUnderlying.js";
 const VAULTS_FILE = "./data/morpho-type-vaults.json";
 const ADDRESSES_FILE = "./config/morpho-addresses.json";
 const FORK = "MORPHO_BLUE";
 // Chains that genuinely have Morpho API coverage: the main updater walks them
-// AND `cannotUseApi` is false. These are skipped (vaults come from the API).
-const API_CHAINS = new Set(MORPHO_MAIN_CHAIN_IDS.filter((c) => !cannotUseApi(c, FORK)));
+// AND `cannotUseApi` is false. These are skipped here: their vaults are in
+// data/morpho-factory-vaults.json (`update:factory-vaults`), which old
+// margin-fetchers do not read.
+const API_CHAINS = new Set(MORPHO_API_CHAIN_IDS);
 // Chains already covered by dedicated vault jobs that discover via a hosted
 // indexer (update:lista-vaults runs separately too). Skipping them here avoids
 // slow, redundant on-chain log scans of chains we already populate cheaply.

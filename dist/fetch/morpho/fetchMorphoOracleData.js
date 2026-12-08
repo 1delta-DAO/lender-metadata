@@ -4,6 +4,7 @@ import { readJsonFile } from "../utils/index.js";
 import { MORPHO_CHAINLINK_ORACLE_V2_ABI, CURRENT_ORACLE_ABI, FEED_DESCRIPTION_ABI, REDSTONE_DATA_FEED_ID_ABI, VAULT_SYMBOL_ABI, VAULT_ASSET_ABI, VAULT_ACCOUNTING_ASSET_ABI, } from "./oracleAbi.js";
 import { fetchMorphoMarketRowsForChain, cannotUseApi, morphoChainScope, vaultFundedMarketIds, } from "./morpho.js";
 import { marketTripletKey } from "./morphoMarketId.js";
+import { fetchMarketsFromReadApi } from "./marketsFromReadApi.js";
 import { symbolsMatch } from "../oracle-classifier/normalize.js";
 const ZERO_ADDRESS = "0x0000000000000000000000000000000000000000";
 const morphoOraclesFile = "./data/morpho-oracles.json";
@@ -297,19 +298,19 @@ function collectMarketInputs(morphoOracles, morphoTypeOracles) {
     return out;
 }
 /**
- * Listed markets straight from the blue-api, as market-input triplets.
+ * Listed markets from Morpho's Read API, as market-input triplets.
  *
  * `data/morpho-oracles.json` — the seed list this classifier walks for API
  * chains — is hand-maintained and was last touched 2025-10-25. Every market
  * created after that on Base / mainnet / Arbitrum … (cbBTC/USDC on Base, $1.6B;
  * cbXRP/USDC, $57M; wstETH/WETH on mainnet, $108M) therefore had NO oracle row,
  * so downstream nothing could say who governs its oracle or price feed. The
- * blue-api knows every listed market with its oracle/loan/collateral, so union
+ * Read API knows every listed market with its oracle/loan/collateral, so union
  * them in. Only LISTED markets: Base alone has ~4,300 markets and all but ~90
  * are dust or tests, and every oracle here costs on-chain reads to decode.
  */
 async function fetchListedMarketInputsFromApi(chainId) {
-    return fetchMarketInputsFromApi(chainId, "listed: true");
+    return fetchMarketInputsFromApi(chainId);
 }
 /**
  * The unlisted markets vaults fund (see `vaultFunded.ts`), as market-input
@@ -318,13 +319,7 @@ async function fetchListedMarketInputsFromApi(chainId) {
  * having been refreshed first.
  */
 async function fetchVaultFundedMarketInputsFromApi(chainId) {
-    const ids = [...(await vaultFundedMarketIds(chainId, "MORPHO_BLUE"))];
-    const out = [];
-    for (let i = 0; i < ids.length; i += 100) {
-        const keys = ids.slice(i, i + 100).map((k) => JSON.stringify(k)).join(", ");
-        out.push(...(await fetchMarketInputsFromApi(chainId, `uniqueKey_in: [${keys}]`)));
-    }
-    return out;
+    return fetchMarketInputsFromApi(chainId, await vaultFundedMarketIds(chainId, "MORPHO_BLUE"));
 }
 /**
  * Every MORPHO_BLUE market the 1delta yields recorder serves on this chain, as
@@ -358,44 +353,33 @@ export async function recorderServedMorphoMarketIds(chainId) {
     return [...ids];
 }
 async function fetchRecorderServedMarketInputsFromApi(chainId) {
-    const ids = await recorderServedMorphoMarketIds(chainId);
-    const out = [];
-    for (let i = 0; i < ids.length; i += 100) {
-        const keys = ids.slice(i, i + 100).map((k) => JSON.stringify(k)).join(", ");
-        out.push(...(await fetchMarketInputsFromApi(chainId, `uniqueKey_in: [${keys}]`)));
-    }
-    return out;
+    return fetchMarketInputsFromApi(chainId, new Set(await recorderServedMorphoMarketIds(chainId)));
 }
-async function fetchMarketInputsFromApi(chainId, filter) {
+/**
+ * Market-input triplets from Morpho's Read API (blue-api GraphQL is removed
+ * 2027-01-31): the listed markets, or the given ids. Decimals are read on
+ * chain (`marketsFromReadApi.ts`); a market whose token could not be read is
+ * skipped, as is an idle one.
+ */
+async function fetchMarketInputsFromApi(chainId, ids) {
+    const wanted = ids ? new Set([...ids].map((k) => k.toLowerCase())) : undefined;
+    const { markets } = await fetchMarketsFromReadApi(chainId, { served: wanted ?? new Set() });
     const out = [];
-    const PAGE = 500;
-    for (let skip = 0;; skip += PAGE) {
-        const query = `{ markets(first: ${PAGE}, skip: ${skip}, where: { chainId_in: [${chainId}], ${filter} }, orderBy: UniqueKey, orderDirection: Asc) { items { oracle { address } loanAsset { address decimals } collateralAsset { address decimals } } } }`;
-        const res = await fetch("https://blue-api.morpho.org/graphql", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ query }),
+    for (const m of markets.items) {
+        if (wanted ? !wanted.has(m.marketId) : !m.listed)
+            continue;
+        const oracle = m?.oracle?.address, loan = m?.loanAsset?.address, coll = m?.collateralAsset?.address;
+        if (!isValidNonZeroAddress(oracle) || !isValidNonZeroAddress(loan) || !isValidNonZeroAddress(coll))
+            continue;
+        if (m.loanAsset.decimals == null || m.collateralAsset.decimals == null)
+            continue;
+        out.push({
+            oracle: String(oracle).toLowerCase(),
+            loanAsset: String(loan).toLowerCase(),
+            collateralAsset: String(coll).toLowerCase(),
+            loanAssetDecimals: m.loanAsset.decimals,
+            collateralAssetDecimals: m.collateralAsset.decimals,
         });
-        if (!res.ok)
-            throw new Error(`blue-api HTTP ${res.status}`);
-        const json = (await res.json());
-        if (json.errors?.length)
-            throw new Error(`blue-api: ${json.errors[0].message}`);
-        const items = json.data?.markets?.items ?? [];
-        for (const m of items) {
-            const oracle = m?.oracle?.address, loan = m?.loanAsset?.address, coll = m?.collateralAsset?.address;
-            if (!isValidNonZeroAddress(oracle) || !isValidNonZeroAddress(loan) || !isValidNonZeroAddress(coll))
-                continue;
-            out.push({
-                oracle: String(oracle).toLowerCase(),
-                loanAsset: String(loan).toLowerCase(),
-                collateralAsset: String(coll).toLowerCase(),
-                loanAssetDecimals: m.loanAsset?.decimals,
-                collateralAssetDecimals: m.collateralAsset?.decimals,
-            });
-        }
-        if (items.length < PAGE)
-            break;
     }
     return out;
 }
@@ -427,7 +411,7 @@ export async function fetchMorphoOracleData(injectedByChain = {}, onlyInjected =
         if (marketInputs.length === 0 && injected.length === 0)
             continue;
         const resolved = [];
-        // Union the seed file with the blue-api's listed markets (see helper above).
+        // Union the seed file with the Read API's listed markets (see helper above).
         // Failure here is a warning: the seed list still classifies as before.
         if (!cannotUseApi(chainId, "MORPHO_BLUE")) {
             try {
@@ -457,10 +441,10 @@ export async function fetchMorphoOracleData(injectedByChain = {}, onlyInjected =
                     added++;
                 }
                 if (added)
-                    console.log(`Morpho oracles [${chainId}]: +${added} listed/vault-funded markets from blue-api not in morpho-oracles.json`);
+                    console.log(`Morpho oracles [${chainId}]: +${added} listed/vault-funded markets from the Read API not in morpho-oracles.json`);
             }
             catch (e) {
-                console.warn(`Morpho oracles [${chainId}]: blue-api listed-market union failed:`, e.message);
+                console.warn(`Morpho oracles [${chainId}]: Read API listed-market union failed:`, e.message);
             }
         }
         if (marketInputs.length > 0) {

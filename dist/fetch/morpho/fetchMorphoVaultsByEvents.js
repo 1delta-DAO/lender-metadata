@@ -26,9 +26,9 @@ const CREATE_VAULT_V2 = parseAbiItem("event CreateVaultV2(address indexed owner,
  * Throws if the chain's RPC is too restrictive to scan within the call budget,
  * or unreachable — callers should catch per-chain and continue.
  */
-export async function fetchMorphoVaultsByEvents(chainId, factory) {
+export async function fetchMorphoVaultsByEvents(chainId, factory, opts = {}) {
     const out = new Map();
-    await scanContractEvents(chainId, factory, CREATE_META_MORPHO, (l) => {
+    const onLog = (l) => {
         const vault = String(l.args?.metaMorpho ?? "").toLowerCase();
         const underlying = String(l.args?.asset ?? "").toLowerCase();
         if (!/^0x[0-9a-f]{40}$/.test(vault) || !/^0x[0-9a-f]{40}$/.test(underlying))
@@ -43,7 +43,10 @@ export async function fetchMorphoVaultsByEvents(chainId, factory) {
             ...(name ? { name } : {}),
             version: "v1",
         });
-    });
+    };
+    const { toBlock } = await scanContractEvents(chainId, factory, CREATE_META_MORPHO, onLog, opts);
+    if (toBlock !== undefined)
+        opts.onScanned?.(toBlock);
     return [...out.values()];
 }
 const ERC4626_META_ABI = parseAbi([
@@ -60,15 +63,18 @@ const ERC4626_META_ABI = parseAbi([
  * Throws if the chain's RPC is too restrictive to scan within the call budget,
  * or unreachable — callers should catch per-chain and continue.
  */
-export async function fetchMorphoVaultV2ByEvents(chainId, factory) {
+export async function fetchMorphoVaultV2ByEvents(chainId, factory, opts = {}) {
     const assetOf = new Map(); // vault -> underlying
-    await scanContractEvents(chainId, factory, CREATE_VAULT_V2, (l) => {
+    const onLog = (l) => {
         const vault = String(l.args?.vaultV2 ?? "").toLowerCase();
         const underlying = String(l.args?.asset ?? "").toLowerCase();
         if (!/^0x[0-9a-f]{40}$/.test(vault) || !/^0x[0-9a-f]{40}$/.test(underlying))
             return;
         assetOf.set(vault, underlying);
-    });
+    };
+    const { toBlock } = await scanContractEvents(chainId, factory, CREATE_VAULT_V2, onLog, opts);
+    if (toBlock !== undefined)
+        opts.onScanned?.(toBlock);
     const vaults = [...assetOf.keys()];
     if (vaults.length === 0)
         return [];

@@ -72,6 +72,26 @@ const CONTROLLER_ABI = [
         outputs: [{ name: "", type: "uint256" }],
     },
 ];
+// ALE.markets(market) → (buySellToken, collateral, helper, useProxy). The
+// `buySellToken` is the one token besides the collateral the ALE accepts as
+// loop margin (DOLA on every helper market that converts DOLA, the helper's
+// own input on the 4626 / Yearn ones), so the worker's pay-asset rule reads it
+// off the row instead of guessing per market shape.
+const ALE_ABI = [
+    {
+        type: "function",
+        name: "markets",
+        stateMutability: "view",
+        inputs: [{ name: "", type: "address" }],
+        outputs: [
+            { name: "buySellToken", type: "address" },
+            { name: "collateral", type: "address" },
+            { name: "helper", type: "address" },
+            { name: "useProxy", type: "bool" },
+        ],
+    },
+];
+const ZERO_ADDRESS = "0x0000000000000000000000000000000000000000";
 function readConfig() {
     try {
         return JSON.parse(readFileSync(CONFIG_FILE, "utf8"));
@@ -143,6 +163,30 @@ async function fetchChain(lender, chainId, cfg) {
         abi: CONTROLLER_ABI,
         allowFailure: true,
     }));
+    // Fail open: a failed read (or no ALE in the config) omits the field, and a
+    // market the ALE does not register has none.
+    const aleAddr = cfg.ale;
+    const aleRows = aleAddr
+        ? (await multicallRetryUniversal({
+            chain: chainId,
+            calls: candidates.map((m) => ({
+                address: aleAddr,
+                name: "markets",
+                args: [m.address],
+            })),
+            abi: ALE_ABI,
+            allowFailure: true,
+        }).catch(() => []))
+        : [];
+    const aleBuySellToken = (i) => {
+        const row = aleRows[i];
+        const t = Array.isArray(row) ? row[0] : row?.buySellToken;
+        return typeof t === "string" &&
+            /^0x[0-9a-fA-F]{40}$/.test(t) &&
+            t.toLowerCase() !== ZERO_ADDRESS
+            ? t.toLowerCase()
+            : undefined;
+    };
     const markets = [];
     candidates.forEach((m, i) => {
         const base = i * MARKET_READS.length;
@@ -176,6 +220,7 @@ async function fetchChain(lender, chainId, cfg) {
                 ? r.borrowPaused
                 : m.borrowPaused === true,
             name: m.name,
+            ...(aleBuySellToken(i) ? { aleBuySellToken: aleBuySellToken(i) } : {}),
             ...(m.isPendle
                 ? {
                     collateralExpiry: ptExpiry(m),

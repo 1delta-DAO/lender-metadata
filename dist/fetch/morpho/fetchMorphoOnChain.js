@@ -3,7 +3,7 @@ import { Lender } from "@1delta/lender-registry";
 import { multicallRetryUniversal } from "@1delta/providers";
 import { decodeListaMarkets, decodeMarkets, MORPHO_LENS, normalizeToBytes, } from "@1delta/margin-fetcher";
 const getListUrl = (chainId) => `https://raw.githubusercontent.com/1delta-DAO/token-lists/main/${chainId}.json`;
-async function getDeltaTokenList(chain) {
+export async function getDeltaTokenList(chain) {
     const data = await fetch(getListUrl(chain));
     // @ts-ignore
     const list = (await data.json()).list;
@@ -19,7 +19,7 @@ const unwrapResult = (r) => r && typeof r === "object" && "result" in r ? r.resu
  * decimals cannot be read is left out (its market stays unresolved, as before):
  * the triplet needs exact decimals, a guess would misprice the oracle check.
  */
-async function readErc20Meta(chainId, addresses) {
+export async function readErc20Meta(chainId, addresses) {
     const out = new Map();
     try {
         const res = (await multicallRetryUniversal({

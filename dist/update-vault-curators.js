@@ -9,7 +9,7 @@
 // BLANK — it never overwrites a stored name):
 //   1. MANUAL_CURATORS override (chain → vault → name) — for curators no
 //      other source can know.
-//   2. The Morpho API's global curator roster (`curators { addresses }`),
+//   2. Morpho's global curator roster (Read API `/v0/curators`),
 //      joined on the vault's on-chain `curator()` / `owner()` address.
 //      Curator entities reuse the same addresses across chains (verified:
 //      Steakhouse's Robinhood curator address is in the roster under chain 1),
@@ -31,9 +31,9 @@ import { parseAbi } from "viem";
 import { multicallRetryUniversal } from "@1delta/providers";
 import { writeTextIfChanged } from "./io.js";
 import { readJsonFile } from "./fetch/utils/index.js";
+import { fetchReadApiCurators } from "./fetch/morpho/readApi.js";
 const VAULTS_FILE = "./data/morpho-type-vaults.json";
 const FORK = "MORPHO_BLUE";
-const MORPHO_API_URL = "https://blue-api.morpho.org/graphql";
 // Curators no on-chain or roster source can name — the last-resort rung, and
 // the only one a human maintains. Keys are lowercased chainId → vault address.
 const MANUAL_CURATORS = {};
@@ -41,48 +41,17 @@ const CHAIN_FILTER = new Set(process.argv.slice(2));
 // ---------------------------------------------------------------------------
 // Rung 2 — the Morpho curator roster, keyed by address across ALL chains.
 // ---------------------------------------------------------------------------
-const ROSTER_QUERY = `query {
-  curators(first: 1000) {
-    items { name verified addresses { address chainId } }
-  }
-}`;
-/** address (lowercased) → curator name; ambiguous addresses dropped. */
+/**
+ * address (lowercased) → curator name, from Morpho's Read API `/v0/curators`
+ * (blue-api GraphQL is removed 2027-01-31); ambiguous addresses dropped.
+ */
 async function fetchCuratorRoster() {
-    const res = await fetch(MORPHO_API_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ query: ROSTER_QUERY }),
-    });
-    if (!res.ok)
-        throw new Error(`Morpho curators query failed: ${res.status}`);
-    const json = await res.json();
-    if (json?.errors?.length) {
-        throw new Error(`Morpho curators GraphQL error: ${json.errors.map((e) => e?.message).join("; ")}`);
-    }
-    const items = json?.data?.curators?.items ?? [];
-    const byAddress = new Map();
-    for (const c of items) {
-        const name = typeof c?.name === "string" ? c.name.trim() : "";
-        if (!name)
-            continue;
-        for (const a of c?.addresses ?? []) {
-            const addr = String(a?.address ?? "").toLowerCase();
-            if (!/^0x[0-9a-f]{40}$/.test(addr))
-                continue;
-            if (!byAddress.has(addr))
-                byAddress.set(addr, new Set());
-            byAddress.get(addr).add(name);
-        }
-    }
+    const { byAddress } = await fetchReadApiCurators();
     const out = new Map();
-    let ambiguous = 0;
-    for (const [addr, names] of byAddress) {
-        if (names.size === 1)
-            out.set(addr, [...names][0]);
-        else
-            ambiguous++;
-    }
-    console.log(`Curator roster: ${items.length} curators, ${out.size} usable addresses (${ambiguous} ambiguous dropped)`);
+    for (const [addr, c] of byAddress)
+        if (c.name)
+            out.set(addr, c.name);
+    console.log(`Curator roster: ${out.size} usable addresses (ambiguous ones dropped)`);
     return out;
 }
 // ---------------------------------------------------------------------------
