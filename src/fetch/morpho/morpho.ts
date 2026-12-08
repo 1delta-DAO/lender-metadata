@@ -27,6 +27,31 @@ const poolsFile = "./config/morpho-pools.json";
 const marketsFile = "./config/morpho-type-markets.json";
 const curatorsFile = "./data/morpho-curators.json";
 
+// Morpho's API no longer serves `Curator.id` (dropped late 2026), so the id is
+// derived from the name. Ids already in the curators file win, so curators
+// whose id was never their slugified name (e.g. Waterline = "eco-vaults-shf")
+// keep it and consumers see no churn.
+function loadCuratorIds(): Map<string, string> {
+  const ids = new Map<string, string>();
+  let existing: any = {};
+  try {
+    existing = readJsonFile(curatorsFile);
+  } catch {}
+  for (const byMarket of Object.values<any>(existing ?? {}))
+    for (const list of Object.values<any>(byMarket ?? {}))
+      for (const c of list ?? [])
+        if (typeof c?.id === "string" && typeof c?.name === "string")
+          ids.set(c.name, c.id);
+  return ids;
+}
+
+function curatorId(name: string, known: Map<string, string>): string {
+  return (
+    known.get(name) ??
+    name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")
+  );
+}
+
 // Chains the main MorphoBlueUpdater walks. A chain is treated as having Morpho
 // API coverage iff it is in this list AND `cannotUseApi` returns false for it.
 export const MORPHO_MAIN_CHAIN_IDS = [
@@ -349,7 +374,6 @@ export class MorphoBlueUpdater implements DataUpdater {
           supplyingVaults {
             state {
               curators {
-                id,
                 image,
                 verified,
                 name
@@ -403,6 +427,7 @@ export class MorphoBlueUpdater implements DataUpdater {
     const shortNames: Record<string, string> = {};
     const oracles: Record<string, Record<string, any[]>> = {};
     const curators: Record<string, Record<string, any[]>> = {};
+    const curatorIds = loadCuratorIds();
 
     for (const fork of forks) {
       const forkConfig = MORPHO_BLUE_POOL_DATA[fork];
@@ -572,7 +597,10 @@ export class MorphoBlueUpdater implements DataUpdater {
               new Map(
                 el.supplyingVaults
                   .flatMap((vault: any) => vault?.state?.curators || [])
-                  .map((curator: any) => [curator.id, curator])
+                  .map((curator: any) => {
+                    const id = curatorId(curator.name, curatorIds);
+                    return [id, { id, ...curator }];
+                  })
               ).values()
             );
             curators[chainId][enumName] = uniqueCuratorList;
