@@ -16,10 +16,15 @@ import { mergeData as deepMergeData } from "../../utils.js";
 // API cannot inject rows. minDebt / dailyLimit come from the
 // BorrowController when readable, the API otherwise.
 //
-// Inclusion rule: non-Pendle collateral (fixed-maturity PT collateral
-// needs its own modeling) AND (borrowing live OR totalDebt > 1,000 DOLA
-// — paused markets with a live book stay listed so existing borrowers'
-// positions remain visible in user data; long-dead empty markets drop).
+// Inclusion rule: borrowing live OR totalDebt > 1,000 DOLA — paused
+// markets with a live book stay listed so existing borrowers' positions
+// remain visible in user data; long-dead empty markets drop. Pendle PT
+// collateral (the PT-USDe-*27 series, 2026-12) is included on the same
+// rule plus one more: a PT market past its `expiry` is kept only while it
+// still carries debt, because a matured PT is redeemable 1:1 and no one
+// opens a new loan against it. The PT's maturity and Pendle market ride
+// on the row (`collateralExpiry`, `pendleMarket`). Every older PT series
+// (PT-sUSDe-27MAR25 … PT-USDe-27NOV25) is paused with zero debt and drops.
 // ============================================================================
 
 const MARKETS_FILE = "./data/inverse-markets.json";
@@ -109,6 +114,21 @@ async function fetchJson(url: string): Promise<any> {
   return res.json();
 }
 
+/** Unix seconds of a PT market's `expiry` (ISO string on the API row). */
+function ptExpiry(m: any): number | undefined {
+  const t = Date.parse(String(m?.expiry ?? ""));
+  return Number.isFinite(t) ? Math.floor(t / 1000) : undefined;
+}
+
+/** A Pendle row is matured when the API says so or its expiry has passed.
+ *  An unreadable expiry counts as matured: the row then needs a live book
+ *  to stay, which is the conservative side. */
+function ptMatured(m: any): boolean {
+  if (m?.isPendleMatured === true) return true;
+  const exp = ptExpiry(m);
+  return exp === undefined || exp <= Math.floor(Date.now() / 1000);
+}
+
 /** Prefer a non-zero on-chain value; otherwise the API fallback. */
 function nonZeroOr(v: string | undefined, fallback: string): string {
   return v !== undefined && v !== "0" ? v : fallback;
@@ -131,8 +151,11 @@ async function fetchChain(
       m?.address &&
       m?.collateral &&
       typeof m?.decimals === "number" &&
-      !m?.isPendle &&
-      (m?.borrowPaused !== true || Number(m?.totalDebt ?? 0) > PAUSED_DEBT_FLOOR),
+      (m?.borrowPaused !== true ||
+        Number(m?.totalDebt ?? 0) > PAUSED_DEBT_FLOOR) &&
+      (!m?.isPendle ||
+        !ptMatured(m) ||
+        Number(m?.totalDebt ?? 0) > PAUSED_DEBT_FLOOR),
   );
   if (candidates.length === 0) {
     console.log(`Inverse: chain ${chainId}: API returned no candidates`);
@@ -208,6 +231,14 @@ async function fetchChain(
           ? r.borrowPaused
           : m.borrowPaused === true,
       name: m.name,
+      ...(m.isPendle
+        ? {
+            collateralExpiry: ptExpiry(m),
+            ...(typeof m.pendleMarket === "string"
+              ? { pendleMarket: m.pendleMarket.toLowerCase() }
+              : {}),
+          }
+        : {}),
     });
   });
 

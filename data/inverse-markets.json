@@ -287,6 +287,66 @@
           "dailyLimit": "500000",
           "borrowPaused": false,
           "name": "swanUSD-DOLA"
+        },
+        {
+          "address": "0xffb150c2d9c4999c99125260bc401763080f4462",
+          "collToken": "0x65bc0a0cf38ecdfc95e553de01af01a56da225ce",
+          "collDecimals": 18,
+          "escrowImplementation": "0xc06053fcad0a0df7cc32289a135bbea9030c010f",
+          "collateralFactorBps": "9200",
+          "liquidationIncentiveBps": "400",
+          "liquidationFactorBps": "10000",
+          "minDebt": "3000",
+          "dailyLimit": "5000000",
+          "borrowPaused": false,
+          "name": "PT-USDe-28FEB27",
+          "collateralExpiry": 1803772800,
+          "pendleMarket": "0xf1f53912c156a8c06927746cb20ba11ecec526ce"
+        },
+        {
+          "address": "0x5013b887de98bbd9ee5ba28c2e23080237d3d6f5",
+          "collToken": "0x2757eea99c54dcb9e319ae00f08fe841e4574450",
+          "collDecimals": 18,
+          "escrowImplementation": "0xc06053fcad0a0df7cc32289a135bbea9030c010f",
+          "collateralFactorBps": "9200",
+          "liquidationIncentiveBps": "400",
+          "liquidationFactorBps": "10000",
+          "minDebt": "3000",
+          "dailyLimit": "5000000",
+          "borrowPaused": false,
+          "name": "PT-USDe-31MAY27",
+          "collateralExpiry": 1811721600,
+          "pendleMarket": "0x00b0d4645233b74fd84f39ea3df52bd0202a1448"
+        },
+        {
+          "address": "0x720c49714696f78ec4473a1a0646c25cf2e6325e",
+          "collToken": "0x9327c9743d06efce3f784049f1aeed3d63a05be6",
+          "collDecimals": 18,
+          "escrowImplementation": "0xc06053fcad0a0df7cc32289a135bbea9030c010f",
+          "collateralFactorBps": "9200",
+          "liquidationIncentiveBps": "400",
+          "liquidationFactorBps": "10000",
+          "minDebt": "3000",
+          "dailyLimit": "5000000",
+          "borrowPaused": false,
+          "name": "PT-USDe-31AUG27",
+          "collateralExpiry": 1819670400,
+          "pendleMarket": "0x1abe622fb6876b98f3aa1cf2ed86a32af954b3f9"
+        },
+        {
+          "address": "0x9a4ead4aad49dc6411b5a53f3191eb66f14c555d",
+          "collToken": "0x247934a535e4a37b95c13feb7efef778e39dc7e5",
+          "collDecimals": 18,
+          "escrowImplementation": "0xc06053fcad0a0df7cc32289a135bbea9030c010f",
+          "collateralFactorBps": "9200",
+          "liquidationIncentiveBps": "400",
+          "liquidationFactorBps": "10000",
+          "minDebt": "3000",
+          "dailyLimit": "5000000",
+          "borrowPaused": false,
+          "name": "PT-USDe-30NOV27",
+          "collateralExpiry": 1827532800,
+          "pendleMarket": "0x3f714e7623c33cd9bf1f30c6f1326a4ea933d45b"
         }
       ]
     }
