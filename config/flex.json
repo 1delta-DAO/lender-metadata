@@ -85,6 +85,18 @@
           "borrowToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
           "collateralSymbol": "stcUSD",
           "borrowSymbol": "USDC"
+        },
+        {
+          "troveManager": "0x254d7A6FCc017Be2dF447CdE9E92eF4c458C1BF5",
+          "lender": "0x6aE851335311E76F57D2B5719FA3eB3EA12f7d1e",
+          "sortedTroves": "0x919f61b0AFa808c148A4296009ea94E3E4384D2F",
+          "dutchDesk": "0xc2b577Af1dDF7B20e8cF6d0164CBF7C7007CCA1E",
+          "leverageZapper": "0x1c0FEB0b97aD3938A0f308CB574D3b56998f0143",
+          "priceOracle": "0x5cC05Ae4270a77a5b4B9f0E4745628867F226847",
+          "collateral": "0x182863131F9a4630fF9E27830d945B1413e347E8",
+          "borrowToken": "0xa3931d71877C0E7a3148CB7Eb4463524FEc27fbD",
+          "collateralSymbol": "yvUSDS-1",
+          "borrowSymbol": "sUSDS"
         }
       ],
       "registry": "0x9117440a7D03238905d1C8908157Bd7a547c77c8"
