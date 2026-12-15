@@ -1880,6 +1880,12 @@
       "name": "Tenbin USDC"
     },
     {
+      "vault": "0x7e843faf8f76ffa7111fff8b189a1be16cb0cb52",
+      "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "version": "v2",
+      "name": "ALTECO Доход USDT"
+    },
+    {
       "vault": "0x7f5b0a5a8517d46967f408c59334ada9a11cb8c3",
       "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "version": "v2",
@@ -2123,6 +2129,12 @@
       "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "version": "v2",
       "name": "Avantgarde USDC Dynamic"
+    },
+    {
+      "vault": "0x8e5ee7baca7729148bca42227acd17ac2a6565a6",
+      "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "version": "v2",
+      "name": "B-Wallet USDC cbBTC"
     },
     {
       "vault": "0x8eb67a509616cd6a7c1b3c8c21d48ff57df3d458",
@@ -3517,6 +3529,12 @@
       "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "version": "v1",
       "name": "SageFlow USDC Core"
+    },
+    {
+      "vault": "0xc5bb69cf4cdd9af860dcac10a11e4bc414cec919",
+      "underlying": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "version": "v1",
+      "name": "Zircuit Finance WETH on Ethereum"
     },
     {
       "vault": "0xc5c44cb3ff1450b5325f212e02ffdfe5c92cf2cf",
@@ -6212,6 +6230,11 @@
       "version": "v2"
     },
     {
+      "vault": "0x534e31b66bdb26956da19f918c1f05d016ddffec",
+      "underlying": "0x20c0000000000000000000006a37da5c996874be",
+      "version": "v2"
+    },
+    {
       "vault": "0x5da225e3a1708b44184d4543a16feeccce5b82f0",
       "underlying": "0x20c0000000000000000000000000000000000000",
       "version": "v2"
@@ -6348,6 +6371,12 @@
       "underlying": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
       "version": "v2",
       "name": "T3tris - USDG"
+    },
+    {
+      "vault": "0x53b904c77199e49362a5ee58ee6ec783b1e0612d",
+      "underlying": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+      "version": "v2",
+      "name": "SHROOM USDG Allocator"
     },
     {
       "vault": "0x564c7e1f23338d031806631f2c1ba3061e4280f0",
@@ -7939,6 +7968,11 @@
       "version": "v2"
     },
     {
+      "vault": "0x4bfa285193d7d5c0381aed072ef4c6737d367068",
+      "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "version": "v2"
+    },
+    {
       "vault": "0x4c0cc7a03396b6e43037ed5c83efa11f25d78981",
       "underlying": "0x960717277e6ca67ad9e8cb262b787fed0e03bbc7",
       "version": "v2",
@@ -8324,6 +8358,12 @@
       "name": "Fluidkey Steakhouse USDC High Yield"
     },
     {
+      "vault": "0x62dc6cd06096b5e3286b18ba1b4003dd38614e91",
+      "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "version": "v2",
+      "name": "Fire Earn Steakhouse High Yield USDC"
+    },
+    {
       "vault": "0x63f965252ef04c56110dc84a23269382639f275b",
       "underlying": "0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4",
       "version": "v2",
@@ -8504,6 +8544,11 @@
       "underlying": "0x5875eee11cf8398102fdad704c9e96607675467a",
       "version": "v1",
       "name": "Kedao SUSDS Vault"
+    },
+    {
+      "vault": "0x6dd04273913d8fb257f26fbb6ca25c0f2d4a6f3b",
+      "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "version": "v2"
     },
     {
       "vault": "0x6e33f57a843c669b133a047d0c5b1f27b7444fac",
@@ -9596,6 +9641,12 @@
       "version": "v2"
     },
     {
+      "vault": "0xb4e1516fa588c191508a8bb918a50d7ab71dddd7",
+      "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "version": "v2",
+      "name": "Bankr Savings USDC"
+    },
+    {
       "vault": "0xb53d416eebaf08298114d7a6840762060f8e00e9",
       "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
       "version": "v2",
@@ -9852,6 +9903,12 @@
       "underlying": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
       "version": "v1",
       "name": "Steakhouse EURC"
+    },
+    {
+      "vault": "0xbeef090e91b333f83f84e057dc858bcc1cdaa612",
+      "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "version": "v2",
+      "name": "TEST USDC Prime"
     },
     {
       "vault": "0xbeef0c0d1f92fc23bfbf5ab27fb3f26c0d838ad2",
@@ -10657,6 +10714,12 @@
       "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
       "version": "v2",
       "name": "DeFi AM USDC Prime"
+    },
+    {
+      "vault": "0xe93b7dc87c65ea9788cb149fafcab00a528fc450",
+      "underlying": "0x4200000000000000000000000000000000000006",
+      "version": "v1",
+      "name": "Zircuit Finance WETH on Base"
     },
     {
       "vault": "0xe93dc1151b9ac046f6f6d6f73834cd53ddfa530e",

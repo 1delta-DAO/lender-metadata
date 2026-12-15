@@ -58,20 +58,6 @@
           "aleBuySellToken": "0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7"
         },
         {
-          "address": "0xb516247596ca36bf32876199fbdcad6b3322330b",
-          "collToken": "0x41d5d79431a913c4ae7d69a668ecdfe5ff9dfb68",
-          "collDecimals": 18,
-          "escrowImplementation": "0x502a7759809bd673cd39a0055beed44b40eaac98",
-          "collateralFactorBps": "3000",
-          "liquidationIncentiveBps": "1000",
-          "liquidationFactorBps": "5000",
-          "minDebt": "3000",
-          "dailyLimit": "25000",
-          "borrowPaused": true,
-          "name": "INV",
-          "aleBuySellToken": "0x41d5d79431a913c4ae7d69a668ecdfe5ff9dfb68"
-        },
-        {
           "address": "0x27b6c301fd441f3345d61b7a4245e1f823c3f9c4",
           "collToken": "0x27b5739e22ad9033bcbf192059122d163b60349d",
           "collDecimals": 18,
@@ -372,6 +358,20 @@
           "aleBuySellToken": "0x865377367054516e17014ccded1e7d814edc9ce4",
           "collateralExpiry": 1827532800,
           "pendleMarket": "0x3f714e7623c33cd9bf1f30c6f1326a4ea933d45b"
+        },
+        {
+          "address": "0x420a3a24d3075c168ed37388aa3b51b228feda5f",
+          "collToken": "0xfe1afc1f92d23225f87b359560fbf49da6e4f8bd",
+          "collDecimals": 18,
+          "escrowImplementation": "0x7c694ea6abad2d78c8dcdda99fe176f06a0464ea",
+          "collateralFactorBps": "8500",
+          "liquidationIncentiveBps": "500",
+          "liquidationFactorBps": "10000",
+          "minDebt": "3000",
+          "dailyLimit": "100000",
+          "borrowPaused": false,
+          "name": "sinvUSD-DOLA",
+          "aleBuySellToken": "0x865377367054516e17014ccded1e7d814edc9ce4"
         }
       ]
     }

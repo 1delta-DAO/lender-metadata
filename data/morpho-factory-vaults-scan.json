@@ -1,33 +1,33 @@
 {
   "scannedTo": {
     "1": {
-      "0x1897a8997241c1cd4bd0698647e4eb7213535c24": 26588089,
-      "0xa1d94f746defa1928926b84fb2596c06926c0405": 26588089,
-      "0xa9c3d3a366466fa809d1ae982fb2c46e5fc41101": 26588089
+      "0x1897a8997241c1cd4bd0698647e4eb7213535c24": 26636660,
+      "0xa1d94f746defa1928926b84fb2596c06926c0405": 26636660,
+      "0xa9c3d3a366466fa809d1ae982fb2c46e5fc41101": 26636660
     },
     "10": {
-      "0x3bb6a6a0bc85b367efe0a5bac81c5e52c892839a": 160583542,
-      "0x6128b680b277bf4df80dfe9d8c55a498660870ef": 160583542
+      "0x3bb6a6a0bc85b367efe0a5bac81c5e52c892839a": 160875225,
+      "0x6128b680b277bf4df80dfe9d8c55a498660870ef": 160875225
     },
     "130": {
       "0xc9b34c108014b44e5a189a830e7e04c56704a0c9": 66016161,
       "0xe9ede3929f43a7062a007c3e8652e4aca610bdc0": 66016161
     },
     "137": {
-      "0xa9c87dab340631c34bb738625c70499e29dddc98": 98706891,
-      "0xc11a53ee9b1ecc7a068d8e40f8f17926584f97cf": 98706891
+      "0xa9c87dab340631c34bb738625c70499e29dddc98": 99095806,
+      "0xc11a53ee9b1ecc7a068d8e40f8f17926584f97cf": 99095806
     },
     "143": {
-      "0x33f20973275b2f574488b18929cd7dcbf1abf275": 129121878,
-      "0x8b2f922162fbb60a6a072cc784a2e4168fb0bb0c": 129121878
+      "0x33f20973275b2f574488b18929cd7dcbf1abf275": 131050040,
+      "0x8b2f922162fbb60a6a072cc784a2e4168fb0bb0c": 131050040
     },
     "480": {
-      "0x4dbb3a642a2146d5413750cca3647086d9ba5f12": 38716267,
-      "0x6846ea318b6b987ee6b28ebfd87c3409f1d13108": 38716267
+      "0x4dbb3a642a2146d5413750cca3647086d9ba5f12": 39006794,
+      "0x6846ea318b6b987ee6b28ebfd87c3409f1d13108": 39006794
     },
     "988": {
-      "0x7fc35488803d49d00a94b206a223f7661898be3a": 49847732,
-      "0xb4ae5673c48621189e2befba96f31912032dd1ae": 49847732
+      "0x7fc35488803d49d00a94b206a223f7661898be3a": 50685299,
+      "0xb4ae5673c48621189e2befba96f31912032dd1ae": 50685299
     },
     "999": {
       "0xd7217e5687ff1071356c780b5fe4803d9d967da7": 53382530,
@@ -37,7 +37,7 @@
       "0x3de400e3f79113194fa5af6ae5c474947e0c82db": 52897286
     },
     "4663": {
-      "0x0fbad98595b0186da120e41f77c102beb49f803c": 133374060
+      "0x0fbad98595b0186da120e41f77c102beb49f803c": 138782042
     },
     "5042": {
       "0x3b0eefabfa22ec7cf2c73877ac16e78d76749f12": 35349287
@@ -48,12 +48,12 @@
       "0xff62a7c278c62ed665133147129245053bbf5918": 67870739
     },
     "42161": {
-      "0x6b46fa3cc9ebf8ab230abac664e37f2966bf7971": 531533892,
-      "0x878988f5f561081deea117717052164ea1ef0c82": 531533892
+      "0x6b46fa3cc9ebf8ab230abac664e37f2966bf7971": 533580170,
+      "0x878988f5f561081deea117717052164ea1ef0c82": 533580170
     },
     "747474": {
-      "0x1c8de6889acee12257899bfeaa2b7e534de32e16": 50021711,
-      "0xfcb8b57e56787bb29e130fca67f3c5a1232975d1": 50021711
+      "0x1c8de6889acee12257899bfeaa2b7e534de32e16": 50606417,
+      "0xfcb8b57e56787bb29e130fca67f3c5a1232975d1": 50606417
     }
   },
   "dormant": {
@@ -663,6 +663,12 @@
         "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
         "version": "v1",
         "name": "Test USDT"
+      },
+      {
+        "vault": "0x3656a5b5dd5f889260c93004a1e60dc50c5c644a",
+        "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "version": "v2",
+        "name": "Rustin Render USDT"
       },
       {
         "vault": "0x3724b3c022f955f4eb2cb2544346351ece122a53",
@@ -1520,6 +1526,12 @@
         "name": "fwUSDT Vault"
       },
       {
+        "vault": "0x7430dc557cbbb6be53f29f83de6f04349d8086df",
+        "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "version": "v2",
+        "name": "High Yield DeFi Opportunities I"
+      },
+      {
         "vault": "0x746e92af3a884739949462443f50e208fa4a1ed1",
         "underlying": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
         "version": "v2"
@@ -1661,10 +1673,9 @@
         "version": "v2"
       },
       {
-        "vault": "0x7e843faf8f76ffa7111fff8b189a1be16cb0cb52",
-        "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-        "version": "v2",
-        "name": "ALTECO Доход USDT"
+        "vault": "0x7d91f68816bf713b902ecfba08089f9592f0d4c1",
+        "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "version": "v2"
       },
       {
         "vault": "0x7f172587b13f85992e8d36c1d8723dfd1bdd931e",
@@ -1799,12 +1810,6 @@
         "name": "Tenor wemUSD/USDC Collateral Vault"
       },
       {
-        "vault": "0x8e5ee7baca7729148bca42227acd17ac2a6565a6",
-        "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-        "version": "v2",
-        "name": "B-Wallet USDC cbBTC"
-      },
-      {
         "vault": "0x8e83c59ce4a3b21f23dfcc75669a8cbb8e374dcc",
         "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
         "version": "v2",
@@ -1904,6 +1909,12 @@
         "underlying": "0x06ea695b91700071b161a434fed42d1dcbad9f00",
         "version": "v2",
         "name": "Test Vault"
+      },
+      {
+        "vault": "0x9812763d1a606bb8c1d5aff439b2bf2bf6c7f00a",
+        "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "version": "v2",
+        "name": "KPK USDT Yield"
       },
       {
         "vault": "0x982ad52f54dc30c74e7838585405a3dc35704d17",
@@ -2382,6 +2393,12 @@
         "name": "Steakhouse EURe"
       },
       {
+        "vault": "0xbeef0883c8e9b00cb29da9ea42aa9c00321eae41",
+        "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "version": "v2",
+        "name": "Steakhouse x Compound USDC"
+      },
+      {
         "vault": "0xbeef08f3396079cd80ca702168afa5cf381ed587",
         "underlying": "0x9a1bfb2b9e3d1959ed11636bc56db0ab7b4473a9",
         "version": "v2",
@@ -2518,12 +2535,6 @@
         "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
         "version": "v1",
         "name": "BlackRock of tomorrow🤡"
-      },
-      {
-        "vault": "0xc5bb69cf4cdd9af860dcac10a11e4bc414cec919",
-        "underlying": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-        "version": "v1",
-        "name": "Zircuit Finance WETH on Ethereum"
       },
       {
         "vault": "0xc71ef24cbe7fc859bd0c1f34eae087acc7aae633",
@@ -4614,11 +4625,6 @@
       {
         "vault": "0x531629722405e5dc02db687f574c299c189bb70d",
         "underlying": "0x20c0000000000000000000000000000000000000",
-        "version": "v2"
-      },
-      {
-        "vault": "0x534e31b66bdb26956da19f918c1f05d016ddffec",
-        "underlying": "0x20c0000000000000000000006a37da5c996874be",
         "version": "v2"
       },
       {
@@ -9660,11 +9666,6 @@
         "version": "v2"
       },
       {
-        "vault": "0x4bfa285193d7d5c0381aed072ef4c6737d367068",
-        "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-        "version": "v2"
-      },
-      {
         "vault": "0x4bfaac66b00ef84e23a959e40d6ae25777c727d6",
         "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
         "version": "v2"
@@ -10954,12 +10955,6 @@
         "version": "v2"
       },
       {
-        "vault": "0x62dc6cd06096b5e3286b18ba1b4003dd38614e91",
-        "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-        "version": "v2",
-        "name": "Fire Earn Steakhouse High Yield USDC"
-      },
-      {
         "vault": "0x62edd47be194233f72c7d492f00368f7a40e009f",
         "underlying": "0x4200000000000000000000000000000000000006",
         "version": "v2",
@@ -11631,11 +11626,6 @@
       },
       {
         "vault": "0x6db106b1ec6b3e16320c9ae958a87f5892bacc7f",
-        "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-        "version": "v2"
-      },
-      {
-        "vault": "0x6dd04273913d8fb257f26fbb6ca25c0f2d4a6f3b",
         "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
         "version": "v2"
       },
@@ -15198,12 +15188,6 @@
         "name": "yi3ld Dollar Vault"
       },
       {
-        "vault": "0xb4e1516fa588c191508a8bb918a50d7ab71dddd7",
-        "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-        "version": "v2",
-        "name": "Bankr Savings USDC"
-      },
-      {
         "vault": "0xb509e21369d16aedee91c8c4cc604d5b6601a937",
         "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
         "version": "v2",
@@ -15671,12 +15655,6 @@
         "vault": "0xbec71f0a6fe21c3938ece04df59b217ff4f57ecc",
         "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
         "version": "v2"
-      },
-      {
-        "vault": "0xbeef090e91b333f83f84e057dc858bcc1cdaa612",
-        "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-        "version": "v2",
-        "name": "TEST USDC Prime"
       },
       {
         "vault": "0xbeef099b7396d0198be355d0e6dc1726670cd9ca",
@@ -18158,12 +18136,6 @@
         "version": "v2"
       },
       {
-        "vault": "0xe93b7dc87c65ea9788cb149fafcab00a528fc450",
-        "underlying": "0x4200000000000000000000000000000000000006",
-        "version": "v1",
-        "name": "Zircuit Finance WETH on Base"
-      },
-      {
         "vault": "0xe942ab9469606c94f79b0dbfd34e726b0c305ce9",
         "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
         "version": "v2"
@@ -19415,6 +19387,11 @@
         "name": "Alpha USDT Core"
       },
       {
+        "vault": "0x0fba69785943cecc563c8373e38054699d84ced6",
+        "underlying": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "version": "v2"
+      },
+      {
         "vault": "0x10c49bf632663f9599b5cacebb2cbe13e7a50970",
         "underlying": "0x59863989d080b22476db95656d0c3cc18be92214",
         "version": "v2"
@@ -20007,6 +19984,12 @@
         "name": "Test Vault 2"
       },
       {
+        "vault": "0xabc8a00ddd6e5b771c6d1f908689e7c25f4c0ded",
+        "underlying": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "version": "v2",
+        "name": "Rustin Poupanca USDC"
+      },
+      {
         "vault": "0xac86ff4f00fa71f3ece98d9fd5e605330389f81f",
         "underlying": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
         "version": "v1",
@@ -20133,6 +20116,11 @@
         "name": "ZZZ"
       },
       {
+        "vault": "0xdcf51f4fa1d6474aaf52196515ba70edfc8983eb",
+        "underlying": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "version": "v2"
+      },
+      {
         "vault": "0xdf8eda1e84e610b550ff46ce0a81364807ba243b",
         "underlying": "0x4b6f1c9e5d470b97181786b26da0d0945a7cf027",
         "version": "v1",
@@ -20185,6 +20173,11 @@
         "underlying": "0x7657543cdba5b886c5cc65409fba2d6abe61efa7",
         "version": "v2",
         "name": "UniPool TAC"
+      },
+      {
+        "vault": "0xe90aed7fa95a51a6a753a729a0c607fa167a5125",
+        "underlying": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "version": "v2"
       },
       {
         "vault": "0xe93234eb6491411f5a82f6f3fbec0196fc981620",
