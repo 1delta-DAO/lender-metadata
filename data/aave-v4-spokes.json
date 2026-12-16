@@ -112,6 +112,12 @@
           "assetId": 17,
           "underlying": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
           "hub": "0xcca852bc40e560adc3b1cc58ca5b55638ce826c9"
+        },
+        {
+          "reserveId": 15,
+          "assetId": 18,
+          "underlying": "0x07041776f5007aca2a54844f50503a18a72a8b68",
+          "hub": "0xcca852bc40e560adc3b1cc58ca5b55638ce826c9"
         }
       ]
     },
@@ -1046,6 +1052,14 @@
           "hub": "0x62d63197660c080236193ca60b70e49a08e90368"
         }
       ]
+    },
+    "0x099de2ae0b5122112549dc4bb868edb66631e937": {
+      "spoke": "0x099de2ae0b5122112549dc4bb868edb66631e937",
+      "oracle": "0x",
+      "label": "Spoke 0x099d..e937",
+      "dynamicConfigKeyMax": 0,
+      "baseHubAttribution": "AAVE_V4_CORE",
+      "reserves": []
     }
   },
   "10": {
