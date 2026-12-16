@@ -25109,6 +25109,50 @@
       "name": "cbETH+vWETH/WETH - 2027-02-26"
     },
     {
+      "marketId": "0x2dccc6bea34f0b397f6c36140191320f04727890b154a635b1b581fd73aeaf29",
+      "loanToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x4429112b3C00b40Cf295db81cfcdE39d7d5ADC1d",
+          "decimals": 6
+        },
+        {
+          "token": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "lltv": "520000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x16bAA3C367CE9772Db44Dea513FC495a99A5C7B6",
+          "decimals": 18
+        }
+      ],
+      "maturity": "1798038000",
+      "rcfThreshold": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x5cc984a093b768b13c70ab9b5dc87c0b7aa078ac09cbff44650999895f78410a",
+      "listed": false,
+      "name": "USDC+MORPHO/USDC - 2026-12-23"
+    },
+    {
       "marketId": "0x2e1f5991fd224fdf3ad078c49ab893495f414cc3bebc2fe69dc2712326142a6c",
       "loanToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "loanDecimals": 6,
@@ -34273,6 +34317,43 @@
       "tenorSeriesId": "eb8d3df5-7432-4542-9213-d89b00880d33",
       "listed": true,
       "name": "USDC+WETH/USDC - 2027-02-26 · Base"
+    },
+    {
+      "marketId": "0xb4f2a5dbcd4a83731754dd4b7e2cc6c316f3d41a4308aa05ba4d52938c5b030f",
+      "loanToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xB00dC134e98bE5F17a723a053a157cCd03654313",
+          "lltv": "770000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0xa7DdFA6FD312F564044300d869A0a87BB3EF8420",
+          "decimals": 18
+        }
+      ],
+      "maturity": "1812758400",
+      "rcfThreshold": "0",
+      "enterGate": "0x51fd809BBd503994982A2aB6f98C68757e518934",
+      "liquidatorGate": "0x51fd809BBd503994982A2aB6f98C68757e518934",
+      "gating": {
+        "enter": "unknown",
+        "liquidator": "unknown",
+        "enterGate": "0x51fd809BBd503994982A2aB6f98C68757e518934",
+        "liquidatorGate": "0x51fd809BBd503994982A2aB6f98C68757e518934"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0xec45858d482e7f44c58d4983ffabf51833695c61ef75d5ae0622f9da299757b3",
+      "listed": false,
+      "name": "CASTLE/USDC - 2027-06-12"
     },
     {
       "marketId": "0xb538386c2b86d1897acfd3e689f32b265f2b0c2e7f8d59be6dfe56af09a99b8c",
