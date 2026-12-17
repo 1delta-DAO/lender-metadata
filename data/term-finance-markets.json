@@ -47,6 +47,29 @@
       "servicingFee": "0"
     },
     {
+      "termRepoId": "0x1027583b3811e90a44a5a60bf4cc501044471352a6890e7f86b5b10983c6b82f",
+      "servicer": "0x431c102796f056731e51e189be06bef02dabf33e",
+      "repoToken": "0xedbc46379149c73c15d28a84bc50b62c6b9f2448",
+      "collateralManager": "0x7d3c9758d891382983759fc22a3976c314110e7b",
+      "purchaseToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "maintenanceRatio": "1250000000000000000",
+          "initialRatio": "1500000000000000000",
+          "decimals": 8,
+          "liquidatedDamages": "80000000000000000"
+        }
+      ],
+      "maturity": "1800460800",
+      "redemptionTimestamp": "1800547200",
+      "name": "USDC / cbBTC — 2027-01-20",
+      "endOfRepurchaseWindow": "1800543600",
+      "redemptionValue": "1000000000000000000",
+      "servicingFee": "0"
+    },
+    {
       "termRepoId": "0x1cc6d989dc11c0f42a17635b26d34dc32992e02cc5919b901edbb38e992130f5",
       "servicer": "0x4ec358e35f174a07ff2aba6831701e1c0e0cd0d2",
       "repoToken": "0xbe22bdf1168886aeab1d8bfb1306941efad327b4",
@@ -254,6 +277,29 @@
       "servicingFee": "0"
     },
     {
+      "termRepoId": "0x5d533fd17f8107f13a88939c8afe58540dcc27fdbdcae5de484220a24707f6fa",
+      "servicer": "0x6d54dfa4bde8b0668f505de8aa13b78b389eddb6",
+      "repoToken": "0x9664fc939dad5e73204084ba1df2c1d38bb5bf3d",
+      "collateralManager": "0xa1f0f901d141439ed1b95d580ca801cf22a024d8",
+      "purchaseToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+          "maintenanceRatio": "1333333333333000000",
+          "initialRatio": "1500000000000000000",
+          "decimals": 6,
+          "liquidatedDamages": "80000000000000000"
+        }
+      ],
+      "maturity": "1799856000",
+      "redemptionTimestamp": "1799942400",
+      "name": "USDC / XAUt — 2027-01-13",
+      "endOfRepurchaseWindow": "1799938800",
+      "redemptionValue": "1000000000000000000",
+      "servicingFee": "0"
+    },
+    {
       "termRepoId": "0x611c7285432811f21256ac8efbacafe1e80a9c3bcd920a2c683ed167a71f6635",
       "servicer": "0x217f891611e6edcfb84c7d500aeb3a23553f9dfe",
       "repoToken": "0x5406e88176bacb90b3b1f64b7a283cdd04628cd8",
@@ -324,6 +370,29 @@
       "auction": "0xb13cef718dd41f5e33189ac7306fa7428ff64f83",
       "offerLocker": "0x8980b95b7eff0467d96699cc320f962058a6670a",
       "bidLocker": "0x6aa80c300850f367453c8b5153bdc8abd7fd883f"
+    },
+    {
+      "termRepoId": "0x82fde958a4a7a74531be1c4a3bdaa4da8cd8eee982c1c438d9051998eb08893e",
+      "servicer": "0x81c39e975cdbf7311601e1177d033f0935f1d19a",
+      "repoToken": "0xe1b33ea3df47bf86d0d5671e3010309484c7b531",
+      "collateralManager": "0xc7ac4132462bb95fae59fd7cfada0050e4121078",
+      "purchaseToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+          "maintenanceRatio": "1333333333333000000",
+          "initialRatio": "1500000000000000000",
+          "decimals": 6,
+          "liquidatedDamages": "80000000000000000"
+        }
+      ],
+      "maturity": "1800460800",
+      "redemptionTimestamp": "1800547200",
+      "name": "USDC / XAUt — 2027-01-20",
+      "endOfRepurchaseWindow": "1800543600",
+      "redemptionValue": "1000000000000000000",
+      "servicingFee": "0"
     },
     {
       "termRepoId": "0x85a1dab087b9bb5c09d6fff71f4d5f01e99e22c314cf3400f1646c8471395e73",
@@ -598,6 +667,29 @@
       "redemptionTimestamp": "1805385600",
       "name": "USDC / XAUt — 2027-03-17",
       "endOfRepurchaseWindow": "1805382000",
+      "redemptionValue": "1000000000000000000",
+      "servicingFee": "0"
+    },
+    {
+      "termRepoId": "0xef9b571d33518050027b0d377ba12b924b55fc45b13536a48866a5f0770deb28",
+      "servicer": "0xd73b21702b4cde3b6e4f4018e201eb03ae5f5fb7",
+      "repoToken": "0xcb47f0eea7c41bbe6b49eb4eddc925be7391c53f",
+      "collateralManager": "0x8853c92796348c6ae43d51fcbed0388344c93134",
+      "purchaseToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+          "maintenanceRatio": "1162790697700000000",
+          "initialRatio": "1300000000000000000",
+          "decimals": 18,
+          "liquidatedDamages": "55000000000000000"
+        }
+      ],
+      "maturity": "1799942400",
+      "redemptionTimestamp": "1800028800",
+      "name": "USDC / weETH — 2027-01-14",
+      "endOfRepurchaseWindow": "1800025200",
       "redemptionValue": "1000000000000000000",
       "servicingFee": "0"
     },
