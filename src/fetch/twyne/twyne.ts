@@ -9,16 +9,20 @@ import { mergeData as deepMergeData } from "../../utils.js";
 // ============================================================================
 // Twyne market registry.
 //
-// Twyne is a CREDIT DELEGATION layer over Aave V3 and Euler V2 — capital never
-// leaves the underlying protocol. A market is a whitelisted triple
-// `(intermediateVault, targetVault, targetAsset)`:
+// Twyne is a CREDIT DELEGATION layer over Aave V3, Euler V2 and Morpho Blue —
+// capital never leaves the underlying protocol. A market is a whitelisted
+// triple `(intermediateVault, targetVault, targetAsset)`:
 //
 //   * the INTERMEDIATE ("credit") vault is an unmodified Euler EVK EVault whose
 //     asset is a RECEIPT token — `eWETH` on the Euler side, a Twyne ERC-20
-//     wrapper around an Aave `aToken` on the Aave side. Credit-LPs deposit
-//     there and their idle borrowing power is what borrowers reserve;
-//   * `targetVault` is where the debt is taken (an Euler eVault, or the Aave V3
-//     Pool) and `targetAsset` is what is borrowed.
+//     wrapper around an Aave `aToken` on the Aave side — or, on the Morpho
+//     side, the RAW collateral token of the Morpho market (Morpho collateral
+//     has no receipt). Credit-LPs deposit there and their idle borrowing power
+//     is what borrowers reserve;
+//   * `targetVault` is where the debt is taken (an Euler eVault, the Aave V3
+//     Pool, or the Morpho Blue singleton) and `targetAsset` is what is
+//     borrowed. A Morpho market is whitelisted by MARKET ID
+//     (`T_SetAllowedMorphoMarket`), and its loan token is the target asset.
 //
 // WHY THIS GENERATOR EXISTS: the roster is NOT discoverable by a getter.
 // `VaultManager` keeps `isIntermediateVault` / `isAllowedTargetAssets` as
@@ -42,6 +46,14 @@ import { mergeData as deepMergeData } from "../../utils.js";
 // moves on its own — Aave's PT eMode thresholds ramp as a PT ages. So the
 // values written here are a SNAPSHOT for display and validation; a consumer
 // sizing a real action must re-read them.
+//
+// VAULTMANAGER v5 (found 2026-12-15): both bounds are keyed by
+// `(intermediateVault, targetAsset)`, no longer by the intermediate vault alone
+// — one credit vault now backs markets with different ceilings (wstETH / WETH
+// 98 %, wstETH / USDC 92 %). The 1-argument getters are GONE, and a failed read
+// here is `undefined` or `'0x'`, which `Number()` turns into NaN. So the bounds
+// come from `liqParams(iv, asset)` and a market whose bounds do not decode
+// FAILS THE CHAIN (the previous roster stays) instead of publishing NaN.
 // ============================================================================
 
 const MARKETS_FILE = "./data/twyne-markets.json";
@@ -49,7 +61,14 @@ const LABELS_FILE = "./data/lender-labels.json";
 const CONFIG_FILE = "./config/twyne.json";
 
 /** `VaultType` as the factory's enum orders it. */
-const VAULT_TYPE = { EULER_V2: 0, AAVE_V3: 1 } as const;
+const VAULT_TYPE = { EULER_V2: 0, AAVE_V3: 1, MORPHO: 2 } as const;
+type VaultTypeName = keyof typeof VAULT_TYPE;
+
+const VENUE_NAME: Record<VaultTypeName, string> = {
+  EULER_V2: "Euler V2",
+  AAVE_V3: "Aave V3",
+  MORPHO: "Morpho",
+};
 
 const DISPLAY = { TWYNE: { name: "Twyne", short: "Twyne" } } as const;
 
@@ -59,6 +78,22 @@ type TwyneChainCfg = {
   vaultManager: string;
   oracleRouter?: string;
   aavePool?: string;
+  /** Morpho Blue singleton — the target vault of every Morpho-side market. */
+  morpho?: string;
+  /**
+   * First block to scan the VaultManager's events from. Set it on chains whose
+   * RPCs cap the `eth_getLogs` range (Arbitrum: 10M blocks) — the scan then
+   * walks `[startBlock, head]` in chunks instead of one full-history request.
+   */
+  startBlock?: number;
+  /** Chunk size for that walk. Default 5M blocks. */
+  logChunk?: number;
+  /**
+   * A keyless endpoint known to serve that walk, tried first (after the
+   * `TWYNE_RPC_URL*` env pins). The shared rotation's Arbitrum endpoints all
+   * refused it; the chain's own `arb1.arbitrum.io/rpc` serves 10M-block ranges.
+   */
+  logRpc?: string;
   [k: string]: any;
 };
 type TwyneConfig = Record<string, Record<string, TwyneChainCfg>>;
@@ -87,6 +122,16 @@ const VAULT_MANAGER_EVENTS = [
       { name: "intermediateVault", type: "address", indexed: true },
       { name: "targetVault", type: "address", indexed: true },
       { name: "targetAsset", type: "address", indexed: true },
+    ],
+  },
+  {
+    type: "event",
+    name: "T_SetAllowedMorphoMarket",
+    inputs: [
+      { name: "targetVault", type: "address", indexed: true },
+      { name: "intermediateVault", type: "address", indexed: true },
+      { name: "marketId", type: "bytes32", indexed: true },
+      { name: "set", type: "bool", indexed: false },
     ],
   },
 ] as const;
@@ -125,18 +170,34 @@ const READ_ABI = [
     outputs: [{ type: "bool" }],
   },
   {
+    // `(externalLiqBuffer, maxTwyneLiqLTV, borrowBuffer)`, all 1e4, the first
+    // two already RAMPED to now. Keyed by (intermediateVault, targetAsset).
     type: "function",
-    name: "maxTwyneLTVs",
+    name: "liqParams",
     stateMutability: "view",
-    inputs: [{ type: "address" }],
-    outputs: [{ type: "uint16" }],
+    inputs: [{ type: "address" }, { type: "address" }],
+    outputs: [{ type: "uint16" }, { type: "uint16" }, { type: "uint16" }],
   },
   {
     type: "function",
-    name: "externalLiqBuffers",
+    name: "isAllowedMorphoMarket",
     stateMutability: "view",
-    inputs: [{ type: "address" }],
-    outputs: [{ type: "uint16" }],
+    inputs: [{ type: "address" }, { type: "address" }, { type: "bytes32" }],
+    outputs: [{ type: "bool" }],
+  },
+  // Morpho Blue
+  {
+    type: "function",
+    name: "idToMarketParams",
+    stateMutability: "view",
+    inputs: [{ type: "bytes32" }],
+    outputs: [
+      { name: "loanToken", type: "address" },
+      { name: "collateralToken", type: "address" },
+      { name: "oracle", type: "address" },
+      { name: "irm", type: "address" },
+      { name: "lltv", type: "uint256" },
+    ],
   },
   // CollateralVaultFactory
   {
@@ -177,7 +238,13 @@ const marketKey = (chainId: string, iv: string, targetAsset: string) =>
  * Order matters: `T_SetIntermediateVault(iv, false)` retires an intermediate
  * vault and every triple under it, so the events cannot be treated as a set.
  */
-async function scanTriples(chainId: string, vaultManager: string) {
+async function scanTriples(
+  chainId: string,
+  vaultManager: string,
+  startBlock?: number,
+  logChunk?: number,
+  logRpc?: string,
+) {
   let logs: any[] = [];
   let lastErr: any;
 
@@ -188,7 +255,9 @@ async function scanTriples(chainId: string, vaultManager: string) {
   // and let an operator pin a known-good archival endpoint. `TWYNE_RPC_URL_<chainId>`
   // wins, then `TWYNE_RPC_URL`, then the shared provider rotation.
   const pinned =
-    process.env[`TWYNE_RPC_URL_${chainId}`] ?? process.env.TWYNE_RPC_URL;
+    process.env[`TWYNE_RPC_URL_${chainId}`] ??
+    process.env.TWYNE_RPC_URL ??
+    logRpc;
   const clients: any[] = [];
   if (pinned) {
     const { createPublicClient, http } = await import("viem");
@@ -204,22 +273,61 @@ async function scanTriples(chainId: string, vaultManager: string) {
 
   for (const client of clients) {
     try {
-      logs = await client.getLogs({
-        address: vaultManager as any,
-        events: VAULT_MANAGER_EVENTS as any,
-        fromBlock: 0n,
-        toBlock: "latest",
-      });
+      if (startBlock === undefined) {
+        logs = await client.getLogs({
+          address: vaultManager as any,
+          events: VAULT_MANAGER_EVENTS as any,
+          fromBlock: 0n,
+          toBlock: "latest",
+        });
+      } else {
+        // Range-capped chain: walk it — ONE EVENT PER REQUEST. Arbitrum's own
+        // endpoint allows 10M blocks for a single value per topic position and
+        // only 100k once topic0 is an OR-list, so the four events are four
+        // walks, merged back into log order afterwards (the replay below is
+        // order-sensitive). An EMPTY CHUNK is legitimate here (the whitelist is
+        // written a handful of times), so only the TOTAL is judged, and one
+        // failed chunk discards this endpoint's whole walk — a roster replayed
+        // from a history with a hole in it is wrong.
+        const head = await client.getBlockNumber();
+        const step = BigInt(logChunk ?? 5_000_000);
+        const walked: any[] = [];
+        for (const event of VAULT_MANAGER_EVENTS) {
+          for (let from = BigInt(startBlock); from <= head; from += step) {
+            const to = from + step - 1n > head ? head : from + step - 1n;
+            walked.push(
+              ...(await client.getLogs({
+                address: vaultManager as any,
+                event: event as any,
+                fromBlock: from,
+                toBlock: to,
+              })),
+            );
+          }
+        }
+        walked.sort((x, y) =>
+          x.blockNumber === y.blockNumber
+            ? Number(x.logIndex) - Number(y.logIndex)
+            : x.blockNumber < y.blockNumber
+              ? -1
+              : 1,
+        );
+        logs = walked;
+      }
       if (logs.length) break;
       lastErr = new Error("empty result (endpoint silently truncated the range)");
     } catch (e) {
       lastErr = e;
+      logs = [];
     }
   }
   if (!logs.length) {
     throw new Error(
       `Twyne: VaultManager whitelist scan returned nothing across ${clients.length} endpoints (${
-        (lastErr as any)?.shortMessage ?? (lastErr as any)?.message ?? "empty result"
+        (lastErr as any)?.details ??
+          (lastErr as any)?.shortMessage ??
+          (lastErr as any)?.message ??
+          "empty result"
       }). Refusing to publish an empty roster.`,
     );
   }
@@ -227,6 +335,9 @@ async function scanTriples(chainId: string, vaultManager: string) {
   const activeIvs = new Set<string>();
   const targetVaults = new Map<string, Set<string>>(); // iv -> targetVaults
   const triples = new Map<string, { iv: string; tv: string; asset: string }>();
+  // Morpho markets are whitelisted by id and — unlike the other two lists —
+  // can be switched OFF again by a later event.
+  const morphoMarkets = new Map<string, { iv: string; tv: string; marketId: string }>();
 
   for (const log of logs) {
     const a = log.args ?? {};
@@ -246,6 +357,12 @@ async function scanTriples(chainId: string, vaultManager: string) {
         tv,
         asset: lower(a.targetAsset),
       });
+    } else if (log.eventName === "T_SetAllowedMorphoMarket") {
+      const iv = lower(a.intermediateVault);
+      const tv = lower(a.targetVault);
+      const key = `${iv}|${tv}|${lower(a.marketId)}`;
+      if (a.set) morphoMarkets.set(key, { iv, tv, marketId: lower(a.marketId) });
+      else morphoMarkets.delete(key);
     }
   }
 
@@ -253,27 +370,51 @@ async function scanTriples(chainId: string, vaultManager: string) {
   // asset is the target vault's own asset, so no `…TargetVaultAsset` event is
   // ever emitted for it. Fold those pairs in, resolving the asset on chain.
   const eulerPairs: { iv: string; tv: string }[] = [];
+  const morphoPairs = new Set(
+    [...morphoMarkets.values()].map((m) => `${m.iv}|${m.tv}`),
+  );
   for (const [iv, tvs] of targetVaults) {
     for (const tv of tvs) {
       const alreadyTripled = [...triples.values()].some(
         (t) => t.iv === iv && t.tv === tv,
       );
-      if (!alreadyTripled) eulerPairs.push({ iv, tv });
+      // A Morpho pair is no Euler pair: its target vault is the singleton,
+      // which has no `asset()`.
+      if (!alreadyTripled && !morphoPairs.has(`${iv}|${tv}`))
+        eulerPairs.push({ iv, tv });
     }
   }
 
-  return { activeIvs, triples: [...triples.values()], eulerPairs };
+  return {
+    activeIvs,
+    triples: [...triples.values()],
+    eulerPairs,
+    morphoMarkets: [...morphoMarkets.values()],
+  };
 }
 
 async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
-  const { activeIvs, triples, eulerPairs } = await scanTriples(
+  const { activeIvs, triples, eulerPairs, morphoMarkets } = await scanTriples(
     chainId,
     cfg.vaultManager,
+    cfg.startBlock,
+    cfg.logChunk,
+    cfg.logRpc,
   );
 
   // NOTE `multicallRetryUniversal` returns RAW VALUES (undefined on failure),
   // not viem's `{ status, result }` wrappers — a failed read is `undefined`.
-  const ok = (v: any) => v !== undefined && v !== null;
+  // …and on some endpoints the empty word `'0x'`, which is truthy and which
+  // `Number()` turns into NaN. Hence the typed guards below.
+  const ok = (v: any) => v !== undefined && v !== null && v !== "0x";
+  const isAddress = (v: any): v is string =>
+    typeof v === "string" && /^0x[0-9a-fA-F]{40}$/.test(v);
+  /** A decoded 1e4-scaled value, or undefined — never NaN. */
+  const bps = (v: any): number | undefined => {
+    if (!ok(v)) return undefined;
+    const n = Number(v);
+    return Number.isInteger(n) && n >= 0 && n <= 10_000 ? n : undefined;
+  };
 
   // Resolve the Euler pairs' debt asset (= the target eVault's own asset).
   const eulerAssets = eulerPairs.length
@@ -289,11 +430,35 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
       })) as any[])
     : [];
 
+  // Resolve each whitelisted Morpho market id to its params. The loan token is
+  // the target asset; the rest is what `createMorphoCollateralVault` takes.
+  const morphoParams = morphoMarkets.length
+    ? ((await multicallRetryUniversal({
+        chain: chainId,
+        calls: morphoMarkets.map((m) => ({
+          address: m.tv,
+          name: "idToMarketParams",
+          args: [m.marketId],
+        })),
+        abi: READ_ABI,
+        allowFailure: true,
+      })) as any[])
+    : [];
+
+  type MorphoParams = {
+    loanToken: string;
+    collateralToken: string;
+    oracle: string;
+    irm: string;
+    lltv: string;
+  };
   type Candidate = {
     iv: string;
     tv: string;
     asset: string;
-    vaultType: "EULER_V2" | "AAVE_V3";
+    vaultType: VaultTypeName;
+    morphoMarketId?: string;
+    morphoMarketParams?: MorphoParams;
   };
   const candidates: Candidate[] = [
     ...triples.map((t) => ({
@@ -313,6 +478,36 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
         ? [{ iv: p.iv, tv: p.tv, asset, vaultType: "EULER_V2" as const }]
         : [];
     }),
+    ...morphoMarkets.flatMap((m, i) => {
+      const p = morphoParams[i];
+      // viem returns a multi-output read as an array.
+      const [loanToken, collateralToken, oracle, irm, lltv] = Array.isArray(p)
+        ? p
+        : [p?.loanToken, p?.collateralToken, p?.oracle, p?.irm, p?.lltv];
+      if (
+        typeof loanToken !== "string" ||
+        typeof collateralToken !== "string" ||
+        /^0x0{40}$/i.test(loanToken) ||
+        lltv === undefined
+      )
+        return [];
+      return [
+        {
+          iv: m.iv,
+          tv: m.tv,
+          asset: lower(loanToken),
+          vaultType: "MORPHO" as const,
+          morphoMarketId: m.marketId,
+          morphoMarketParams: {
+            loanToken: lower(loanToken),
+            collateralToken: lower(collateralToken),
+            oracle: lower(oracle),
+            irm: lower(irm),
+            lltv: BigInt(lltv).toString(),
+          },
+        },
+      ];
+    }),
   ].filter((c) => activeIvs.has(c.iv));
 
   if (!candidates.length) return undefined;
@@ -325,8 +520,6 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
       { address: iv, name: "asset", args: [] },
       { address: iv, name: "symbol", args: [] },
       { address: iv, name: "interestRateModel", args: [] },
-      { address: cfg.vaultManager, name: "maxTwyneLTVs", args: [iv] },
-      { address: cfg.vaultManager, name: "externalLiqBuffers", args: [iv] },
       { address: cfg.vaultManager, name: "isIntermediateVault", args: [iv] },
     ]),
     abi: READ_ABI,
@@ -335,14 +528,12 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
 
   const ivInfo = new Map<string, any>();
   ivs.forEach((iv, i) => {
-    const o = i * 6;
+    const o = i * 4;
     ivInfo.set(iv, {
-      collateralAsset: ok(ivReads[o]) ? lower(ivReads[o]) : undefined,
+      collateralAsset: isAddress(ivReads[o]) ? lower(ivReads[o]) : undefined,
       symbol: ivReads[o + 1],
-      irm: ok(ivReads[o + 2]) ? lower(ivReads[o + 2]) : undefined,
-      maxTwyneLiqLTV: ok(ivReads[o + 3]) ? Number(ivReads[o + 3]) : undefined,
-      externalLiqBuffer: ok(ivReads[o + 4]) ? Number(ivReads[o + 4]) : undefined,
-      registered: Boolean(ivReads[o + 5]),
+      irm: isAddress(ivReads[o + 2]) ? lower(ivReads[o + 2]) : undefined,
+      registered: ivReads[o + 3] === true,
     });
   });
 
@@ -366,10 +557,10 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
   collAssets.forEach((c, i) => {
     const o = i * 3;
     collInfo.set(c, {
-      underlying: ok(collReads[o]) ? lower(collReads[o]) : undefined,
+      underlying: isAddress(collReads[o]) ? lower(collReads[o]) : undefined,
       // Only the Aave wrapper answers this; an eToken does not, and its
       // `undefined` is how we tell the two integrations apart downstream.
-      aToken: ok(collReads[o + 1]) ? lower(collReads[o + 1]) : undefined,
+      aToken: isAddress(collReads[o + 1]) ? lower(collReads[o + 1]) : undefined,
       symbol: collReads[o + 2],
     });
   });
@@ -392,7 +583,12 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
   underlyings.forEach((u, i) => {
     const o = i * 2;
     underInfo.set(u, {
-      maturity: ok(maturityReads[o]) ? Number(maturityReads[o]) : undefined,
+      // A positive integer only: `Number('0x')` is NaN and NaN is truthy
+      // enough to be written, never to be compared.
+      maturity:
+        ok(maturityReads[o]) && Number(maturityReads[o]) > 0
+          ? Number(maturityReads[o])
+          : undefined,
       symbol: maturityReads[o + 1],
     });
   });
@@ -415,37 +611,58 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
   });
 
   // Per-candidate: still whitelisted? eMode category? beacon for the target?
+  // And the LTV bounds, which v5 keys by (intermediateVault, targetAsset).
+  const PER = 4;
   const perMarket = (await multicallRetryUniversal({
     chain: chainId,
     calls: candidates.flatMap((c) => {
       const coll = ivInfo.get(c.iv)?.collateralAsset ?? c.iv;
-      return c.vaultType === "AAVE_V3"
-        ? [
-            {
-              address: cfg.vaultManager,
-              name: "isAllowedTargetAssets",
-              args: [c.iv, c.tv, c.asset],
-            },
-            {
-              address: cfg.collateralVaultFactory,
-              name: "categoryId",
-              args: [c.tv, coll, c.asset],
-            },
-            {
-              address: cfg.collateralVaultFactory,
-              name: "collateralVaultBeacon",
-              args: [c.tv],
-            },
-          ]
-        : [
-            {
-              address: cfg.vaultManager,
-              name: "isAllowedTargetVault",
-              args: [c.iv, c.tv],
-            },
-            { address: cfg.collateralVaultFactory, name: "collateralVaultBeacon", args: [c.tv] },
-            { address: cfg.collateralVaultFactory, name: "collateralVaultBeacon", args: [c.tv] },
-          ];
+      const beacon = {
+        address: cfg.collateralVaultFactory,
+        name: "collateralVaultBeacon",
+        args: [c.tv],
+      };
+      const params = {
+        address: cfg.vaultManager,
+        name: "liqParams",
+        args: [c.iv, c.asset],
+      };
+      if (c.vaultType === "AAVE_V3")
+        return [
+          {
+            address: cfg.vaultManager,
+            name: "isAllowedTargetAssets",
+            args: [c.iv, c.tv, c.asset],
+          },
+          {
+            address: cfg.collateralVaultFactory,
+            name: "categoryId",
+            args: [c.tv, coll, c.asset],
+          },
+          beacon,
+          params,
+        ];
+      if (c.vaultType === "MORPHO")
+        return [
+          {
+            address: cfg.vaultManager,
+            name: "isAllowedMorphoMarket",
+            args: [c.tv, c.iv, c.morphoMarketId],
+          },
+          beacon,
+          beacon,
+          params,
+        ];
+      return [
+        {
+          address: cfg.vaultManager,
+          name: "isAllowedTargetVault",
+          args: [c.iv, c.tv],
+        },
+        beacon,
+        beacon,
+        params,
+      ];
     }),
     abi: READ_ABI,
     allowFailure: true,
@@ -453,12 +670,54 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
 
   const markets: any[] = [];
   candidates.forEach((c, i) => {
-    const o = i * 3;
-    const allowed = Boolean(perMarket[o]);
+    const o = i * PER;
+    const allowed = perMarket[o] === true;
     const iv = ivInfo.get(c.iv);
     if (!allowed || !iv?.registered || !iv.collateralAsset) return;
     const coll = collInfo.get(iv.collateralAsset) ?? {};
-    const und = coll.underlying ? underInfo.get(coll.underlying) : undefined;
+    // Morpho collateral has no receipt layer: the credit vault's asset IS the
+    // market's collateral token, and whatever its own `asset()` answers (a
+    // savings share answers ITS underlying) is not something a position holds.
+    const underlying =
+      c.vaultType === "MORPHO" ? iv.collateralAsset : coll.underlying;
+    if (
+      c.vaultType === "MORPHO" &&
+      c.morphoMarketParams!.collateralToken !== iv.collateralAsset
+    ) {
+      // The vault initializer requires this equality (`AssetMismatch`), so a
+      // whitelisted market that fails it can never be opened.
+      console.log(
+        `Twyne: chain ${chainId}: Morpho market ${c.morphoMarketId} collateral ` +
+          `${c.morphoMarketParams!.collateralToken} != credit vault asset ${iv.collateralAsset} — dropped`,
+      );
+      return;
+    }
+    if (!underlying) return;
+    const und = underInfo.get(underlying);
+    const undSymbol = c.vaultType === "MORPHO" ? coll.symbol : und?.symbol;
+
+    // THE BOUNDS. An undecodable answer fails the chain: the alternative that
+    // shipped before was `Number('0x')` = NaN in the roster, which the fetcher
+    // reads as "no band" and drops the market.
+    const lp = perMarket[o + 3];
+    const externalLiqBuffer = bps(Array.isArray(lp) ? lp[0] : undefined);
+    const maxTwyneLiqLTV = bps(Array.isArray(lp) ? lp[1] : undefined);
+    const borrowBuffer = bps(Array.isArray(lp) ? lp[2] : undefined);
+    if (externalLiqBuffer === undefined || maxTwyneLiqLTV === undefined) {
+      throw new Error(
+        `Twyne: chain ${chainId}: liqParams(${c.iv}, ${c.asset}) did not decode ` +
+          `(${String(lp)}). Refusing to publish a roster without LTV bounds.`,
+      );
+    }
+    // A whitelisted triple with no ceiling set is not a market yet (governance
+    // whitelists first and sets the bounds later) — and a 0 ceiling would
+    // publish a band no LTV can satisfy.
+    if (maxTwyneLiqLTV === 0) {
+      console.log(
+        `Twyne: chain ${chainId}: ${c.iv} / ${c.asset} has no max LTV set — skipped`,
+      );
+      return;
+    }
 
     markets.push({
       key: marketKey(chainId, c.iv, c.asset),
@@ -467,20 +726,31 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
       targetVault: c.tv,
       targetAsset: c.asset,
       collateralAsset: iv.collateralAsset,
-      underlyingAsset: coll.underlying,
-      ...(coll.aToken ? { aToken: coll.aToken } : {}),
-      ...(c.vaultType === "AAVE_V3" && ok(perMarket[o + 1])
+      underlyingAsset: underlying,
+      ...(coll.aToken && c.vaultType === "AAVE_V3" ? { aToken: coll.aToken } : {}),
+      // 0 is a real answer on Aave: NO eMode, the plain reserve threshold
+      // applies (wstETH / USDC). It must be published, not dropped.
+      ...(c.vaultType === "AAVE_V3" && bps(perMarket[o + 1]) !== undefined
         ? { categoryId: Number(perMarket[o + 1]) }
         : {}),
-      ...(ok(perMarket[o + 2]) ? { beacon: lower(perMarket[o + 2]) } : {}),
-      maxTwyneLiqLTV: iv.maxTwyneLiqLTV,
-      externalLiqBuffer: iv.externalLiqBuffer,
+      ...(c.vaultType === "MORPHO"
+        ? {
+            morphoMarketId: c.morphoMarketId,
+            morphoMarketParams: c.morphoMarketParams,
+          }
+        : {}),
+      ...(isAddress(perMarket[o + 2]) ? { beacon: lower(perMarket[o + 2]) } : {}),
+      maxTwyneLiqLTV,
+      externalLiqBuffer,
+      ...(borrowBuffer !== undefined ? { borrowBuffer } : {}),
       ...(iv.irm ? { creditIrm: iv.irm } : {}),
       // Present ONLY when the collateral is fixed-term. Its absence is
       // meaningful: it says the market has no maturity, not that we failed to
       // read one.
-      ...(und?.maturity ? { collateralMaturity: und.maturity } : {}),
-      symbol: und?.symbol ?? coll.symbol ?? iv.symbol,
+      ...(c.vaultType !== "MORPHO" && und?.maturity
+        ? { collateralMaturity: und.maturity }
+        : {}),
+      symbol: undSymbol ?? coll.symbol ?? iv.symbol,
       // COLLATERAL / DEBT, then the external venue.
       //
       // Collateral first, deliberately, and the opposite of `llamalend-markets`
@@ -492,9 +762,9 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
       //
       // The debt half is what makes the label an IDENTITY: without it the three
       // Euler eWETH markets are all "WETH / Euler V2".
-      name: `${und?.symbol ?? coll.symbol ?? "?"} / ${
+      name: `${undSymbol ?? coll.symbol ?? "?"} / ${
         targetSymbol.get(lower(c.asset)) ?? "?"
-      } · ${c.vaultType === "AAVE_V3" ? "Aave V3" : "Euler V2"}`,
+      } · ${VENUE_NAME[c.vaultType]}`,
     });
   });
 
@@ -503,7 +773,8 @@ async function fetchChain(chainId: string, cfg: TwyneChainCfg) {
   // publish a roster where one key means two different debt venues.
   const byKey = new Map<string, string>();
   for (const m of markets) {
-    const triple = `${m.intermediateVault}|${m.targetVault}|${m.targetAsset}`;
+    // The Morpho market id is part of a Morpho market's identity.
+    const triple = `${m.intermediateVault}|${m.targetVault}|${m.targetAsset}|${m.morphoMarketId ?? ""}`;
     const seen = byKey.get(m.key);
     if (seen && seen !== triple) {
       throw new Error(

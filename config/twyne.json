@@ -25,7 +25,28 @@
         "AAVE_V3": {
           "deleverage": "0x229fE10bC00bBE99Ac99703647D4f74F31605e91"
         }
-      }
+      },
+      "assetZap": "0x1a4De2Ef2d396B5d506e11070c6Df32FB663A7B2"
+    },
+    "42161": {
+      "evc": "0xef39D6493884C4C84D38a4bFF879Ce16CEdE702a",
+      "collateralVaultFactory": "0xb85f30DA4738F11fD94C1f7E6cd69d4aB41C0832",
+      "vaultManager": "0x01E93F81E481877a61888544821eD7fA92b0ADEe",
+      "oracleRouter": "0x675EF95C9EBd651015b97EE7C1327d2eB20449C9",
+      "healthStatsViewer": "0x001AE501597CbCdfAC7673ca33a09D600C504818",
+      "morpho": "0x6c247b1F6182318877311737BaC0844bAa518F5e",
+      "swapper": "0x6eE488A00A2ef1E2764cD7245F8a77C40060A7C7",
+      "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+      "startBlock": 511922817,
+      "operators": {
+        "MORPHO": {
+          "leverage": "0x48b21c492DF5359C433381CC2557072d5ba3fD4E",
+          "deleverage": "0x51Cadf17943D56971b1AC46fbb09986Ece54DE9A",
+          "teleport": "0xFf144562f9996AdFf0f2feC080bd464B3e181ca4"
+        }
+      },
+      "logRpc": "https://arb1.arbitrum.io/rpc",
+      "assetZap": "0xc0Cc684Af1423f5cdC29CDC72BaaBE7931Bd191F"
     }
   }
 }
