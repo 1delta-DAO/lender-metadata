@@ -1880,6 +1880,12 @@
       "name": "Tenbin USDC"
     },
     {
+      "vault": "0x7d91f68816bf713b902ecfba08089f9592f0d4c1",
+      "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "version": "v2",
+      "name": "Siqure Asset Core USDC"
+    },
+    {
       "vault": "0x7e843faf8f76ffa7111fff8b189a1be16cb0cb52",
       "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
       "version": "v2",
@@ -2955,6 +2961,12 @@
       "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "version": "v2",
       "name": "Steakhouse Prime USDC"
+    },
+    {
+      "vault": "0xbeef0883c8e9b00cb29da9ea42aa9c00321eae41",
+      "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "version": "v2",
+      "name": "Steakhouse x Compound USDC"
     },
     {
       "vault": "0xbeef08db223ad823164a4b13cbd6bd8b5d507b41",
@@ -4462,6 +4474,12 @@
       "underlying": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
       "version": "v2",
       "name": "Sentora x Spark RLUSD"
+    },
+    {
+      "vault": "0xfd1b4b63a9fb42f74c5640da366a33cacfbe15c6",
+      "underlying": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "version": "v2",
+      "name": "Sentora RLUSD Syrup"
     },
     {
       "vault": "0xfd70693888be43fa07589b95901b06010516fd5d",
@@ -8198,6 +8216,12 @@
       "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
       "version": "v2",
       "name": "CKTestVault"
+    },
+    {
+      "vault": "0x59ec7a35fa89d5f21e3100a2638772bef7e029d7",
+      "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "version": "v2",
+      "name": "USDbist"
     },
     {
       "vault": "0x5a26dc8b78fb1177de1dc9fe339484ef3e2c40cd",
