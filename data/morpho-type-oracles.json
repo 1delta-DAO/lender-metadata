@@ -2655,6 +2655,13 @@
         "collateralAssetDecimals": 18
       },
       {
+        "oracle": "0x605917df4206bec853b6a9da272007b2d5d599be",
+        "loanAsset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "collateralAsset": "0xcb7cfbcd9d3bf3333ebffcb04ff8a6888c348f96",
+        "loanAssetDecimals": 6,
+        "collateralAssetDecimals": 18
+      },
+      {
         "oracle": "0xaDCf2842253E6880da41A35172E31EaDD2E80545",
         "loanAsset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
         "collateralAsset": "0xcb95d32b87d2eceb196af2152147de371af3c7c9",
@@ -2786,6 +2793,13 @@
         "collateralAsset": "0xd3fd63209fa2d55b07a0f6db36c2f43900be3094",
         "loanAssetDecimals": 6,
         "collateralAssetDecimals": 18
+      },
+      {
+        "oracle": "0x2e803b1de0a1b283d2d894f9950c3e77beae7abf",
+        "loanAsset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "collateralAsset": "0xd59836101ff3b1dfb1da95ba541a68ae3d5fd76e",
+        "loanAssetDecimals": 6,
+        "collateralAssetDecimals": 6
       },
       {
         "oracle": "0x3c7929733bc13bfcb76c301f68b6e44d590514e3",
@@ -3052,6 +3066,13 @@
         "collateralAsset": "0x19ebb35279a16207ec4ba82799cc64715065f7f6",
         "loanAssetDecimals": 18,
         "collateralAssetDecimals": 6
+      },
+      {
+        "oracle": "0x530a6137b6ad44a039fb93d6fc39dc09dfa0395f",
+        "loanAsset": "0xab5eb14c09d416f0ac63661e57edb7aecdb9befa",
+        "collateralAsset": "0x657d9aba1dbb59e53f9f3ecaa878447dcfc96dcb",
+        "loanAssetDecimals": 18,
+        "collateralAssetDecimals": 18
       },
       {
         "oracle": "0xdf5221c78e7604be9066391fdde8b6ba03698d4a",
@@ -3943,6 +3964,13 @@
         "collateralAssetDecimals": 18
       },
       {
+        "oracle": "0xb7e9c3d06de5c812e91b6bf366aa5d6b33662c10",
+        "loanAsset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "collateralAsset": "0xd59836101ff3b1dfb1da95ba541a68ae3d5fd76e",
+        "loanAssetDecimals": 6,
+        "collateralAssetDecimals": 6
+      },
+      {
         "oracle": "0x5902cbd043cdb396af49c9c8d2ad405b28ba8629",
         "loanAsset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
         "collateralAsset": "0xd5d6840ed95f58faf537865dca15d5f99195f87a",
@@ -3975,6 +4003,13 @@
         "loanAsset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
         "collateralAsset": "0xfba26f44459fb83d98c9a8c8fddca7cadca18a85",
         "loanAssetDecimals": 6,
+        "collateralAssetDecimals": 18
+      },
+      {
+        "oracle": "0x9b41af43adbebf0370b0c0c9b157d5bc80432e84",
+        "loanAsset": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
+        "collateralAsset": "0x49080d5e26227b5c98e0662a7498a9dd60c56b06",
+        "loanAssetDecimals": 18,
         "collateralAssetDecimals": 18
       },
       {
@@ -6608,6 +6643,13 @@
         "oracle": "0x2c39fc15de5e85594504a3c1ed4c25a85c58f40d",
         "loanAsset": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
         "collateralAsset": "0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2",
+        "loanAssetDecimals": 6,
+        "collateralAssetDecimals": 18
+      },
+      {
+        "oracle": "0x3d2e9a1c90d0fa051028cb38b72fd4d2483bf2e4",
+        "loanAsset": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
+        "collateralAsset": "0x217ef6d9b7c9d99e9086e8394245e87325404cf0",
         "loanAssetDecimals": 6,
         "collateralAssetDecimals": 18
       },
@@ -10375,6 +10417,13 @@
         "collateralAssetDecimals": 18
       },
       {
+        "oracle": "0x7ee4407c061317d806d49caf35f09264f4aa4c9a",
+        "loanAsset": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+        "collateralAsset": "0x02d4f668c91d8fc97fe2b47229c309ff7bce55a9",
+        "loanAssetDecimals": 6,
+        "collateralAssetDecimals": 18
+      },
+      {
         "oracle": "0x3a55487d869293412ef80fbe9246d0aeff855a60",
         "loanAsset": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
         "collateralAsset": "0x0339f5459fc690ac85f1782e15782a151b4a9e1b",
@@ -11453,6 +11502,13 @@
         "collateralAssetDecimals": 6
       },
       {
+        "oracle": "0x49d38303f2cec88b2bb631d8ac76fd6d39f24343",
+        "loanAsset": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+        "collateralAsset": "0x408c14038a04f7bd235329e26d2bf569ee20e250",
+        "loanAssetDecimals": 6,
+        "collateralAssetDecimals": 18
+      },
+      {
         "oracle": "0x3a11e5919e1e742bbe7b2a501a1a70b60957fd38",
         "loanAsset": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
         "collateralAsset": "0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f",
@@ -12254,6 +12310,13 @@
         "oracle": "0x82ec0cdcc0d07a737cdcd6b0a88bf1e21914391a",
         "loanAsset": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
         "collateralAsset": "0x82ec0cdcc0d07a737cdcd6b0a88bf1e21914391a",
+        "loanAssetDecimals": 6,
+        "collateralAssetDecimals": 18
+      },
+      {
+        "oracle": "0x24422f0dc3f113d4d2c7ff57e87b1b35098ae1d4",
+        "loanAsset": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+        "collateralAsset": "0x84cab63bc87912e71ad199ff14a0ba45de68fef8",
         "loanAssetDecimals": 6,
         "collateralAssetDecimals": 18
       },
@@ -16292,6 +16355,27 @@
         "collateralAsset": "0xffef0af5afb51574eeb4774a295823c1f596493f",
         "loanAssetDecimals": 18,
         "collateralAssetDecimals": 18
+      },
+      {
+        "oracle": "0x00599e91ff8dab25aae94e5def763dac3d34724f",
+        "loanAsset": "0xa16d5db80a45157e0e451750b81ff0cc0b61d558",
+        "collateralAsset": "0x41ca7586cc1311807b4605fbb748a3b8862b42b5",
+        "loanAssetDecimals": 18,
+        "collateralAssetDecimals": 6
+      },
+      {
+        "oracle": "0x68cfd55796cdef88442fcbc72af59e286a9ba6bd",
+        "loanAsset": "0xa16d5db80a45157e0e451750b81ff0cc0b61d558",
+        "collateralAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "loanAssetDecimals": 18,
+        "collateralAssetDecimals": 6
+      },
+      {
+        "oracle": "0xf215a03c518bdb8069c070e8737a9c648d7f9a74",
+        "loanAsset": "0xa16d5db80a45157e0e451750b81ff0cc0b61d558",
+        "collateralAsset": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+        "loanAssetDecimals": 18,
+        "collateralAssetDecimals": 6
       },
       {
         "oracle": "0xfBd704607e27960BEe6dA5db68f142068215Cb7f",
