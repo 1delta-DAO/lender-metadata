@@ -2860,26 +2860,20 @@
       {
         "cToken": "0x42778d0962884510b85d4d1b30dfe9e9dd270446",
         "underlying": "0x0000000000000000000000000000000000000000",
-        "mintPaused": false,
         "borrowPaused": false
       },
       {
         "cToken": "0x3d592e26050e132ee3d1504aca74f0f4ed75e5cc",
         "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0xe3502f1c2450ed1bb87b87a84af6742f60f41368",
-        "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-        "mintPaused": false,
-        "borrowPaused": false
+        "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7"
       },
       {
         "cToken": "0x5096e5cf4f151052acd615b2635e7fdb6db0763c",
-        "underlying": "0x6b175474e89094c44da98b954eedeac495271d0f",
-        "mintPaused": false,
-        "borrowPaused": false
+        "underlying": "0x6b175474e89094c44da98b954eedeac495271d0f"
       },
       {
         "cToken": "0xf5d682d42e16550cc5d8f48193243103d2ceaf0a",
@@ -2919,9 +2913,7 @@
       },
       {
         "cToken": "0xbc6590a7b15513e4d649b158393175a839f27ed8",
-        "underlying": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
-        "mintPaused": false,
-        "borrowPaused": false
+        "underlying": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee"
       },
       {
         "cToken": "0xe550a6f792a8b6c07555378ea74063021885a33e",
@@ -2932,14 +2924,12 @@
       {
         "cToken": "0xf7bb299dc8e627eaec4282ffc236e085aef8faf3",
         "underlying": "0xd4e75971eaf78a8d93d96df530f1fff5f9f53288",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0x86208af42580823401b504b341150c92cc99c69a",
         "underlying": "0x7baf258049cc8b9a78097723dc19a8b103d4098f",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0xdca98947c3c9cf0b3cf448b6a03f991598fb9460",
@@ -3010,8 +3000,7 @@
       {
         "cToken": "0x09ec28782a71627b61dce160fc0fbbc1edbd2a6d",
         "underlying": "0xb07b9fdd62dc478e521e8bde3630a777725b0eb4",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0x3d9b5399059d36644b8b67860439af221c67b273",
@@ -4705,9 +4694,7 @@
     "1": [
       {
         "cToken": "0x8716554364f20bca783cb2baa744d39361fd1d8d",
-        "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
-        "mintPaused": false,
-        "borrowPaused": false
+        "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
       },
       {
         "cToken": "0x7c8ff7d2a1372433726f879bd945ffb250b94c65",
@@ -4718,8 +4705,7 @@
       {
         "cToken": "0x17c07e0c232f2f80dfdbd7a95b942d893a4c5acb",
         "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0x8c3e3821259b82ffb32b2450a95d2dcbf161c24e",
@@ -4736,7 +4722,6 @@
       {
         "cToken": "0xd8add9b41d4e1cd64edad8722ab0ba8d35536657",
         "underlying": "0x6b175474e89094c44da98b954eedeac495271d0f",
-        "mintPaused": false,
         "borrowPaused": false
       },
       {
@@ -4760,8 +4745,7 @@
       {
         "cToken": "0x256addbe0a387c98f487e44b85c29eb983413c5e",
         "underlying": "0xec53bf9167f50cdeb3ae105f56099aaab9061f83",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0x325ceb02fe1c2ff816a83a5770ea0e88e2faecf2",
@@ -4778,7 +4762,6 @@
       {
         "cToken": "0x0c6b19287999f1e31a5c0a44393b24b62d2c0468",
         "underlying": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
-        "mintPaused": false,
         "borrowPaused": false
       },
       {
@@ -4802,8 +4785,7 @@
       {
         "cToken": "0x475d0c68a8cd275c15d1f01f4f291804e445f677",
         "underlying": "0x310b7ea7475a0b449cfd73be81522f1b88efafaa",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0x520d67226bc904ac122dce66ed2f8f61aa1ed764",
@@ -4820,7 +4802,6 @@
       {
         "cToken": "0xc42e4bfb996ed35235bda505430cbe404eb49f77",
         "underlying": "0x917cee801a67f933f2e6b33fc0cd1ed2d5909d88",
-        "mintPaused": false,
         "borrowPaused": false
       },
       {
@@ -5583,27 +5564,20 @@
     "1": [
       {
         "cToken": "0x4a240f0ee138697726c8a3e43efe6ac3593432cb",
-        "underlying": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
-        "mintPaused": false,
-        "borrowPaused": false
+        "underlying": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
       },
       {
         "cToken": "0xc82780db1257c788f262fbbda960b3706dfdcaf2",
         "underlying": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-        "mintPaused": false,
         "borrowPaused": false
       },
       {
         "cToken": "0xb4933af59868986316ed37fa865c829eba2df0c7",
-        "underlying": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
-        "mintPaused": false,
-        "borrowPaused": false
+        "underlying": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee"
       },
       {
         "cToken": "0x76697f8eaea4be01c678376aab97498ee8f80d5c",
-        "underlying": "0x6ee2b5e19ecba773a352e5b21415dc419a700d1d",
-        "mintPaused": false,
-        "borrowPaused": false
+        "underlying": "0x6ee2b5e19ecba773a352e5b21415dc419a700d1d"
       },
       {
         "cToken": "0xdb6c345f864883a8f4cae87852ac342589e76d1b",
@@ -5661,15 +5635,12 @@
     "1": [
       {
         "cToken": "0x62d9e2010cff87bae05b91d5e04605ef864abc3b",
-        "underlying": "0x8a47b431a7d947c6a3ed6e42d501803615a97eaa",
-        "mintPaused": false,
-        "borrowPaused": false
+        "underlying": "0x8a47b431a7d947c6a3ed6e42d501803615a97eaa"
       },
       {
         "cToken": "0xcca202a95e8096315e3f19e46e19e1b326634889",
         "underlying": "0xe00bd3df25fb187d6abbb620b3dfd19839947b81",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0x0792b9c60c728c1d2fd6665b3d7a08762a9b28e0",
@@ -5796,26 +5767,21 @@
       {
         "cToken": "0x27a94869341838d5783368a8503fda5fbcd7987c",
         "underlying": "0x0000000000000000000000000000000000000000",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0x85166b72c87697a6acff24101b43fd54fe28a179",
         "underlying": "0x6b175474e89094c44da98b954eedeac495271d0f",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0x5cfad792c4df1323188180778aec58e00eace32a",
         "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-        "mintPaused": false,
-        "borrowPaused": false
+        "mintPaused": false
       },
       {
         "cToken": "0xf8e5b9738bf63adfff36a849f9b9c9617c8d8c1f",
-        "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-        "mintPaused": false,
-        "borrowPaused": false
+        "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
       },
       {
         "cToken": "0xc12b9d620bfcb48be3e0ccbf0ea80c717333b46f",
