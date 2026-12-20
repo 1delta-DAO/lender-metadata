@@ -17,7 +17,8 @@ const v = (vault: string, name?: string): MorphoTypeVault => ({
 
 describe("factory vaults", () => {
   it("covers exactly the Morpho API chains", () => {
-    // margin-fetcher's MORPHO_READ_API_BLUE_CHAINS, as of 2026-12-08.
+    // margin-fetcher's MORPHO_READ_API_BLUE_CHAINS, as of 2026-12-18 (X Layer
+    // added).
     expect([...MORPHO_API_CHAIN_IDS].sort()).toEqual(
       [
         "1",
@@ -25,6 +26,7 @@ describe("factory vaults", () => {
         "130",
         "137",
         "143",
+        "196",
         "480",
         "988",
         "999",

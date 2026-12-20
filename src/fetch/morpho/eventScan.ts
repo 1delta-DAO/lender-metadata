@@ -122,6 +122,19 @@ const SPAN_CANDIDATES = [
 // dozen calls. A full-history scan at these spans would not, which is why they
 // are offered only then.
 const INCREMENTAL_SPAN_CANDIDATES = [...SPAN_CANDIDATES, 5_000n, 2_000n, 1_000n];
+// Last resort for an incremental scan: every public X Layer RPC answers
+// "block range greater than 100 max" (rpc.xlayer.tech, xlayerrpc.okx.com,
+// drpc, sentio, thirdweb; measured 2026-12-18), and its explorer is not a
+// Blockscout. 99, not 100: a chunk is [from, from + span] inclusive.
+const NARROW_SPAN = 99n;
+// Narrow chunks run a few at a time (rpc.xlayer.tech serves ~8 getLogs a
+// second however many are in flight), and one run covers at most this many.
+// At 1 s blocks a day is 864 chunks, about two minutes, and the factory scan
+// gives a scan four. A scan that times out keeps its old cursor, so an
+// unbounded one would never catch up after a missed night; a bounded one
+// returns the block it reached and the next run continues from there.
+const NARROW_CONCURRENCY = 6;
+const NARROW_MAX_CHUNKS_PER_RUN = 1_200;
 
 /**
  * Largest candidate span `client` accepts for a getLogs call. A full scan
@@ -146,7 +159,11 @@ async function probeSpan(
   const candidates =
     need === undefined
       ? spans
-      : [need > 0n ? need : 1n, ...spans.filter((s) => s < need)];
+      : [
+          need > 0n ? need : 1n,
+          ...spans.filter((s) => s < need),
+          ...(need > NARROW_SPAN ? [NARROW_SPAN] : []),
+        ];
   for (const span of candidates) {
     let from: bigint;
     let to: bigint;
@@ -363,6 +380,29 @@ export async function scanContractEvents(
   // count is ~range/span; give it 3x headroom for retries/bisection.
   const chunksNeeded = Number((latest - deploy) / (span + 1n)) + 1;
   state.budget = Math.max(MAX_LOG_CALLS, Math.ceil(chunksNeeded * 3));
+
+  if (span <= NARROW_SPAN && latest - deploy > span) {
+    const ranges: [bigint, bigint][] = [];
+    for (
+      let from = deploy;
+      from <= latest && ranges.length < NARROW_MAX_CHUNKS_PER_RUN;
+      from += span + 1n
+    )
+      ranges.push([from, from + span > latest ? latest : from + span]);
+    const reached = ranges[ranges.length - 1][1];
+    for (let i = 0; i < ranges.length; i += NARROW_CONCURRENCY) {
+      // Logs are handed on in block order, whatever order the calls return.
+      const found = await Promise.all(
+        ranges.slice(i, i + NARROW_CONCURRENCY).map(async ([from, to]) => {
+          const logs: any[] = [];
+          await scanChunk(client, address, event, from, to, (l) => logs.push(l), state);
+          return logs;
+        }),
+      );
+      for (const logs of found) for (const l of logs) onLog(l);
+    }
+    return { toBlock: reached };
+  }
 
   for (let from = deploy; from <= latest; from += span + 1n) {
     const to = from + span > latest ? latest : from + span;

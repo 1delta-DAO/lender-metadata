@@ -63,6 +63,9 @@ export const MORPHO_MAIN_CHAIN_IDS = [
   "130",
   "137",
   "143",
+  // X Layer: 45 markets, 17 listed, ~$100M supplied (2026-12-18). Indexed by
+  // the Read API; no Bundler3 on this chain (Bundles V1 only).
+  "196",
   "239",
   "480",
   "988",

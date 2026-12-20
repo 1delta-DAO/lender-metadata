@@ -21,6 +21,9 @@
       "0x33f20973275b2f574488b18929cd7dcbf1abf275": 131050040,
       "0x8b2f922162fbb60a6a072cc784a2e4168fb0bb0c": 131050040
     },
+    "196": {
+      "0x63d6eac0d16d57dd131d9023adb060277d3237d7": 78863011
+    },
     "480": {
       "0x4dbb3a642a2146d5413750cca3647086d9ba5f12": 39006794,
       "0x6846ea318b6b987ee6b28ebfd87c3409f1d13108": 39006794
@@ -4000,6 +4003,20 @@
         "underlying": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
         "version": "v1",
         "name": "Node Ag USDC"
+      }
+    ],
+    "196": [
+      {
+        "vault": "0x30382798803c8911828c6c08d62b03267ed5cfce",
+        "underlying": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+        "version": "v2",
+        "name": "Spark Blue Chip USDT0 Vault"
+      },
+      {
+        "vault": "0xbeeff2e26d8181ca5711741d7afc780304825bd0",
+        "underlying": "0xb6ceceab302e2e4948951ee7843fc24e92933061",
+        "version": "v2",
+        "name": "Steakhouse USDC"
       }
     ],
     "480": [
