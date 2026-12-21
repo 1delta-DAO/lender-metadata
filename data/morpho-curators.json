@@ -508,6 +508,14 @@
         "name": "Hakutora"
       }
     ],
+    "MORPHO_BLUE_1CC8ED31FE833B929E4ECE4061A0A5378CEF5269BBD4310CE7A7B13874B9B87F": [
+      {
+        "id": "sky-money",
+        "image": "https://cdn.morpho.org/v2/assets/images/skymoney.svg",
+        "verified": true,
+        "name": "Sky Money"
+      }
+    ],
     "MORPHO_BLUE_1CE6A6D584BE62BE486AC12BBD905E641BF13058900977CBBC0C705E298FF8A5": [
       {
         "id": "steakhouse-financial",
@@ -572,18 +580,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/hyperithm.svg",
         "verified": true,
         "name": "Hyperithm"
-      },
-      {
-        "id": "rockawayx",
-        "image": "https://cdn.morpho.org/v2/assets/images/rkx.svg",
-        "verified": true,
-        "name": "RockawayX"
-      },
-      {
-        "id": "steakhouse-financial",
-        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
-        "verified": true,
-        "name": "Steakhouse Financial"
       }
     ],
     "MORPHO_BLUE_1F10C0899FDAB5D90B11FD830D52C0C468BA8A7CDE67DEAA37BEBBF512AC47CA": [
@@ -922,6 +918,14 @@
         "name": "Steakhouse Financial"
       }
     ],
+    "MORPHO_BLUE_31574E41D775153B4EFF2F32F6C00A0BC021D62B61132935A21CCC561CD7D882": [
+      {
+        "id": "flowdesk",
+        "image": "https://cdn.morpho.org/v2/assets/images/flowdesk.svg",
+        "verified": true,
+        "name": "Flowdesk"
+      }
+    ],
     "MORPHO_BLUE_317917C5684BAEBF016A4CE8B34834312DB1EB218B61697A367094D9DF91200A": [
       {
         "id": "kpk",
@@ -1040,12 +1044,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/clearstar.svg",
         "verified": true,
         "name": "Clearstar"
-      },
-      {
-        "id": "eco-vaults-shf",
-        "image": "https://cdn.morpho.org/v2/assets/images/waterline.svg",
-        "verified": true,
-        "name": "Waterline"
       },
       {
         "id": "gauntlet",
@@ -1416,16 +1414,16 @@
         "name": "Clearstar"
       },
       {
+        "id": "gauntlet",
+        "image": "https://cdn.morpho.org/v2/assets/images/gauntlet.svg",
+        "verified": true,
+        "name": "Gauntlet"
+      },
+      {
         "id": "rockawayx",
         "image": "https://cdn.morpho.org/v2/assets/images/rkx.svg",
         "verified": true,
         "name": "RockawayX"
-      },
-      {
-        "id": "steakhouse-financial",
-        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
-        "verified": true,
-        "name": "Steakhouse Financial"
       }
     ],
     "MORPHO_BLUE_3F4D007982A480DD99052C05D811CF6838CE61B2A2BE8DC52FCA107F783D1F15": [
@@ -1564,12 +1562,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/singularv.svg",
         "verified": true,
         "name": "SingularV"
-      },
-      {
-        "id": "steakhouse-financial",
-        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
-        "verified": true,
-        "name": "Steakhouse Financial"
       }
     ],
     "MORPHO_BLUE_45671FB8D5DEA1C4FBCA0B8548AD742F6643300EEB8DBD34AD64A658B2B05BCA": [
@@ -1642,6 +1634,20 @@
         "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
         "verified": true,
         "name": "Steakhouse Financial"
+      }
+    ],
+    "MORPHO_BLUE_46A0AE36C4F78BB6EC4E76EF6D4C6542EA61D76021886D589AD7067744248360": [
+      {
+        "id": "armitage",
+        "image": "https://cdn.morpho.org/v2/assets/images/armitage.svg",
+        "verified": true,
+        "name": "Armitage by Wintermute"
+      },
+      {
+        "id": "clearstar",
+        "image": "https://cdn.morpho.org/v2/assets/images/clearstar.svg",
+        "verified": true,
+        "name": "Clearstar"
       }
     ],
     "MORPHO_BLUE_489A15BD078659AEBEED66D5EDA8993CEBDB79D439CDE64F32B5B40935ADD500": [
@@ -1828,6 +1834,14 @@
         "image": "https://cdn.morpho.org/v2/assets/images/flowdesk.svg",
         "verified": true,
         "name": "Flowdesk"
+      }
+    ],
+    "MORPHO_BLUE_58B0C70641E969CFF5FF797D9D67BF0B88D7264F9F2848A66ED2F17DF9F08181": [
+      {
+        "id": "rockawayx",
+        "image": "https://cdn.morpho.org/v2/assets/images/rkx.svg",
+        "verified": true,
+        "name": "RockawayX"
       }
     ],
     "MORPHO_BLUE_58B332CA359FF83620416BE363C874947C2D1AE7B5913D367ED761D1AD422B19": [
@@ -2548,12 +2562,28 @@
         "name": "Stake DAO"
       }
     ],
+    "MORPHO_BLUE_77AB943F0CEE8DDC5221A035B23229CF504E5A1459B7C11F73E17234245C1E9C": [
+      {
+        "id": "steakhouse-financial",
+        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
+        "verified": true,
+        "name": "Steakhouse Financial"
+      }
+    ],
     "MORPHO_BLUE_77E624DD9DD980810C2B804249E88F3598D9C7EC91F16AA5FBF6E3FDF6087F82": [
       {
         "id": "sky-money",
         "image": "https://cdn.morpho.org/v2/assets/images/skymoney.svg",
         "verified": true,
         "name": "Sky Money"
+      }
+    ],
+    "MORPHO_BLUE_77F2949B8D763EBC6FB103CD6B5F5226497CB564104B0C110194B53C1BA77C7F": [
+      {
+        "id": "steakhouse-financial",
+        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
+        "verified": true,
+        "name": "Steakhouse Financial"
       }
     ],
     "MORPHO_BLUE_7927E12BCE3393AD1E8D4FEDD27B2C16A518F3BBF19A04D3B363E6C72A9F0796": [
@@ -2586,6 +2616,14 @@
         "image": "https://cdn.morpho.org/v2/assets/images/kpk.svg",
         "verified": true,
         "name": "KPK"
+      }
+    ],
+    "MORPHO_BLUE_7C64F8E743029CCC41ED415E348B2904BDACFFC1EB71EC3E206C12A3CEF1CA05": [
+      {
+        "id": "steakhouse-financial",
+        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
+        "verified": true,
+        "name": "Steakhouse Financial"
       }
     ],
     "MORPHO_BLUE_7D64578DC35B59CCF4AAA39A247B365F9B462DE2614A07F0678D6B50836A1B7D": [
@@ -2943,6 +2981,12 @@
       }
     ],
     "MORPHO_BLUE_9105A5447F3EECDF768F04DA12D580A878106E2E6B234312DB2EE0F304539E35": [
+      {
+        "id": "gauntlet",
+        "image": "https://cdn.morpho.org/v2/assets/images/gauntlet.svg",
+        "verified": true,
+        "name": "Gauntlet"
+      },
       {
         "id": "singularv",
         "image": "https://cdn.morpho.org/v2/assets/images/singularv.svg",
@@ -3752,6 +3796,14 @@
         "name": "Api3"
       }
     ],
+    "MORPHO_BLUE_AF947216BAC982BBD222A59AFDF04C9443F87D0B529ED3D14F05929A1AC3DC54": [
+      {
+        "id": "hyperithm",
+        "image": "https://cdn.morpho.org/v2/assets/images/hyperithm.svg",
+        "verified": true,
+        "name": "Hyperithm"
+      }
+    ],
     "MORPHO_BLUE_B0A9AC81A8C6A5274AA1A8337AED35A2CB2CD4FEB5C6D3B39D41F234FBF2955B": [
       {
         "id": "hakutora",
@@ -3928,6 +3980,14 @@
         "image": "https://cdn.morpho.org/v2/assets/images/re7.png",
         "verified": true,
         "name": "RE7 Labs"
+      }
+    ],
+    "MORPHO_BLUE_B468F20A0D0543A2A397DBFBF1D26920A5A8E84FD08442A3CD1FED0CF3780285": [
+      {
+        "id": "armitage",
+        "image": "https://cdn.morpho.org/v2/assets/images/armitage.svg",
+        "verified": true,
+        "name": "Armitage by Wintermute"
       }
     ],
     "MORPHO_BLUE_B4977179610ABFECFC8B76255A002C16B33F46D077BEB86E5911E1FE9EE6E512": [
@@ -4600,10 +4660,10 @@
         "name": "Armitage by Wintermute"
       },
       {
-        "id": "steakhouse-financial",
-        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
+        "id": "gauntlet",
+        "image": "https://cdn.morpho.org/v2/assets/images/gauntlet.svg",
         "verified": true,
-        "name": "Steakhouse Financial"
+        "name": "Gauntlet"
       }
     ],
     "MORPHO_BLUE_CB12DCBC7C6C4F20CA1537A3CC1A41EC27501F85A3E322A710D9A16A88A28C0E": [
@@ -4733,6 +4793,12 @@
       }
     ],
     "MORPHO_BLUE_D10718E2454AAB539F7B128F46FD4248347BF3DA0B360F5E5496709B29D3A4B3": [
+      {
+        "id": "armitage",
+        "image": "https://cdn.morpho.org/v2/assets/images/armitage.svg",
+        "verified": true,
+        "name": "Armitage by Wintermute"
+      },
       {
         "id": "flowdesk",
         "image": "https://cdn.morpho.org/v2/assets/images/flowdesk.svg",
@@ -4880,12 +4946,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/armitage.svg",
         "verified": true,
         "name": "Armitage by Wintermute"
-      },
-      {
-        "id": "flowdesk",
-        "image": "https://cdn.morpho.org/v2/assets/images/flowdesk.svg",
-        "verified": true,
-        "name": "Flowdesk"
       }
     ],
     "MORPHO_BLUE_D98939D075EEBC85569DBBE3A5EF7FD46E1D3EFA83452173B172EB93AE557CAC": [
@@ -5134,12 +5194,6 @@
         "name": "Clearstar"
       },
       {
-        "id": "keyrock",
-        "image": "https://cdn.morpho.org/v2/assets/images/keyrock.svg",
-        "verified": true,
-        "name": "Keyrock"
-      },
-      {
         "id": "kpk",
         "image": "https://cdn.morpho.org/v2/assets/images/kpk.svg",
         "verified": true,
@@ -5210,6 +5264,14 @@
         "name": "UltraYield"
       }
     ],
+    "MORPHO_BLUE_E5D3939FE34D4D504868F034A8104CB78D8863A2C5A02A060C21686F014976A8": [
+      {
+        "id": "rockawayx",
+        "image": "https://cdn.morpho.org/v2/assets/images/rkx.svg",
+        "verified": true,
+        "name": "RockawayX"
+      }
+    ],
     "MORPHO_BLUE_E6151ADFF6709C6CEA3276CFC940F54DA76BC04199B0EC583D6A1A9D6410F5B0": [
       {
         "id": "flowdesk",
@@ -5238,12 +5300,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/clearstar.svg",
         "verified": true,
         "name": "Clearstar"
-      },
-      {
-        "id": "flowdesk",
-        "image": "https://cdn.morpho.org/v2/assets/images/flowdesk.svg",
-        "verified": true,
-        "name": "Flowdesk"
       },
       {
         "id": "galaxy",
@@ -5460,22 +5516,10 @@
     ],
     "MORPHO_BLUE_ECABC12C73A97C766D0C6AEB4C15C635630D78158B2AC8370455A09EFCC50837": [
       {
-        "id": "armitage",
-        "image": "https://cdn.morpho.org/v2/assets/images/armitage.svg",
-        "verified": true,
-        "name": "Armitage by Wintermute"
-      },
-      {
         "id": "clearstar",
         "image": "https://cdn.morpho.org/v2/assets/images/clearstar.svg",
         "verified": true,
         "name": "Clearstar"
-      },
-      {
-        "id": "keyrock",
-        "image": "https://cdn.morpho.org/v2/assets/images/keyrock.svg",
-        "verified": true,
-        "name": "Keyrock"
       }
     ],
     "MORPHO_BLUE_ECB215BB547611A625EA2A0C583372D81EB905912C8D03A2EB313A10DC3584DE": [
@@ -5778,12 +5822,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/clearstar.svg",
         "verified": true,
         "name": "Clearstar"
-      },
-      {
-        "id": "kpk",
-        "image": "https://cdn.morpho.org/v2/assets/images/kpk.svg",
-        "verified": true,
-        "name": "KPK"
       },
       {
         "id": "yearn",
@@ -6788,12 +6826,6 @@
         "name": "August Digital"
       },
       {
-        "id": "hyperithm",
-        "image": "https://cdn.morpho.org/v2/assets/images/hyperithm.svg",
-        "verified": true,
-        "name": "Hyperithm"
-      },
-      {
         "id": "steakhouse-financial",
         "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
         "verified": true,
@@ -7005,12 +7037,6 @@
       }
     ],
     "MORPHO_BLUE_BA2E101BFD40A1485745543C07FFF784C488FC31BDB01DC40BA967BD296F9737": [
-      {
-        "id": "re-xyz",
-        "image": "https://cdn.morpho.org/v2/assets/images/re.svg",
-        "verified": true,
-        "name": "Re"
-      },
       {
         "id": "sharpbyte",
         "image": "https://cdn.morpho.org/v2/assets/images/sharpbyte.svg",
@@ -8050,6 +8076,12 @@
         "image": "https://cdn.morpho.org/v2/assets/images/felix.svg",
         "verified": true,
         "name": "Felix"
+      },
+      {
+        "id": "k3-capital",
+        "image": "https://cdn.morpho.org/v2/assets/images/k3-capital.svg",
+        "verified": true,
+        "name": "K3 Capital"
       }
     ],
     "MORPHO_BLUE_E0A1DE770A9A72A083087FE1745C998426AAEA984DDF155EA3D5FBBA5B759713": [
@@ -8394,12 +8426,6 @@
     ],
     "MORPHO_BLUE_C845DA65A020DDCA5F132EFA8FEA79676D8EDFDEA504226A4C01E7A9E34CDDD6": [
       {
-        "id": "api3",
-        "image": "https://cdn.morpho.org/v2/assets/images/api3.svg",
-        "verified": true,
-        "name": "Api3"
-      },
-      {
         "id": "mev-capital",
         "image": "https://cdn.morpho.org/v2/assets/images/mevcapital.png",
         "verified": true,
@@ -8537,12 +8563,6 @@
       }
     ],
     "MORPHO_BLUE_9BD953647610205CD0869118035CA1B021ED5D7654B8A9A013032B549D0ABE12": [
-      {
-        "id": "bitwise",
-        "image": "https://cdn.morpho.org/v2/assets/images/bitwise.svg",
-        "verified": true,
-        "name": "Bitwise"
-      },
       {
         "id": "dialectic",
         "image": "https://cdn.morpho.org/v2/assets/images/dialectic.svg",
@@ -8706,12 +8726,6 @@
     ],
     "MORPHO_BLUE_0CA10126F6C94CBD9CF0A48CC9516AE5E3DEC5AA68303E6D988EE37C5149BF0D": [
       {
-        "id": "armitage",
-        "image": "https://cdn.morpho.org/v2/assets/images/armitage.svg",
-        "verified": true,
-        "name": "Armitage by Wintermute"
-      },
-      {
         "id": "clearstar",
         "image": "https://cdn.morpho.org/v2/assets/images/clearstar.svg",
         "verified": true,
@@ -8848,12 +8862,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/gauntlet.svg",
         "verified": true,
         "name": "Gauntlet"
-      },
-      {
-        "id": "steakhouse-financial",
-        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
-        "verified": true,
-        "name": "Steakhouse Financial"
       }
     ],
     "MORPHO_BLUE_1A3E69D0109BB1BE42B80E11034BB6EE98FC466721F26845DC83B2AA8D979137": [
@@ -9094,6 +9102,14 @@
         "image": "https://cdn.morpho.org/v2/assets/images/api3.svg",
         "verified": true,
         "name": "Api3"
+      }
+    ],
+    "MORPHO_BLUE_3B82E29F0890186D7A66059699E522930C4CBE78FFBCCB468C577DAA5BC4BC10": [
+      {
+        "id": "k3-capital",
+        "image": "https://cdn.morpho.org/v2/assets/images/k3-capital.svg",
+        "verified": true,
+        "name": "K3 Capital"
       }
     ],
     "MORPHO_BLUE_4021EEF32A72CD1C2BBF9203526BF17D10785DE636B00CB1AAA6CA22CE1D1575": [
@@ -9524,6 +9540,12 @@
         "image": "https://cdn.morpho.org/v2/assets/images/k3-capital.svg",
         "verified": true,
         "name": "K3 Capital"
+      },
+      {
+        "id": "yearn",
+        "image": "https://cdn.morpho.org/v2/assets/images/yearn.svg",
+        "verified": true,
+        "name": "Yearn"
       }
     ],
     "MORPHO_BLUE_7DC02FF6C536B1D49D7FBA770438D79F5BD1F1C78884629B7D1AAEE19675782B": [
@@ -9578,12 +9600,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/gauntlet.svg",
         "verified": true,
         "name": "Gauntlet"
-      },
-      {
-        "id": "steakhouse-financial",
-        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
-        "verified": true,
-        "name": "Steakhouse Financial"
       }
     ],
     "MORPHO_BLUE_84662B4F95B85D6B082B68D32CF71BB565B3F22F216A65509CC2EDE7DCCDFE8C": [
@@ -9780,6 +9796,12 @@
         "image": "https://cdn.morpho.org/v2/assets/images/gauntlet.svg",
         "verified": true,
         "name": "Gauntlet"
+      },
+      {
+        "id": "k3-capital",
+        "image": "https://cdn.morpho.org/v2/assets/images/k3-capital.svg",
+        "verified": true,
+        "name": "K3 Capital"
       },
       {
         "id": "kpk",
@@ -10010,12 +10032,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/gauntlet.svg",
         "verified": true,
         "name": "Gauntlet"
-      },
-      {
-        "id": "steakhouse-financial",
-        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
-        "verified": true,
-        "name": "Steakhouse Financial"
       }
     ],
     "MORPHO_BLUE_AE1CC0381FB28381EF9A846FC5150F3B7E9A4869BB07946506F7E4407C607030": [
@@ -10076,6 +10092,14 @@
         "image": "https://cdn.morpho.org/v2/assets/images/re7.png",
         "verified": true,
         "name": "RE7 Labs"
+      }
+    ],
+    "MORPHO_BLUE_C1261980C0D69018B1AE4435DF2E54DC9B72BC0AC56128AE9D58A4FC182EFFC9": [
+      {
+        "id": "k3-capital",
+        "image": "https://cdn.morpho.org/v2/assets/images/k3-capital.svg",
+        "verified": true,
+        "name": "K3 Capital"
       }
     ],
     "MORPHO_BLUE_C9658CAC13A9B9B5C1EBAA8CE19C735283CC761FF528D149A7221047BB7FAB45": [
@@ -10360,12 +10384,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/clearstar.svg",
         "verified": true,
         "name": "Clearstar"
-      },
-      {
-        "id": "steakhouse-financial",
-        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
-        "verified": true,
-        "name": "Steakhouse Financial"
       }
     ],
     "MORPHO_BLUE_F4D219ED36D38634F89C992A1BC50E73324F9C5C663D29D089D3F8AA74C700F3": [
@@ -10444,18 +10462,6 @@
         "image": "https://cdn.morpho.org/v2/assets/images/clearstar.svg",
         "verified": true,
         "name": "Clearstar"
-      },
-      {
-        "id": "k3-capital",
-        "image": "https://cdn.morpho.org/v2/assets/images/k3-capital.svg",
-        "verified": true,
-        "name": "K3 Capital"
-      },
-      {
-        "id": "steakhouse-financial",
-        "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
-        "verified": true,
-        "name": "Steakhouse Financial"
       },
       {
         "id": "yearn",
@@ -10789,6 +10795,14 @@
       }
     ],
     "MORPHO_BLUE_90913BFE061D588AA543FCC756CAA62BA0204CF826CB1E77185AA68D50E3944B": [
+      {
+        "id": "damm-capital",
+        "image": "https://cdn.morpho.org/v2/assets/images/dammcap.svg",
+        "verified": true,
+        "name": "DAMM Capital"
+      }
+    ],
+    "MORPHO_BLUE_93AF0A753A0309B27C3416D4E4255FF88926B38AE89E1331B28100386294F4B4": [
       {
         "id": "damm-capital",
         "image": "https://cdn.morpho.org/v2/assets/images/dammcap.svg",
@@ -11170,6 +11184,14 @@
         "image": "https://cdn.morpho.org/v2/assets/images/steakhouse.svg",
         "verified": true,
         "name": "Steakhouse Financial"
+      }
+    ],
+    "MORPHO_BLUE_F4052A56F7ABD5B7374150F12D4A77DB67238850B1B50B59C43C6B7DDDB16A2D": [
+      {
+        "id": "damm-capital",
+        "image": "https://cdn.morpho.org/v2/assets/images/dammcap.svg",
+        "verified": true,
+        "name": "DAMM Capital"
       }
     ],
     "MORPHO_BLUE_F4AB212F6FCC943E2669CB6307FA4B608B0418AC5255C100E58394822157785C": [
@@ -11922,6 +11944,14 @@
         "name": "Yearn"
       }
     ],
+    "MORPHO_BLUE_C715B319C48D69C9B176297A1AE175D61E4FACB4E9A2C00FFD00026C5A54A5DA": [
+      {
+        "id": "yearn",
+        "image": "https://cdn.morpho.org/v2/assets/images/yearn.svg",
+        "verified": true,
+        "name": "Yearn"
+      }
+    ],
     "MORPHO_BLUE_CA087CACB962AB9C0A8E15B46F3C37FACF8522A7DA55B37385C52DB60A7C73FF": [
       {
         "id": "gauntlet",
@@ -12042,6 +12072,20 @@
         "image": "https://cdn.morpho.org/v2/assets/images/gauntlet.svg",
         "verified": true,
         "name": "Gauntlet"
+      }
+    ],
+    "MORPHO_BLUE_E92BE41D66AC51B51D60CCF46CEFB2EA3ABB2C64AB4F9D5864E82A3B3D582CDD": [
+      {
+        "id": "clearstar",
+        "image": "https://cdn.morpho.org/v2/assets/images/clearstar.svg",
+        "verified": true,
+        "name": "Clearstar"
+      },
+      {
+        "id": "yearn",
+        "image": "https://cdn.morpho.org/v2/assets/images/yearn.svg",
+        "verified": true,
+        "name": "Yearn"
       }
     ],
     "MORPHO_BLUE_EA8F588BE62079A1AD874BF7C7217166B323E0FE8EA3E59B584430ED1B859ACE": [
