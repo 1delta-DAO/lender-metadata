@@ -112,6 +112,12 @@
           "assetId": 17,
           "underlying": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
           "hub": "0xcca852bc40e560adc3b1cc58ca5b55638ce826c9"
+        },
+        {
+          "reserveId": 15,
+          "assetId": 18,
+          "underlying": "0x07041776f5007aca2a54844f50503a18a72a8b68",
+          "hub": "0xcca852bc40e560adc3b1cc58ca5b55638ce826c9"
         }
       ]
     },
@@ -1046,6 +1052,14 @@
           "hub": "0x62d63197660c080236193ca60b70e49a08e90368"
         }
       ]
+    },
+    "0x099de2ae0b5122112549dc4bb868edb66631e937": {
+      "spoke": "0x099de2ae0b5122112549dc4bb868edb66631e937",
+      "oracle": "0x",
+      "label": "Spoke 0x099d..e937",
+      "dynamicConfigKeyMax": 0,
+      "baseHubAttribution": "AAVE_V4_CORE",
+      "reserves": []
     }
   },
   "10": {
@@ -1387,7 +1401,7 @@
       "spoke": "0x17905db0e4a3514467539956c084180616ae7b8d",
       "oracle": "0xabaf048fd7675ea34a84332371ffd5d55e322a47",
       "label": "Coinbase Stocks",
-      "dynamicConfigKeyMax": 0,
+      "dynamicConfigKeyMax": 1,
       "baseHubAttribution": "AAVE_V4_COINBASE_STOCKS",
       "reserves": [
         {
@@ -1442,6 +1456,48 @@
           "reserveId": 8,
           "assetId": 8,
           "underlying": "0xb2000000000000000000007b9fcbd005511acbd5",
+          "hub": "0xa4d5947eb727a052bae69c593ffc84247ec9864e"
+        },
+        {
+          "reserveId": 9,
+          "assetId": 9,
+          "underlying": "0xb20000000000000000000058b8c947e44011dfe6",
+          "hub": "0xa4d5947eb727a052bae69c593ffc84247ec9864e"
+        },
+        {
+          "reserveId": 10,
+          "assetId": 10,
+          "underlying": "0xb200000000000000000000347afba223d7b6b63c",
+          "hub": "0xa4d5947eb727a052bae69c593ffc84247ec9864e"
+        },
+        {
+          "reserveId": 11,
+          "assetId": 11,
+          "underlying": "0xb2000000000000000000007d16372840df4dabbe",
+          "hub": "0xa4d5947eb727a052bae69c593ffc84247ec9864e"
+        },
+        {
+          "reserveId": 12,
+          "assetId": 12,
+          "underlying": "0xb2000000000000000000000d8ce462e99ee7a47b",
+          "hub": "0xa4d5947eb727a052bae69c593ffc84247ec9864e"
+        },
+        {
+          "reserveId": 13,
+          "assetId": 13,
+          "underlying": "0xb20000000000000000000082cd2c7801305808df",
+          "hub": "0xa4d5947eb727a052bae69c593ffc84247ec9864e"
+        },
+        {
+          "reserveId": 14,
+          "assetId": 14,
+          "underlying": "0xb2000000000000000000004884b426556b92883d",
+          "hub": "0xa4d5947eb727a052bae69c593ffc84247ec9864e"
+        },
+        {
+          "reserveId": 15,
+          "assetId": 15,
+          "underlying": "0xb20000000000000000000016e38fd364d271ba28",
           "hub": "0xa4d5947eb727a052bae69c593ffc84247ec9864e"
         }
       ]

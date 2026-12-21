@@ -1,46 +1,46 @@
 {
   "scannedTo": {
     "1": {
-      "0x1897a8997241c1cd4bd0698647e4eb7213535c24": 26636660,
-      "0xa1d94f746defa1928926b84fb2596c06926c0405": 26636660,
-      "0xa9c3d3a366466fa809d1ae982fb2c46e5fc41101": 26636660
+      "0x1897a8997241c1cd4bd0698647e4eb7213535c24": 26677510,
+      "0xa1d94f746defa1928926b84fb2596c06926c0405": 26677510,
+      "0xa9c3d3a366466fa809d1ae982fb2c46e5fc41101": 26677509
     },
     "10": {
-      "0x3bb6a6a0bc85b367efe0a5bac81c5e52c892839a": 160875225,
-      "0x6128b680b277bf4df80dfe9d8c55a498660870ef": 160875225
+      "0x3bb6a6a0bc85b367efe0a5bac81c5e52c892839a": 161121125,
+      "0x6128b680b277bf4df80dfe9d8c55a498660870ef": 161121125
     },
     "130": {
       "0xc9b34c108014b44e5a189a830e7e04c56704a0c9": 66016161,
       "0xe9ede3929f43a7062a007c3e8652e4aca610bdc0": 66016161
     },
     "137": {
-      "0xa9c87dab340631c34bb738625c70499e29dddc98": 99095806,
-      "0xc11a53ee9b1ecc7a068d8e40f8f17926584f97cf": 99095806
+      "0xa9c87dab340631c34bb738625c70499e29dddc98": 99423669,
+      "0xc11a53ee9b1ecc7a068d8e40f8f17926584f97cf": 99423669
     },
     "143": {
       "0x33f20973275b2f574488b18929cd7dcbf1abf275": 131050040,
       "0x8b2f922162fbb60a6a072cc784a2e4168fb0bb0c": 131050040
     },
     "196": {
-      "0x63d6eac0d16d57dd131d9023adb060277d3237d7": 78863011
+      "0x63d6eac0d16d57dd131d9023adb060277d3237d7": 78982010
     },
     "480": {
       "0x4dbb3a642a2146d5413750cca3647086d9ba5f12": 39006794,
       "0x6846ea318b6b987ee6b28ebfd87c3409f1d13108": 39006794
     },
     "988": {
-      "0x7fc35488803d49d00a94b206a223f7661898be3a": 50685299,
-      "0xb4ae5673c48621189e2befba96f31912032dd1ae": 50685299
+      "0x7fc35488803d49d00a94b206a223f7661898be3a": 51389748,
+      "0xb4ae5673c48621189e2befba96f31912032dd1ae": 51389748
     },
     "999": {
       "0xd7217e5687ff1071356c780b5fe4803d9d967da7": 53382530,
-      "0xec051b19d654c48c357dc974376deb6272f24e53": 53382530
+      "0xec051b19d654c48c357dc974376deb6272f24e53": 54476871
     },
     "4217": {
       "0x3de400e3f79113194fa5af6ae5c474947e0c82db": 52897286
     },
     "4663": {
-      "0x0fbad98595b0186da120e41f77c102beb49f803c": 138782042
+      "0x0fbad98595b0186da120e41f77c102beb49f803c": 143191978
     },
     "5042": {
       "0x3b0eefabfa22ec7cf2c73877ac16e78d76749f12": 35349287
@@ -51,12 +51,12 @@
       "0xff62a7c278c62ed665133147129245053bbf5918": 67870739
     },
     "42161": {
-      "0x6b46fa3cc9ebf8ab230abac664e37f2966bf7971": 533580170,
-      "0x878988f5f561081deea117717052164ea1ef0c82": 533580170
+      "0x6b46fa3cc9ebf8ab230abac664e37f2966bf7971": 535305417,
+      "0x878988f5f561081deea117717052164ea1ef0c82": 535305417
     },
     "747474": {
-      "0x1c8de6889acee12257899bfeaa2b7e534de32e16": 50606417,
-      "0xfcb8b57e56787bb29e130fca67f3c5a1232975d1": 50606417
+      "0x1c8de6889acee12257899bfeaa2b7e534de32e16": 51098217,
+      "0xfcb8b57e56787bb29e130fca67f3c5a1232975d1": 51098217
     }
   },
   "dormant": {
@@ -677,6 +677,12 @@
         "vault": "0x3724b3c022f955f4eb2cb2544346351ece122a53",
         "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
         "version": "v2"
+      },
+      {
+        "vault": "0x372cfd6b189aa4985c823ab93ad6b1465900a069",
+        "underlying": "0xf91f3ad09b7f93746f8fe3835a6626e2a8e7b735",
+        "version": "v2",
+        "name": "Washington"
       },
       {
         "vault": "0x37b6ba1c15127fcf1aadeda5f213907939ad2501",
@@ -1676,11 +1682,6 @@
         "version": "v2"
       },
       {
-        "vault": "0x7d91f68816bf713b902ecfba08089f9592f0d4c1",
-        "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-        "version": "v2"
-      },
-      {
         "vault": "0x7f172587b13f85992e8d36c1d8723dfd1bdd931e",
         "underlying": "0x6900057428c99fb373397d657beb40d92d8ac97f",
         "version": "v1",
@@ -1731,6 +1732,12 @@
         "underlying": "0x27f6c8289550fce67f6b50bed1f519966afe5287",
         "version": "v2",
         "name": "Grow High Yield GBP"
+      },
+      {
+        "vault": "0x8434209d81ca4f3db868f825f4da51629c431ab6",
+        "underlying": "0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e",
+        "version": "v2",
+        "name": "SLEEP"
       },
       {
         "vault": "0x859cb21ed01266928dc5135a91a7d8f8bbc62161",
@@ -2244,6 +2251,12 @@
         "name": "0x5003121c11daf46d7ce8c1ebc1c51cbc3a8002a9"
       },
       {
+        "vault": "0xb4d088927c16d2a797c7f2c68297f6adfcd20b22",
+        "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "version": "v2",
+        "name": "Test"
+      },
+      {
         "vault": "0xb4ee976efb7861958b5160d9bcae4ca1cf95b295",
         "underlying": "0xb2a403b8260806b44538cc34057ca065a9883189",
         "version": "v2",
@@ -2396,12 +2409,6 @@
         "name": "Steakhouse EURe"
       },
       {
-        "vault": "0xbeef0883c8e9b00cb29da9ea42aa9c00321eae41",
-        "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-        "version": "v2",
-        "name": "Steakhouse x Compound USDC"
-      },
-      {
         "vault": "0xbeef08f3396079cd80ca702168afa5cf381ed587",
         "underlying": "0x9a1bfb2b9e3d1959ed11636bc56db0ab7b4473a9",
         "version": "v2",
@@ -2480,11 +2487,6 @@
         "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
         "version": "v1",
         "name": "testUSDCVault2"
-      },
-      {
-        "vault": "0xc2d6aff43e8144e17ac15592e18b6e298e6006fd",
-        "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-        "version": "v2"
       },
       {
         "vault": "0xc310a87f7a441a080f7135075c620aa6eeb5d19f",
@@ -10453,12 +10455,6 @@
         "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
         "version": "v2",
         "name": "Test12Edited"
-      },
-      {
-        "vault": "0x59ec7a35fa89d5f21e3100a2638772bef7e029d7",
-        "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-        "version": "v2",
-        "name": "USDbist"
       },
       {
         "vault": "0x59f4e9cea3fe4bee01db564e248d8774e0b9b0b3",
