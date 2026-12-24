@@ -564,6 +564,12 @@
       "name": "Tempora Labs Cash Plus USDC (Test 2E)"
     },
     {
+      "vault": "0x2b5c82eb435e6313b13cb83f5d731b1fbd76833d",
+      "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "version": "v2",
+      "name": "Null Savings USDC"
+    },
+    {
       "vault": "0x2bb005127069a0f0325fb7370967e8a2b64fb77e",
       "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
       "version": "v1",
@@ -1880,6 +1886,12 @@
       "name": "Tenbin USDC"
     },
     {
+      "vault": "0x7d91f68816bf713b902ecfba08089f9592f0d4c1",
+      "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "version": "v2",
+      "name": "Siqure Asset Core USDC"
+    },
+    {
       "vault": "0x7e843faf8f76ffa7111fff8b189a1be16cb0cb52",
       "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
       "version": "v2",
@@ -2275,6 +2287,12 @@
       "name": "Frax Mainnet sfrxUSD"
     },
     {
+      "vault": "0x9812763d1a606bb8c1d5aff439b2bf2bf6c7f00a",
+      "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "version": "v2",
+      "name": "KPK USDT Yield"
+    },
+    {
       "vault": "0x98b102d24b5d03f8d840843b0c7dd98d439ac443",
       "underlying": "0x68749665ff8d2d112fa859aa293f07a622782f38",
       "version": "v2",
@@ -2616,6 +2634,12 @@
       "name": "Stake DAO frxUSD v1"
     },
     {
+      "vault": "0xb271a75c033f1a59e171db32548d3173250e9476",
+      "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "version": "v2",
+      "name": "Midnight Express"
+    },
+    {
       "vault": "0xb2d9f816e615cdab2d0bd201dccb650cdfc44134",
       "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "version": "v1",
@@ -2955,6 +2979,12 @@
       "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "version": "v2",
       "name": "Steakhouse Prime USDC"
+    },
+    {
+      "vault": "0xbeef0883c8e9b00cb29da9ea42aa9c00321eae41",
+      "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "version": "v2",
+      "name": "Steakhouse x Compound USDC"
     },
     {
       "vault": "0xbeef08db223ad823164a4b13cbd6bd8b5d507b41",
@@ -3483,6 +3513,11 @@
       "name": "CurrenC CRNC-USDC"
     },
     {
+      "vault": "0xc2d6aff43e8144e17ac15592e18b6e298e6006fd",
+      "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "version": "v2"
+    },
+    {
       "vault": "0xc30c60de46dec551b96326cbd05592c9245773ef",
       "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "version": "v2",
@@ -3565,6 +3600,12 @@
       "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
       "version": "v1",
       "name": "Hakutora WBTC"
+    },
+    {
+      "vault": "0xc853258c9280f0944517fd7b97bd20205e1fc742",
+      "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "version": "v2",
+      "name": "Null Savings USDC"
     },
     {
       "vault": "0xc87278bfe9e8d6e7930e61dfa4658cf2f8da1aaa",
@@ -4464,6 +4505,12 @@
       "name": "Sentora x Spark RLUSD"
     },
     {
+      "vault": "0xfd1b4b63a9fb42f74c5640da366a33cacfbe15c6",
+      "underlying": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "version": "v2",
+      "name": "Sentora RLUSD Syrup"
+    },
+    {
       "vault": "0xfd70693888be43fa07589b95901b06010516fd5d",
       "underlying": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
       "version": "v2",
@@ -5216,6 +5263,12 @@
       "name": "Unified Labs USDC RWA"
     },
     {
+      "vault": "0x38015e750f4cbd400b523e8b304f98f1397a4ee9",
+      "underlying": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
+      "version": "v2",
+      "name": "infiniFi Prime Monad"
+    },
+    {
       "vault": "0x39f3380c2b139015f78542c5df9b2c6eb8a262b1",
       "underlying": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
       "version": "v2",
@@ -5796,6 +5849,12 @@
       "underlying": "0xb50a96253abdf803d85efcdce07ad8becbc52bd5",
       "version": "v2",
       "name": "Hapax USDHL Yield"
+    },
+    {
+      "vault": "0x4777ba602560361abf298407b7f96dedbcd7426b",
+      "underlying": "0xb88339cb7199b77e23db6e890353e22632ba630f",
+      "version": "v2",
+      "name": "Pro Yield Earn USDC"
     },
     {
       "vault": "0x4851d4891321035729713d43be1f4bb883dffd34",
@@ -8230,6 +8289,12 @@
       "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
       "version": "v2",
       "name": "CKTestVault"
+    },
+    {
+      "vault": "0x59ec7a35fa89d5f21e3100a2638772bef7e029d7",
+      "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "version": "v2",
+      "name": "USDbist"
     },
     {
       "vault": "0x5a26dc8b78fb1177de1dc9fe339484ef3e2c40cd",
