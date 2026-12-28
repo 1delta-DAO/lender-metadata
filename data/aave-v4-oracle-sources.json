@@ -305,6 +305,14 @@
       "source": "0xb41e773f507f7a7ea890b1afb7d2b660c30c8b0a"
     },
     {
+      "underlying": "0x07041776f5007aca2a54844f50503a18a72a8b68",
+      "spoke": "0x94e7a5dcbe816e498b89ab752661904e2f56c485",
+      "reserveId": 15,
+      "oracle": "0x99b2b6cea9c3d2fd8f4d90f86741c44b212a6127",
+      "decimals": 8,
+      "source": "0xd9428a9151946f7ccbdbb2cb7809955373adda90"
+    },
+    {
       "underlying": "0xc1906aecf868749a2dee203f59b904c0cf212140",
       "spoke": "0x956d8e0a89cfa3744428c4641b5a53b56167a7f9",
       "reserveId": 0,
@@ -1125,6 +1133,62 @@
       "oracle": "0xabaf048fd7675ea34a84332371ffd5d55e322a47",
       "decimals": 8,
       "source": "0x6a634b235903c4ad6376892180d6ff8612e3fa68"
+    },
+    {
+      "underlying": "0xb20000000000000000000058b8c947e44011dfe6",
+      "spoke": "0x17905db0e4a3514467539956c084180616ae7b8d",
+      "reserveId": 9,
+      "oracle": "0xabaf048fd7675ea34a84332371ffd5d55e322a47",
+      "decimals": 8,
+      "source": "0x47b87f45bd4b579c39384bfdec9b22af43946e23"
+    },
+    {
+      "underlying": "0xb200000000000000000000347afba223d7b6b63c",
+      "spoke": "0x17905db0e4a3514467539956c084180616ae7b8d",
+      "reserveId": 10,
+      "oracle": "0xabaf048fd7675ea34a84332371ffd5d55e322a47",
+      "decimals": 8,
+      "source": "0xa38ee6b67f266fdacacf7555226c792c75104687"
+    },
+    {
+      "underlying": "0xb2000000000000000000007d16372840df4dabbe",
+      "spoke": "0x17905db0e4a3514467539956c084180616ae7b8d",
+      "reserveId": 11,
+      "oracle": "0xabaf048fd7675ea34a84332371ffd5d55e322a47",
+      "decimals": 8,
+      "source": "0xe4a7ae370fbaed5b05f9ba1af56d2b5e10c8a0a5"
+    },
+    {
+      "underlying": "0xb2000000000000000000000d8ce462e99ee7a47b",
+      "spoke": "0x17905db0e4a3514467539956c084180616ae7b8d",
+      "reserveId": 12,
+      "oracle": "0xabaf048fd7675ea34a84332371ffd5d55e322a47",
+      "decimals": 8,
+      "source": "0xcf5fc199f6fd382c06268eb68205c134e533baf1"
+    },
+    {
+      "underlying": "0xb20000000000000000000082cd2c7801305808df",
+      "spoke": "0x17905db0e4a3514467539956c084180616ae7b8d",
+      "reserveId": 13,
+      "oracle": "0xabaf048fd7675ea34a84332371ffd5d55e322a47",
+      "decimals": 8,
+      "source": "0x5dc18ad2c67b136f56b17352ffec2b7685691269"
+    },
+    {
+      "underlying": "0xb2000000000000000000004884b426556b92883d",
+      "spoke": "0x17905db0e4a3514467539956c084180616ae7b8d",
+      "reserveId": 14,
+      "oracle": "0xabaf048fd7675ea34a84332371ffd5d55e322a47",
+      "decimals": 8,
+      "source": "0xb3ce282cd188b35da0e38d8bc7d58e33173d202a"
+    },
+    {
+      "underlying": "0xb20000000000000000000016e38fd364d271ba28",
+      "spoke": "0x17905db0e4a3514467539956c084180616ae7b8d",
+      "reserveId": 15,
+      "oracle": "0xabaf048fd7675ea34a84332371ffd5d55e322a47",
+      "decimals": 8,
+      "source": "0xeedc7412e991a3f2bd693eb2ac7fb0f27d4660da"
     }
   ],
   "43114": [
