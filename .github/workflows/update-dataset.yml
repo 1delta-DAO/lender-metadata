@@ -51,6 +51,14 @@ jobs:
                   npm run build
                   npm run update:dataset
 
+            # Oracle classification of the rosters just written (new reserves,
+            # vaults and pools). A chain that cannot be read keeps its previous
+            # block, so a failure here must not hold back the roster update.
+            - name: Classify oracles
+              continue-on-error: true
+              timeout-minutes: 45
+              run: npm run update:oracles
+
             # Roll the files the SDK reads into ONE artifact, so a consumer can
             # initialize with a single request instead of 67. Must run AFTER
             # update:dataset — it reads the files that step just wrote — and

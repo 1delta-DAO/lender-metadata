@@ -1,4 +1,5 @@
 import { multicallRetryUniversal } from "@1delta/providers";
+import { forEachChain } from "../oracle-classifier/carryForward.js";
 import { readJsonFile } from "../utils/index.js";
 import { vaultResolverAbi } from "./abi.js";
 import { FLUID_RESOLVERS } from "./constants.js";
@@ -117,14 +118,14 @@ export async function classifyFluidOracles(): Promise<FluidOraclesClassifiedMap>
 
   const result: FluidOraclesClassifiedMap = {};
 
-  for (const [chainId, byVault] of Object.entries(fluidVaults)) {
+  await forEachChain("Fluid oracles", Object.entries(fluidVaults), async (chainId, byVault) => {
     const resolvers = FLUID_RESOLVERS[chainId];
     if (!resolvers) {
       console.warn(`Fluid oracles [${chainId}]: no resolver configured, skipping`);
-      continue;
+      return;
     }
     const vaults = Object.keys(byVault).map((v) => v.toLowerCase());
-    if (vaults.length === 0) continue;
+    if (vaults.length === 0) return;
     console.log(`Fluid oracles [${chainId}]: ${vaults.length} vaults`);
 
     // 1. oracle address per vault via the vault resolver.
@@ -278,7 +279,7 @@ export async function classifyFluidOracles(): Promise<FluidOraclesClassifiedMap>
         denominatorMatch: priced ? true : null,
       };
     }
-  }
+  });
 
   return result;
 }

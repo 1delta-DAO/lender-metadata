@@ -1,5 +1,6 @@
 import { DataUpdater } from "../types.js";
 import { mergeData } from "../utils.js";
+import { carryForward } from "./oracle-classifier/carryForward.js";
 import { classifyTermOracles } from "./term/classifyOracles.js";
 
 const oraclesClassifiedFile = "./data/term-finance-oracles-classified.json";
@@ -12,9 +13,10 @@ export class TermOracleDataUpdater implements DataUpdater {
     return { [oraclesClassifiedFile]: data };
   }
 
-  /** Replace wholesale — keeping stale chain/token keys would be misleading. */
-  mergeData(_oldData: any, data: any, _fileKey: string): Partial<any> {
-    return mergeData(data ?? {}, {});
+  /** Tokens of matured repos drop out; an unreadable feed keeps its entry. */
+  mergeData(oldData: any, data: any, _fileKey: string): Partial<any> {
+    const guard = { identity: ["source", "assetSymbol"], staticPrice: true };
+    return mergeData(carryForward(oldData, data, guard), {});
   }
 
   defaults = {};

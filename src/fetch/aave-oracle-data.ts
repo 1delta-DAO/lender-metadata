@@ -1,5 +1,6 @@
 import { DataUpdater } from "../types.js";
 import { mergeData } from "../utils.js";
+import { carryForward } from "./oracle-classifier/carryForward.js";
 import {
   classifyAaveOracles,
   classifyAaveV4Oracles,
@@ -7,6 +8,9 @@ import {
 
 const aaveClassifiedFile = "./data/aave-oracles-classified.json";
 const aaveV4ClassifiedFile = "./data/aave-v4-oracles-classified.json";
+
+/** A reserve's price source, and the pair its description names. */
+const guard = { identity: ["source", "assetSymbol"], staticPrice: true };
 
 export class AaveOracleDataUpdater implements DataUpdater {
   name = "Aave Oracle Classification";
@@ -16,8 +20,8 @@ export class AaveOracleDataUpdater implements DataUpdater {
     return { [aaveClassifiedFile]: data };
   }
 
-  mergeData(_oldData: any, data: any, _fileKey: string): Partial<any> {
-    return mergeData(data ?? {}, {});
+  mergeData(oldData: any, data: any, _fileKey: string): Partial<any> {
+    return mergeData(carryForward(oldData, data, guard), {});
   }
 
   defaults = {};
@@ -31,8 +35,8 @@ export class AaveV4OracleDataUpdater implements DataUpdater {
     return { [aaveV4ClassifiedFile]: data };
   }
 
-  mergeData(_oldData: any, data: any, _fileKey: string): Partial<any> {
-    return mergeData(data ?? {}, {});
+  mergeData(oldData: any, data: any, _fileKey: string): Partial<any> {
+    return mergeData(carryForward(oldData, data, guard), {});
   }
 
   defaults = {};

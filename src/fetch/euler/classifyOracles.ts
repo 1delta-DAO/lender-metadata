@@ -1,6 +1,7 @@
 import { multicallRetryUniversal } from "@1delta/providers";
 import { readJsonFile } from "../utils/index.js";
 import { SYMBOL_ABI } from "../oracle-classifier/abi.js";
+import { forEachChain } from "../oracle-classifier/carryForward.js";
 import { probeFeedGraph, resolveFeed } from "../oracle-classifier/feedResolver.js";
 import {
   asString,
@@ -16,6 +17,8 @@ const eulerVaultsFile = "./data/euler-vaults.json";
 
 /** Euler uses address(840) (ISO-4217 USD) as the unit-of-account sentinel for USD. */
 const USD_SENTINEL = "0x0000000000000000000000000000000000000348";
+/** An answered zero address, as opposed to a failed read ("0x" / undefined). */
+const isZeroAddress = (v: unknown): boolean => typeof v === "string" && /^0x0{40}$/.test(v);
 
 const VAULT_ABI = [
   { inputs: [], name: "oracle", outputs: [{ type: "address" }], stateMutability: "view", type: "function" },
@@ -119,12 +122,17 @@ export type EulerOracleVaultData = {
   vaultSymbol: string | null;
   asset: string;
   assetSymbol: string | null;
-  router: string;
+  /** Null when the vault has no oracle at all (`provider: "none"`). */
+  router: string | null;
   /** Configured oracle adapter for (asset, unitOfAccount). */
   adapter: string | null;
-  /** Adapter contract name() — the provider/type (ChainlinkOracle, PythOracle, CrossAdapter, ...). */
+  /**
+   * Adapter contract name() — the provider/type (ChainlinkOracle, PythOracle, CrossAdapter, ...).
+   * "none": oracle() is the zero address. The vault only holds collateral: without an
+   * oracle it cannot be borrowed from, and other vaults price it through their own router.
+   */
   provider: string | null;
-  unitOfAccount: string;
+  unitOfAccount: string | null;
   numeraire: string | null;
   base: string | null;
   baseSymbol: string | null;
@@ -181,7 +189,7 @@ export async function classifyEulerOracles(): Promise<EulerOraclesClassifiedMap>
 
   const result: EulerOraclesClassifiedMap = {};
 
-  for (const [chainId, vaultsRaw] of byChain.entries()) {
+  await forEachChain("Euler oracles", byChain, async (chainId, vaultsRaw) => {
     const vaults = [...new Set(vaultsRaw)];
     console.log(`Euler oracles [${chainId}]: ${vaults.length} vaults`);
 
@@ -207,16 +215,20 @@ export async function classifyEulerOracles(): Promise<EulerOraclesClassifiedMap>
       symbol: string | null;
     };
     const infos: VaultInfo[] = [];
+    const withoutOracle: Array<{ vault: string; asset: string; symbol: string | null }> = [];
     vaults.forEach((vault, i) => {
       const router = toAddr(vaultRes[4 * i]);
       const uoa = vaultRes[4 * i + 1];
       const asset = toAddr(vaultRes[4 * i + 2]);
       const symbol = asString(vaultRes[4 * i + 3]);
-      // escrow / uninitialized vaults have no router or unit of account
+      if (asset && isZeroAddress(vaultRes[4 * i])) {
+        withoutOracle.push({ vault, asset, symbol });
+        return;
+      }
       if (!router || !asset || typeof uoa !== "string") return;
       infos.push({ vault, router, uoa: (uoa as string).toLowerCase(), asset, symbol });
     });
-    if (infos.length === 0) continue;
+    if (infos.length === 0 && withoutOracle.length === 0) return;
 
     // 2. configured adapter per (router, asset, uoa); router name() for context
     const triplets = [
@@ -278,7 +290,7 @@ export async function classifyEulerOracles(): Promise<EulerOraclesClassifiedMap>
     });
 
     // 4. resolve symbols (assets, unit-of-account tokens, adapter base/quote/cross)
-    const symAddrs = new Set<string>();
+    const symAddrs = new Set<string>(withoutOracle.map((v) => v.asset));
     for (const it of infos) {
       symAddrs.add(it.asset);
       if (it.uoa !== USD_SENTINEL) symAddrs.add(it.uoa);
@@ -334,6 +346,34 @@ export async function classifyEulerOracles(): Promise<EulerOraclesClassifiedMap>
 
     // 6. build per-vault entries
     result[chainId] = {};
+    for (const { vault, asset, symbol } of withoutOracle) {
+      result[chainId][vault] = {
+        vault,
+        vaultSymbol: symbol,
+        asset,
+        assetSymbol: symOf(asset),
+        router: null,
+        adapter: null,
+        provider: "none",
+        unitOfAccount: null,
+        numeraire: null,
+        base: null,
+        baseSymbol: null,
+        quote: null,
+        quoteSymbol: null,
+        cross: null,
+        crossSymbol: null,
+        priceDescription: "UNKNOWN",
+        feed: null,
+        feedDescription: null,
+        feedId: null,
+        feedPair: null,
+        fixedRate: null,
+        intendedPair: null,
+        correctOracle: null,
+        denominatorMatch: null,
+      };
+    }
     for (const it of infos) {
       const adapter = adapterByTriplet.get(`${it.router}|${it.asset}|${it.uoa}`) ?? null;
       const ai = adapter ? adapterInfo.get(adapter) : undefined;
@@ -418,7 +458,7 @@ export async function classifyEulerOracles(): Promise<EulerOraclesClassifiedMap>
         denominatorMatch,
       };
     }
-  }
+  });
 
   return result;
 }

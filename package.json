@@ -12,6 +12,7 @@
     "check:dataset": "tsx src/check-dataset.ts",
     "typecheck": "tsc --noEmit",
     "update:dataset": "tsx dist/update-dataset.js",
+    "update:oracles": "tsx src/update-oracles.ts",
     "update:morpho": "tsx src/update-morpho.ts",
     "update:midnight": "tsx src/update-midnight.ts",
     "update:liquity": "tsx src/update-liquity.ts",

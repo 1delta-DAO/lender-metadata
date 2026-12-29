@@ -1,4 +1,5 @@
 import { multicallRetryUniversal } from "@1delta/providers";
+import { forEachChain } from "../oracle-classifier/carryForward.js";
 import { readJsonFile } from "../utils/index.js";
 import { SYMBOL_ABI } from "../oracle-classifier/abi.js";
 import { probeFeedGraph, resolveFeed, type ResolvedFeed } from "../oracle-classifier/feedResolver.js";
@@ -128,7 +129,7 @@ export async function classifySiloOracles(): Promise<SiloOraclesClassifiedMap> {
 
   const result: SiloOraclesClassifiedMap = {};
 
-  for (const [chainId, sides] of sidesByChain.entries()) {
+  await forEachChain("Silo oracles", sidesByChain, async (chainId, sides) => {
     console.log(`Silo oracles [${chainId}]: ${sides.length} silos`);
 
     const oracles = [...new Set(sides.map((s) => s.solvencyOracle))];
@@ -258,7 +259,7 @@ export async function classifySiloOracles(): Promise<SiloOraclesClassifiedMap> {
         denominatorMatch,
       };
     }
-  }
+  });
 
   return result;
 }

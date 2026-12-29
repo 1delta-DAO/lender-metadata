@@ -27,6 +27,9 @@ const MAX_SHRINK = 0.05;
 const MAX_SHRINK_BY_FILE: Record<string, number> = {
   "data/midnight-markets.json": 0.4,
   "data/term-finance-markets.json": 0.4,
+  // One entry per token of an open repo: about ten in all, so a few maturing
+  // together is already a large share.
+  "data/term-finance-oracles-classified.json": 0.7,
 };
 
 /** Run bookkeeping, not data. */
@@ -51,8 +54,8 @@ function countValues(node: Json | undefined): number {
  * and no longer do. Caught separately because one small lender disappearing is
  * far below any percentage threshold.
  */
-function vanishedKeys(before: Json, after: Json, path = "", depth = 0): string[] {
-  if (depth === 2) return [];
+function vanishedKeys(before: Json, after: Json, levels: number, path = ""): string[] {
+  if (levels === 0) return [];
   if (typeof before !== "object" || before === null || Array.isArray(before)) return [];
   if (typeof after !== "object" || after === null || Array.isArray(after)) return [];
   return Object.entries(before).flatMap(([key, value]) => {
@@ -60,14 +63,16 @@ function vanishedKeys(before: Json, after: Json, path = "", depth = 0): string[]
     const here = `${path}/${key}`;
     return countValues(after[key]) === 0
       ? [here]
-      : vanishedKeys(value, after[key], here, depth + 1);
+      : vanishedKeys(value, after[key], levels - 1, here);
   });
 }
 
 /** Reasons `after` must not replace `before` unreviewed; empty when it may. */
 export function findDataLoss(file: string, before: Json, after: Json): string[] {
   if (IGNORED[file]) return [];
-  const problems = vanishedKeys(before, after).map((k) => `${file}: ${k} disappeared`);
+  // In an expiring book only the chain has to stay; what hangs below it matures.
+  const levels = file in MAX_SHRINK_BY_FILE ? 1 : 2;
+  const problems = vanishedKeys(before, after, levels).map((k) => `${file}: ${k} disappeared`);
 
   const was = countValues(before);
   const is = countValues(after);

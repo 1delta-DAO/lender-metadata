@@ -1,6 +1,7 @@
 import { multicallRetryUniversal } from "@1delta/providers";
 import { readJsonFile } from "../utils/index.js";
 import { SYMBOL_ABI } from "../oracle-classifier/abi.js";
+import { forEachChain } from "../oracle-classifier/carryForward.js";
 import {
   probeFeedGraph,
   resolveFeed,
@@ -158,11 +159,11 @@ export async function classifyAaveOracles(): Promise<AaveOraclesClassifiedMap> {
   );
 
   for (const [fork, byChain] of Object.entries(oracles)) {
-    for (const [chainId, oracleAddrRaw] of Object.entries(byChain)) {
-      if (chainFilter.size && !chainFilter.has(chainId)) continue;
+    await forEachChain(`Aave oracles ${fork}`, Object.entries(byChain), async (chainId, oracleAddrRaw) => {
+      if (chainFilter.size && !chainFilter.has(chainId)) return;
       const oracleAddr = toAddr(oracleAddrRaw);
       const assets = (reserves[fork]?.[chainId] ?? []).map((a) => a.toLowerCase());
-      if (!oracleAddr || assets.length === 0) continue;
+      if (!oracleAddr || assets.length === 0) return;
 
       console.log(`Aave oracles [${fork} ${chainId}]: ${assets.length} reserves`);
 
@@ -228,7 +229,7 @@ export async function classifyAaveOracles(): Promise<AaveOraclesClassifiedMap> {
           numeraire
         );
       }
-    }
+    });
   }
 
   return result;
@@ -243,8 +244,8 @@ export async function classifyAaveV4Oracles(): Promise<AaveV4OraclesClassifiedMa
 
   const result: AaveV4OraclesClassifiedMap = {};
 
-  for (const [chainId, entries] of Object.entries(sourcesByChain)) {
-    if (!entries?.length) continue;
+  await forEachChain("Aave v4 oracles", Object.entries(sourcesByChain), async (chainId, entries) => {
+    if (!entries?.length) return;
     console.log(`Aave v4 oracles [${chainId}]: ${entries.length} reserve sources`);
 
     const sources = [
@@ -282,7 +283,7 @@ export async function classifyAaveV4Oracles(): Promise<AaveV4OraclesClassifiedMa
         result[chainId][underlying] = entry;
       }
     }
-  }
+  });
 
   return result;
 }
