@@ -32,6 +32,11 @@ The nightly `update-dataset` job rebuilds the bundle, so automated data is
 safe. **Hand edits are not.** That covers new lenders, new chains, curated
 allowlists and config fixes.
 
+The nightly PR merges itself, so its data goes live unreviewed. It stays open,
+with the run red, only when `npm run check:dataset` finds lost data (a lender or
+chain gone, or a file shrunk past its limit) or the merge conflicts. If the loss
+is intended, merge that PR by hand; otherwise the next nightly replaces it.
+
 ### Checklist for a hand edit
 
 1. Edit the source file(s) under `config/` or `data/`.

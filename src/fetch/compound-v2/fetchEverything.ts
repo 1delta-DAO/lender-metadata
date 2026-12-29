@@ -23,7 +23,7 @@ type CTokenArray = {
   }[];
 };
 
-type CompoundV2ForkArray = { [fork: string]: CTokenArray };
+export type CompoundV2ForkArray = { [fork: string]: CTokenArray };
 
 type OracleMap = { [chainId: string]: AddressMap };
 type ReservesMap = { [fork: string]: { [chain: string]: string[] } };
