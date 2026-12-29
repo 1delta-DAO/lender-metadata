@@ -93,6 +93,7 @@ jobs:
                   fi
 
             - name: Create Pull Request
+              id: pr
               if: steps.commit.outputs.has_changes == 'true'
               # Checkout/push use the built-in GITHUB_TOKEN (above). PR creation
               # needs a PAT because the org disables "Actions can create PRs".
@@ -101,7 +102,7 @@ jobs:
                   GH_TOKEN: ${{ secrets.GH_PAT }}
                   BRANCH_NAME: ${{ env.BRANCH_NAME }}
               run: |
-                  gh pr create \
+                  url=$(gh pr create \
                     --title "chore(data): update dataset" \
                     --body "Automated dataset update
 
@@ -109,4 +110,48 @@ jobs:
 
                   Branch: $BRANCH_NAME" \
                     --base main \
-                    --head "$BRANCH_NAME"
+                    --head "$BRANCH_NAME")
+                  echo "$url"
+                  echo "number=${url##*/}" >> $GITHUB_OUTPUT
+
+            # Every run starts from main, so the newest PR replaces the older
+            # ones: at most one nightly PR is ever open. A PR somebody pushed
+            # extra commits to is left alone.
+            - name: Close superseded nightly PRs
+              if: steps.commit.outputs.has_changes == 'true'
+              continue-on-error: true # housekeeping; must not block the merge
+              env:
+                  GH_TOKEN: ${{ github.token }}
+                  PR: ${{ steps.pr.outputs.number }}
+              run: |
+                  # --limit 40: with `commits`, 100 exceeds GitHub's node limit.
+                  superseded=$(gh pr list --state open --base main --limit 40 \
+                    --json number,headRefName,isCrossRepository,commits \
+                    --jq '.[] | select((.headRefName | startswith("update-dataset-")) and (.isCrossRepository | not) and (.commits | length == 1) and .number < (env.PR | tonumber)) | .number')
+                  for old in $superseded; do
+                    gh pr close "$old" --comment "Superseded by #$PR."
+                  done
+
+            # Merging publishes: consumers read the bundle from main. A run that
+            # lost data fails here, which leaves its PR open for review.
+            - name: Check for data loss
+              if: steps.commit.outputs.has_changes == 'true'
+              run: npm run check:dataset -- HEAD^ HEAD
+
+            # Merged here rather than with GitHub's auto-merge, which only waits
+            # for REQUIRED checks and main has none. The built-in token is enough
+            # (GH_PAT may lack Contents: write), but its merge does not trigger
+            # bundle-check; the bundle was built from this very tree above. If
+            # main moved and the bundle conflicts, this fails and the PR stays.
+            - name: Merge Pull Request
+              if: steps.commit.outputs.has_changes == 'true'
+              env:
+                  GH_TOKEN: ${{ github.token }}
+                  PR: ${{ steps.pr.outputs.number }}
+              run: |
+                  # GitHub computes mergeability asynchronously after creation.
+                  for _ in $(seq 12); do
+                    [[ "$(gh pr view "$PR" --json mergeable --jq .mergeable)" != UNKNOWN ]] && break
+                    sleep 5
+                  done
+                  gh pr merge "$PR" --merge --match-head-commit "$(git rev-parse HEAD)"
