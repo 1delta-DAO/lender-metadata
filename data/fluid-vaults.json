@@ -396,6 +396,30 @@
       "type": 10000,
       "vaultId": 81
     },
+    "0x129ed7f98467d6064ebcf974bbeae82c73c28ed9": {
+      "borrow": {
+        "assets": [
+          {
+            "underlying": "0x0cb6d03b0ac88a463f67b7ad99f9f3ec4678092e",
+            "fToken": "0x471b375133f61577002a51e7c4c2479dd27f771f"
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "supply": {
+        "assets": [
+          {
+            "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+            "fToken": null
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "type": 10000,
+      "vaultId": 184
+    },
     "0x13f82c0c281a3b973a7288d3ebc468495aa4eed7": {
       "borrow": {
         "assets": [
@@ -1680,6 +1704,30 @@
       "type": 10000,
       "vaultId": 4
     },
+    "0x52529662267310576b74e9b80133871808879c4c": {
+      "borrow": {
+        "assets": [
+          {
+            "underlying": "0x0cb6d03b0ac88a463f67b7ad99f9f3ec4678092e",
+            "fToken": "0x471b375133f61577002a51e7c4c2479dd27f771f"
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "supply": {
+        "assets": [
+          {
+            "underlying": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+            "fToken": null
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "type": 10000,
+      "vaultId": 189
+    },
     "0x528af0f4ad74f84c624c6eaf04ecbfe6a3d7a770": {
       "borrow": {
         "assets": [
@@ -1883,6 +1931,30 @@
       },
       "type": 40000,
       "vaultId": 34
+    },
+    "0x58371a3f1c580812f596a686f9ea24f6883c066d": {
+      "borrow": {
+        "assets": [
+          {
+            "underlying": "0x0cb6d03b0ac88a463f67b7ad99f9f3ec4678092e",
+            "fToken": "0x471b375133f61577002a51e7c4c2479dd27f771f"
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "supply": {
+        "assets": [
+          {
+            "underlying": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "fToken": null
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "type": 10000,
+      "vaultId": 183
     },
     "0x5896d226882cedd99ea30d25dbc5025b5706144b": {
       "borrow": {
@@ -3036,6 +3108,30 @@
       "type": 20000,
       "vaultId": 78
     },
+    "0x9aa01fa98110a7f8af80430e745441ca39875190": {
+      "borrow": {
+        "assets": [
+          {
+            "underlying": "0x0cb6d03b0ac88a463f67b7ad99f9f3ec4678092e",
+            "fToken": "0x471b375133f61577002a51e7c4c2479dd27f771f"
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "supply": {
+        "assets": [
+          {
+            "underlying": "0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
+            "fToken": null
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "type": 10000,
+      "vaultId": 191
+    },
     "0x9b3207736dbf0a04d292071b814821032152605a": {
       "borrow": {
         "assets": [
@@ -3760,6 +3856,30 @@
       "type": 10000,
       "vaultId": 151
     },
+    "0xbc746d00136c7c541a6b8b5fc2a28d4f299c4dec": {
+      "borrow": {
+        "assets": [
+          {
+            "underlying": "0x0cb6d03b0ac88a463f67b7ad99f9f3ec4678092e",
+            "fToken": "0x471b375133f61577002a51e7c4c2479dd27f771f"
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "supply": {
+        "assets": [
+          {
+            "underlying": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+            "fToken": "0x2411802d8bea09be0af8fd8d08314a63e706b29c"
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "type": 10000,
+      "vaultId": 186
+    },
     "0xbec491fef7b4f666b270f9d5e5c3f443cbf20991": {
       "borrow": {
         "assets": [
@@ -3964,6 +4084,30 @@
       "type": 10000,
       "vaultId": 147
     },
+    "0xcc63ee7d3693c62f056bfada9840932a5a88cf48": {
+      "borrow": {
+        "assets": [
+          {
+            "underlying": "0x0cb6d03b0ac88a463f67b7ad99f9f3ec4678092e",
+            "fToken": "0x471b375133f61577002a51e7c4c2479dd27f771f"
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "supply": {
+        "assets": [
+          {
+            "underlying": "0x22ae3d9a738471f405169af055d31c687087d4c7",
+            "fToken": null
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "type": 10000,
+      "vaultId": 190
+    },
     "0xcf3d09da35bc6af5d80544daa97f4afddc4d7437": {
       "borrow": {
         "assets": [
@@ -3987,6 +4131,30 @@
       },
       "type": 10000,
       "vaultId": 150
+    },
+    "0xcf8f22469dc1b9f498df3d76919a984b718f3399": {
+      "borrow": {
+        "assets": [
+          {
+            "underlying": "0x0cb6d03b0ac88a463f67b7ad99f9f3ec4678092e",
+            "fToken": "0x471b375133f61577002a51e7c4c2479dd27f771f"
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "supply": {
+        "assets": [
+          {
+            "underlying": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+            "fToken": null
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "type": 10000,
+      "vaultId": 187
     },
     "0xd170252cbec41235795d938ca19857ca4d7824a1": {
       "borrow": {
@@ -4359,6 +4527,30 @@
       },
       "type": 10000,
       "vaultId": 179
+    },
+    "0xe634c44e2c852195bd969adf13b4c6063b174266": {
+      "borrow": {
+        "assets": [
+          {
+            "underlying": "0x0cb6d03b0ac88a463f67b7ad99f9f3ec4678092e",
+            "fToken": "0x471b375133f61577002a51e7c4c2479dd27f771f"
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "supply": {
+        "assets": [
+          {
+            "underlying": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "fToken": null
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "type": 10000,
+      "vaultId": 185
     },
     "0xe6867f586ca5f630093247b910e448a92f3d0f67": {
       "borrow": {
@@ -4767,6 +4959,30 @@
       },
       "type": 20000,
       "vaultId": 53
+    },
+    "0xfadaa482daa714a675dc5dc0bfcc503b2c97de70": {
+      "borrow": {
+        "assets": [
+          {
+            "underlying": "0x0cb6d03b0ac88a463f67b7ad99f9f3ec4678092e",
+            "fToken": "0x471b375133f61577002a51e7c4c2479dd27f771f"
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "supply": {
+        "assets": [
+          {
+            "underlying": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+            "fToken": null
+          }
+        ],
+        "dex": null,
+        "smartLending": null
+      },
+      "type": 10000,
+      "vaultId": 188
     },
     "0xfae78322463168c65b688bb275f187ae8629ef46": {
       "borrow": {
