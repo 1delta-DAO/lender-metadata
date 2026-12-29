@@ -1,5 +1,49 @@
 {
   "1": {
+    "0x07041776f5007aca2a54844f50503a18a72a8b68": {
+      "asset": "0x07041776f5007aca2a54844f50503a18a72a8b68",
+      "assetSymbol": "USAT",
+      "correctOracle": null,
+      "denominator": null,
+      "denominatorMatch": null,
+      "fixedRate": null,
+      "intendedPair": "USAT / USD",
+      "priceDescription": "UNKNOWN",
+      "provider": "unknown",
+      "rawDescription": "ONE USD",
+      "source": "0xd9428a9151946f7ccbdbb2cb7809955373adda90",
+      "sourcePath": [
+        {
+          "address": "0xd9428a9151946f7ccbdbb2cb7809955373adda90",
+          "description": "ONE USD",
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x19ebb35279a16207ec4ba82799cc64715065f7f6": {
+      "asset": "0x19ebb35279a16207ec4ba82799cc64715065f7f6",
+      "assetSymbol": "PRIME",
+      "correctOracle": true,
+      "denominator": "wYLDS",
+      "denominatorMatch": false,
+      "fixedRate": null,
+      "intendedPair": "PRIME / USD",
+      "priceDescription": "PRIME / wYLDS",
+      "provider": "price-cap",
+      "rawDescription": "Capped PRIME / wYLDS / USD",
+      "source": "0x0abd10103b878d8d6ac9708a0b8798459199174b",
+      "sourcePath": [
+        {
+          "address": "0x0abd10103b878d8d6ac9708a0b8798459199174b",
+          "description": "PRIME / wYLDS",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
     "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c": {
       "asset": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
       "assetSymbol": "EURC",
@@ -40,6 +84,28 @@
           "description": "wBTC / BTC/USD",
           "decimals": 8,
           "kind": "chainlink"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x22ae3d9a738471f405169af055d31c687087d4c7": {
+      "asset": "0x22ae3d9a738471f405169af055d31c687087d4c7",
+      "assetSymbol": "PST",
+      "correctOracle": true,
+      "denominator": "USDC",
+      "denominatorMatch": false,
+      "fixedRate": null,
+      "intendedPair": "PST / USD",
+      "priceDescription": "PST / USDC",
+      "provider": "price-cap",
+      "rawDescription": "Capped PST / USDC / USD",
+      "source": "0x5a3a7705484c5ad672237ede966b0a4564eed763",
+      "sourcePath": [
+        {
+          "address": "0x5a3a7705484c5ad672237ede966b0a4564eed763",
+          "description": "PST / USDC",
+          "decimals": 8,
+          "kind": "price-cap"
         }
       ],
       "underlyingAggregator": null
@@ -88,6 +154,34 @@
       ],
       "underlyingAggregator": null
     },
+    "0x45804880de22913dafe09f4980848ece6ecbaf78": {
+      "asset": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+      "assetSymbol": "PAXG",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "PAXG / USD",
+      "priceDescription": "XAU / USD",
+      "provider": "chainlink",
+      "rawDescription": "XAU / USD",
+      "source": "0x214ed9da11d2fbe465a6fc601a91e62ebec1a0d6",
+      "sourcePath": [
+        {
+          "address": "0x214ed9da11d2fbe465a6fc601a91e62ebec1a0d6",
+          "description": "XAU / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0x0e3dd634ffbf7ea89bbdcf09ccc463302fd5f903",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0x0e3dd634ffbf7ea89bbdcf09ccc463302fd5f903"
+    },
     "0x4c9edd5852cd905f086c759e8383e09bff1e68b3": {
       "asset": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
       "assetSymbol": "USDe",
@@ -109,6 +203,78 @@
         }
       ],
       "underlyingAggregator": null
+    },
+    "0x4c9edd5852cd905f086c759e8383e09bff1e68b3@0x9ebf0c19bf7dfe859820cc09e846114b53814e52": {
+      "asset": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+      "assetSymbol": "USDe",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "USDe / USD",
+      "priceDescription": "USDe / USD",
+      "provider": "price-cap",
+      "rawDescription": "Capped USDe / USD",
+      "source": "0x8004d13af906d85997106d92cec947880191e7cc",
+      "sourcePath": [
+        {
+          "address": "0x8004d13af906d85997106d92cec947880191e7cc",
+          "description": "USDe / USD",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x4c9edd5852cd905f086c759e8383e09bff1e68b3@0xbb97b61ad6747d337e5805f2d159d275bb1f0828": {
+      "asset": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+      "assetSymbol": "USDe",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "USDe / USD",
+      "priceDescription": "USDe / USD",
+      "provider": "price-cap",
+      "rawDescription": "Capped USDe / USD",
+      "source": "0x8004d13af906d85997106d92cec947880191e7cc",
+      "sourcePath": [
+        {
+          "address": "0x8004d13af906d85997106d92cec947880191e7cc",
+          "description": "USDe / USD",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x4e72025984424e52838cf8953e2863eff036b67a": {
+      "asset": "0x4e72025984424e52838cf8953e2863eff036b67a",
+      "assetSymbol": "mWIN",
+      "correctOracle": null,
+      "denominator": null,
+      "denominatorMatch": null,
+      "fixedRate": null,
+      "intendedPair": "mWIN / USD",
+      "priceDescription": "UNKNOWN",
+      "provider": "chainlink",
+      "rawDescription": "MWIN NAV",
+      "source": "0x3ec0233530c548ab984eb06bee8a2e404aea7557",
+      "sourcePath": [
+        {
+          "address": "0x3ec0233530c548ab984eb06bee8a2e404aea7557",
+          "description": "MWIN NAV",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0xf8a4527c373dbca70b302ce77af255439fa2a5df",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0xf8a4527c373dbca70b302ce77af255439fa2a5df"
     },
     "0x514910771af9ca656af840dff83e8264ecf986ca": {
       "asset": "0x514910771af9ca656af840dff83e8264ecf986ca",
@@ -165,6 +331,106 @@
         }
       ],
       "underlyingAggregator": "0x0e3dd634ffbf7ea89bbdcf09ccc463302fd5f903"
+    },
+    "0x6c3ea9036406852006290770bedfcaba0e23a0e8": {
+      "asset": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+      "assetSymbol": "PYUSD",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "PYUSD / USD",
+      "priceDescription": "PYUSD / USD",
+      "provider": "price-cap",
+      "rawDescription": "Capped PYUSD / USD",
+      "source": "0xa592516a46203fd4ece5b81f651d12a9d0ca92f1",
+      "sourcePath": [
+        {
+          "address": "0xa592516a46203fd4ece5b81f651d12a9d0ca92f1",
+          "description": "PYUSD / USD",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x6c6494fd9962eb98b94ffa48f6679058f820700e": {
+      "asset": "0x6c6494fd9962eb98b94ffa48f6679058f820700e",
+      "assetSymbol": "PAXGy",
+      "correctOracle": true,
+      "denominator": "XAU",
+      "denominatorMatch": false,
+      "fixedRate": null,
+      "intendedPair": "PAXGy / USD",
+      "priceDescription": "PAXGy / XAU",
+      "provider": "price-cap",
+      "rawDescription": "Capped PAXGy / XAU / USD",
+      "source": "0x8e39de6366ab0bc3e9ff6a116f366736bf0d8a9e",
+      "sourcePath": [
+        {
+          "address": "0x8e39de6366ab0bc3e9ff6a116f366736bf0d8a9e",
+          "description": "PAXGy / XAU",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e": {
+      "asset": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+      "assetSymbol": "cirBTC",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "cirBTC / USD",
+      "priceDescription": "BTC / USD",
+      "provider": "chainlink",
+      "rawDescription": "BTC / USD",
+      "source": "0xb41e773f507f7a7ea890b1afb7d2b660c30c8b0a",
+      "sourcePath": [
+        {
+          "address": "0xb41e773f507f7a7ea890b1afb7d2b660c30c8b0a",
+          "description": "BTC / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0xdc715c751f1cc129a6b47fedc87d9918a4580502",
+          "description": "BTC / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        }
+      ],
+      "underlyingAggregator": "0xdc715c751f1cc129a6b47fedc87d9918a4580502"
+    },
+    "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98": {
+      "asset": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+      "assetSymbol": "kBTC",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "kBTC / USD",
+      "priceDescription": "BTC / USD",
+      "provider": "chainlink",
+      "rawDescription": "BTC / USD",
+      "source": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+      "sourcePath": [
+        {
+          "address": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+          "description": "BTC / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1"
     },
     "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0": {
       "asset": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
@@ -260,6 +526,50 @@
       ],
       "underlyingAggregator": null
     },
+    "0x8292bb45bf1ee4d140127049757c2e0ff06317ed@0x9ebf0c19bf7dfe859820cc09e846114b53814e52": {
+      "asset": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "assetSymbol": "RLUSD",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "RLUSD / USD",
+      "priceDescription": "RLUSD / USD",
+      "provider": "price-cap",
+      "rawDescription": "Capped RLUSD / USD",
+      "source": "0x5120deb18ca5545b056d9eb2fb368811162f737a",
+      "sourcePath": [
+        {
+          "address": "0x5120deb18ca5545b056d9eb2fb368811162f737a",
+          "description": "RLUSD / USD",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x8292bb45bf1ee4d140127049757c2e0ff06317ed@0xa37e7cdc557f3c7f745fb3f337b6439979662c46": {
+      "asset": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "assetSymbol": "RLUSD",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "RLUSD / USD",
+      "priceDescription": "RLUSD / USD",
+      "provider": "price-cap",
+      "rawDescription": "Capped RLUSD / USD",
+      "source": "0x5120deb18ca5545b056d9eb2fb368811162f737a",
+      "sourcePath": [
+        {
+          "address": "0x5120deb18ca5545b056d9eb2fb368811162f737a",
+          "description": "RLUSD / USD",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
     "0x87b65c4aaffa76881f9e96f3e7ed945ddfc3cd7a": {
       "asset": "0x87b65c4aaffa76881f9e96f3e7ed945ddfc3cd7a",
       "assetSymbol": "syrupUSDG",
@@ -298,6 +608,28 @@
         {
           "address": "0x42bc86f2f08419280a99d8fbea4672e7c30a86ec",
           "description": "sUSDe / USDT",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x9f6f3991d525015a6f8caf062c83b62fd3ac4436": {
+      "asset": "0x9f6f3991d525015a6f8caf062c83b62fd3ac4436",
+      "assetSymbol": "OUSD",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "OUSD / USD",
+      "priceDescription": "OUSD / USD",
+      "provider": "price-cap",
+      "rawDescription": "Capped OUSD / USD",
+      "source": "0x6f7bd8f596e66317d6323a6d61460f00d325823e",
+      "sourcePath": [
+        {
+          "address": "0x6f7bd8f596e66317d6323a6d61460f00d325823e",
+          "description": "OUSD / USD",
           "decimals": 8,
           "kind": "price-cap"
         }
@@ -538,6 +870,28 @@
     }
   },
   "10": {
+    "0x01bff41798a0bcf287b996046ca68b395dbc1071": {
+      "asset": "0x01bff41798a0bcf287b996046ca68b395dbc1071",
+      "assetSymbol": "USD₮0",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "USD₮0 / USD",
+      "priceDescription": "USDT / USD",
+      "provider": "price-cap",
+      "rawDescription": "Capped USDT / USD",
+      "source": "0x7579977643ee68946db95d9cb5ff582674619025",
+      "sourcePath": [
+        {
+          "address": "0x7579977643ee68946db95d9cb5ff582674619025",
+          "description": "USDT / USD",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
     "0x08c6f91e2b681faf5e17227f2a44c307b3c1364c": {
       "asset": "0x08c6f91e2b681faf5e17227f2a44c307b3c1364c",
       "assetSymbol": "liquidUSD",
@@ -692,6 +1046,94 @@
       ],
       "underlyingAggregator": null
     },
+    "0x4299b11815f25db50fc56cd8a1c24cccdd2aeece": {
+      "asset": "0x4299b11815f25db50fc56cd8a1c24cccdd2aeece",
+      "assetSymbol": "liquidDeFi",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "liquidDeFi / USD",
+      "priceDescription": "liquidDeFi / USD",
+      "provider": "price-cap",
+      "rawDescription": "Capped liquidDeFi / USD",
+      "source": "0x71cde3fa526ac8caf6659bcb236730f0c7e7da4a",
+      "sourcePath": [
+        {
+          "address": "0x71cde3fa526ac8caf6659bcb236730f0c7e7da4a",
+          "description": "liquidDeFi / USD",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x461b25b99606fe169d6f0dd6816650ef6536403e": {
+      "asset": "0x461b25b99606fe169d6f0dd6816650ef6536403e",
+      "assetSymbol": "wTBLLx",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "wTBLLx / USD",
+      "priceDescription": "wTBLLx / USD",
+      "provider": "chainlink",
+      "rawDescription": "wTBLLx / USD",
+      "source": "0x7298cdc4802b0d5c10220f572f69c6cffca0a9fd",
+      "sourcePath": [
+        {
+          "address": "0x7298cdc4802b0d5c10220f572f69c6cffca0a9fd",
+          "description": "wTBLLx / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x4c1ae29c159838fc1b224636e28e086eb69101f7": {
+      "asset": "0x4c1ae29c159838fc1b224636e28e086eb69101f7",
+      "assetSymbol": "wQQQx",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "wQQQx / USD",
+      "priceDescription": "wQQQx / USD",
+      "provider": "chainlink",
+      "rawDescription": "wQQQx / USD",
+      "source": "0xee10ac041ad60e3db1a3dfbda36de6aee8765135",
+      "sourcePath": [
+        {
+          "address": "0xee10ac041ad60e3db1a3dfbda36de6aee8765135",
+          "description": "wQQQx / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x5168e0cdeb3f308f47fdf0d9a2e250a2135c3cf5": {
+      "asset": "0x5168e0cdeb3f308f47fdf0d9a2e250a2135c3cf5",
+      "assetSymbol": "iPAXGy",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "iPAXGy / USD",
+      "priceDescription": "PAXGy / USD",
+      "provider": "chainlink",
+      "rawDescription": "PAXGy / USD",
+      "source": "0x9b92a2d4468ff3df8a6be50ad043e8a5165459c2",
+      "sourcePath": [
+        {
+          "address": "0x9b92a2d4468ff3df8a6be50ad043e8a5165459c2",
+          "description": "PAXGy / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        }
+      ],
+      "underlyingAggregator": null
+    },
     "0x5a7facb970d094b6c7ff1df0ea68d99e6e73cbff": {
       "asset": "0x5a7facb970d094b6c7ff1df0ea68d99e6e73cbff",
       "assetSymbol": "weETH",
@@ -739,19 +1181,19 @@
     "0x5f8b2d2b97ad4d63188f44965778f6004d5bc387": {
       "asset": "0x5f8b2d2b97ad4d63188f44965778f6004d5bc387",
       "assetSymbol": "iwTBLLx",
-      "correctOracle": true,
+      "correctOracle": false,
       "denominator": "USD",
       "denominatorMatch": true,
       "fixedRate": null,
       "intendedPair": "iwTBLLx / USD",
-      "priceDescription": "iwTBLLx / USD",
+      "priceDescription": "wTBLLx / USD",
       "provider": "chainlink",
-      "rawDescription": "iwTBLLx / USD",
-      "source": "0x81d0305b9dc94f8f177bbf6dbeb0278d7aff22df",
+      "rawDescription": "wTBLLx / USD",
+      "source": "0x7298cdc4802b0d5c10220f572f69c6cffca0a9fd",
       "sourcePath": [
         {
-          "address": "0x81d0305b9dc94f8f177bbf6dbeb0278d7aff22df",
-          "description": "iwTBLLx / USD",
+          "address": "0x7298cdc4802b0d5c10220f572f69c6cffca0a9fd",
+          "description": "wTBLLx / USD",
           "decimals": 8,
           "kind": "chainlink"
         }
@@ -956,6 +1398,28 @@
       ],
       "underlyingAggregator": null
     },
+    "0xd4dd9e2f021bb459d5a5f6c24c12fe09c5d45553": {
+      "asset": "0xd4dd9e2f021bb459d5a5f6c24c12fe09c5d45553",
+      "assetSymbol": "ZCHF",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "ZCHF / USD",
+      "priceDescription": "ZCHF / USD",
+      "provider": "chainlink",
+      "rawDescription": "ZCHF / USD",
+      "source": "0x7445e49137f073b836eb93fd2929820d730b948c",
+      "sourcePath": [
+        {
+          "address": "0x7445e49137f073b836eb93fd2929820d730b948c",
+          "description": "ZCHF / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        }
+      ],
+      "underlyingAggregator": null
+    },
     "0xd83e3d560ba6f05094d9d8b3eb8aaea571d1864e": {
       "asset": "0xd83e3d560ba6f05094d9d8b3eb8aaea571d1864e",
       "assetSymbol": "WHYPE",
@@ -1022,6 +1486,28 @@
       ],
       "underlyingAggregator": null
     },
+    "0xe7e553cd128f0011777323a0b44a7b96ea1cb540": {
+      "asset": "0xe7e553cd128f0011777323a0b44a7b96ea1cb540",
+      "assetSymbol": "wSPYx",
+      "correctOracle": true,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "wSPYx / USD",
+      "priceDescription": "wSPYx / USD",
+      "provider": "chainlink",
+      "rawDescription": "wSPYx / USD",
+      "source": "0xcc69be955a3b76edf3ef882563a5958bc369e775",
+      "sourcePath": [
+        {
+          "address": "0xcc69be955a3b76edf3ef882563a5958bc369e775",
+          "description": "wSPYx / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        }
+      ],
+      "underlyingAggregator": null
+    },
     "0xf0bb20865277abd641a307ece5ee04e79073416c": {
       "asset": "0xf0bb20865277abd641a307ece5ee04e79073416c",
       "assetSymbol": "liquidETH",
@@ -1046,6 +1532,28 @@
     }
   },
   "5042": {
+    "0x0dc6b79f3c3854e4d74514fd4d29be6c96beee39": {
+      "asset": "0x0dc6b79f3c3854e4d74514fd4d29be6c96beee39",
+      "assetSymbol": "syrupUSDC",
+      "correctOracle": true,
+      "denominator": "USDC",
+      "denominatorMatch": false,
+      "fixedRate": null,
+      "intendedPair": "syrupUSDC / USD",
+      "priceDescription": "SyrupUSDC / USDC",
+      "provider": "price-cap",
+      "rawDescription": "Capped SyrupUSDC / USDC / USD",
+      "source": "0xafcab475c68d931c3dc1035efb50df2d29e003c3",
+      "sourcePath": [
+        {
+          "address": "0xafcab475c68d931c3dc1035efb50df2d29e003c3",
+          "description": "SyrupUSDC / USDC",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
     "0x128cc466b61f542da60c70e3aa11c10e19b84edb": {
       "asset": "0x128cc466b61f542da60c70e3aa11c10e19b84edb",
       "assetSymbol": "WETH",
@@ -1170,6 +1678,62 @@
       ],
       "underlyingAggregator": null
     },
+    "0xb2000000000000000000000d8ce462e99ee7a47b": {
+      "asset": "0xb2000000000000000000000d8ce462e99ee7a47b",
+      "assetSymbol": "AMDc",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "AMDc / USD",
+      "priceDescription": "AMD / USD",
+      "provider": "chainlink",
+      "rawDescription": "Coinbase AMD / USD",
+      "source": "0xcf5fc199f6fd382c06268eb68205c134e533baf1",
+      "sourcePath": [
+        {
+          "address": "0xcf5fc199f6fd382c06268eb68205c134e533baf1",
+          "description": "AMD / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0x8c002ad1125f2b873309140d046eeb833690468a",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0x8c002ad1125f2b873309140d046eeb833690468a"
+    },
+    "0xb20000000000000000000016e38fd364d271ba28": {
+      "asset": "0xb20000000000000000000016e38fd364d271ba28",
+      "assetSymbol": "ANTc",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "ANTc / USD",
+      "priceDescription": "ANT / USD",
+      "provider": "chainlink",
+      "rawDescription": "Coinbase ANT / USD",
+      "source": "0xeedc7412e991a3f2bd693eb2ac7fb0f27d4660da",
+      "sourcePath": [
+        {
+          "address": "0xeedc7412e991a3f2bd693eb2ac7fb0f27d4660da",
+          "description": "ANT / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0x1d42c391a815c7737f2a01cb7988d857298bdcc5",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0x1d42c391a815c7737f2a01cb7988d857298bdcc5"
+    },
     "0xb2000000000000000000001e800a7f5189430cd0": {
       "asset": "0xb2000000000000000000001e800a7f5189430cd0",
       "assetSymbol": "TSLAc",
@@ -1226,6 +1790,90 @@
       ],
       "underlyingAggregator": "0x6bf33b7855eb8047dde206d9f6321d7d02cfb308"
     },
+    "0xb200000000000000000000347afba223d7b6b63c": {
+      "asset": "0xb200000000000000000000347afba223d7b6b63c",
+      "assetSymbol": "ORCLc",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "ORCLc / USD",
+      "priceDescription": "ORCL / USD",
+      "provider": "chainlink",
+      "rawDescription": "Coinbase ORCL / USD",
+      "source": "0xa38ee6b67f266fdacacf7555226c792c75104687",
+      "sourcePath": [
+        {
+          "address": "0xa38ee6b67f266fdacacf7555226c792c75104687",
+          "description": "ORCL / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0x5e6b36836c7edf9cf85e55bc0b80a6acb1992849",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0x5e6b36836c7edf9cf85e55bc0b80a6acb1992849"
+    },
+    "0xb2000000000000000000004884b426556b92883d": {
+      "asset": "0xb2000000000000000000004884b426556b92883d",
+      "assetSymbol": "MSTRc",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "MSTRc / USD",
+      "priceDescription": "MSTR / USD",
+      "provider": "chainlink",
+      "rawDescription": "Coinbase MSTR",
+      "source": "0xb3ce282cd188b35da0e38d8bc7d58e33173d202a",
+      "sourcePath": [
+        {
+          "address": "0xb3ce282cd188b35da0e38d8bc7d58e33173d202a",
+          "description": "MSTR / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0xbc94b7ba3a8941fb7aee8bd10538f79f39185edb",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0xbc94b7ba3a8941fb7aee8bd10538f79f39185edb"
+    },
+    "0xb20000000000000000000058b8c947e44011dfe6": {
+      "asset": "0xb20000000000000000000058b8c947e44011dfe6",
+      "assetSymbol": "NFLXc",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "NFLXc / USD",
+      "priceDescription": "NFLX / USD",
+      "provider": "chainlink",
+      "rawDescription": "Coinbase NFLX / USD",
+      "source": "0x47b87f45bd4b579c39384bfdec9b22af43946e23",
+      "sourcePath": [
+        {
+          "address": "0x47b87f45bd4b579c39384bfdec9b22af43946e23",
+          "description": "NFLX / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0x08282ff531684a6356abcc0d417933c7c6e6fdd0",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0x08282ff531684a6356abcc0d417933c7c6e6fdd0"
+    },
     "0xb20000000000000000000078ee7ce2fe4908108c": {
       "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
       "assetSymbol": "NVDAc",
@@ -1253,6 +1901,90 @@
         }
       ],
       "underlyingAggregator": "0xf72b1eb5932800f3d2a5eec5f99e6cd586479675"
+    },
+    "0xb2000000000000000000007b9fcbd005511acbd5": {
+      "asset": "0xb2000000000000000000007b9fcbd005511acbd5",
+      "assetSymbol": "SPCXc",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "SPCXc / USD",
+      "priceDescription": "SPCX / USD",
+      "provider": "chainlink",
+      "rawDescription": "Coinbase SPCX",
+      "source": "0x6a634b235903c4ad6376892180d6ff8612e3fa68",
+      "sourcePath": [
+        {
+          "address": "0x6a634b235903c4ad6376892180d6ff8612e3fa68",
+          "description": "SPCX / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0xa994b7fc3123ae0ef4ee53ab5e3545f2639187a7",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0xa994b7fc3123ae0ef4ee53ab5e3545f2639187a7"
+    },
+    "0xb2000000000000000000007d16372840df4dabbe": {
+      "asset": "0xb2000000000000000000007d16372840df4dabbe",
+      "assetSymbol": "PLTRc",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "PLTRc / USD",
+      "priceDescription": "PLTR / USD",
+      "provider": "chainlink",
+      "rawDescription": "Coinbase PLTR / USD",
+      "source": "0xe4a7ae370fbaed5b05f9ba1af56d2b5e10c8a0a5",
+      "sourcePath": [
+        {
+          "address": "0xe4a7ae370fbaed5b05f9ba1af56d2b5e10c8a0a5",
+          "description": "PLTR / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0x68e61383e1b2482d95528ca45f3a2c5dae41d12d",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0x68e61383e1b2482d95528ca45f3a2c5dae41d12d"
+    },
+    "0xb20000000000000000000082cd2c7801305808df": {
+      "asset": "0xb20000000000000000000082cd2c7801305808df",
+      "assetSymbol": "NOWc",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "NOWc / USD",
+      "priceDescription": "NOW / USD",
+      "provider": "chainlink",
+      "rawDescription": "Coinbase NOW / USD",
+      "source": "0x5dc18ad2c67b136f56b17352ffec2b7685691269",
+      "sourcePath": [
+        {
+          "address": "0x5dc18ad2c67b136f56b17352ffec2b7685691269",
+          "description": "NOW / USD",
+          "decimals": 8,
+          "kind": "chainlink"
+        },
+        {
+          "address": "0x339de9ca1b4198377f6dbfeacd4cf3adb5a959c1",
+          "description": null,
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": "0x339de9ca1b4198377f6dbfeacd4cf3adb5a959c1"
     },
     "0xb2000000000000000000008bc8786b856e61707c": {
       "asset": "0xb2000000000000000000008bc8786b856e61707c",
@@ -1446,6 +2178,28 @@
       ],
       "underlyingAggregator": "0x9ff520924dc295074f43a8a01ee30a4d39a4223b"
     },
+    "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": {
+      "asset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+      "assetSymbol": "USDe",
+      "correctOracle": false,
+      "denominator": "USD",
+      "denominatorMatch": true,
+      "fixedRate": null,
+      "intendedPair": "USDe / USD",
+      "priceDescription": "USDt / USD",
+      "provider": "price-cap",
+      "rawDescription": "Capped USDt/USD",
+      "source": "0x5b7810a910b4a878aaa4800a824e5e5796838009",
+      "sourcePath": [
+        {
+          "address": "0x5b7810a910b4a878aaa4800a824e5e5796838009",
+          "description": "USDt / USD",
+          "decimals": 8,
+          "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
     "0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7": {
       "asset": "0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7",
       "assetSymbol": "USDt",
@@ -1464,6 +2218,28 @@
           "description": "USDt / USD",
           "decimals": 8,
           "kind": "price-cap"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x9a5926fd88f747c357738b1e82afb46ab80f0a6b": {
+      "asset": "0x9a5926fd88f747c357738b1e82afb46ab80f0a6b",
+      "assetSymbol": "USAT",
+      "correctOracle": null,
+      "denominator": null,
+      "denominatorMatch": null,
+      "fixedRate": null,
+      "intendedPair": "USAT / USD",
+      "priceDescription": "UNKNOWN",
+      "provider": "unknown",
+      "rawDescription": "ONE USD",
+      "source": "0xcce4d712ca51098e89f26f79f114132942de9134",
+      "sourcePath": [
+        {
+          "address": "0xcce4d712ca51098e89f26f79f114132942de9134",
+          "description": "ONE USD",
+          "decimals": 8,
+          "kind": "unknown"
         }
       ],
       "underlyingAggregator": null

@@ -1,24 +1,86 @@
 {
   "1": {
-    "0x5086bf358635b81d8c47c66d1c8b9e567db70c72": {
-      "asset": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
-      "assetSymbol": "reUSD",
-      "correctOracle": true,
-      "denominator": "USD",
-      "denominatorMatch": true,
+    "0x056b269eb1f75477a8666ae8c7fe01b64dd55ecc": {
+      "asset": "0x056b269eb1f75477a8666ae8c7fe01b64dd55ecc",
+      "assetSymbol": "USD3",
+      "correctOracle": null,
+      "denominator": null,
+      "denominatorMatch": null,
       "fixedRate": null,
-      "intendedPair": "reUSD / USD",
-      "oracle": "0x72b5760cfbe437dd01409f44055fdfb8f8121b46",
-      "priceDescription": "reUSD / USD",
-      "provider": "exchange-rate",
-      "rawDescription": "reUSD/USD exchange rate",
-      "source": "0x72b5760cfbe437dd01409f44055fdfb8f8121b46",
+      "intendedPair": "USD3 / USD",
+      "oracle": "0x4827f798a55f39db4324385cd30e8342f7f57f47",
+      "priceDescription": "UNKNOWN",
+      "provider": "unknown",
+      "rawDescription": "Term USD3 Price Feed",
+      "source": "0x4827f798a55f39db4324385cd30e8342f7f57f47",
       "sourcePath": [
         {
-          "address": "0x72b5760cfbe437dd01409f44055fdfb8f8121b46",
-          "description": "reUSD / USD",
-          "decimals": 18,
-          "kind": "exchange-rate"
+          "address": "0x4827f798a55f39db4324385cd30e8342f7f57f47",
+          "description": "Term USD3 Price Feed",
+          "decimals": 8,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x22ae3d9a738471f405169af055d31c687087d4c7": {
+      "asset": "0x22ae3d9a738471f405169af055d31c687087d4c7",
+      "assetSymbol": "PST",
+      "correctOracle": null,
+      "denominator": null,
+      "denominatorMatch": null,
+      "fixedRate": null,
+      "intendedPair": "PST / USD",
+      "oracle": "0x5bfd9daac902597983ea3bc47dc80e932308bfb7",
+      "priceDescription": "UNKNOWN",
+      "provider": "unknown",
+      "rawDescription": "Term PST Price Feed",
+      "source": "0x5bfd9daac902597983ea3bc47dc80e932308bfb7",
+      "sourcePath": [
+        {
+          "address": "0x5bfd9daac902597983ea3bc47dc80e932308bfb7",
+          "description": "Term PST Price Feed",
+          "decimals": 6,
+          "kind": "unknown"
+        }
+      ],
+      "underlyingAggregator": null
+    },
+    "0x238a700ed6165261cf8b2e544ba797bc11e466ba": {
+      "asset": "0x238a700ed6165261cf8b2e544ba797bc11e466ba",
+      "assetSymbol": "mF-ONE",
+      "correctOracle": null,
+      "denominator": null,
+      "denominatorMatch": null,
+      "fixedRate": null,
+      "intendedPair": "mF-ONE / USD",
+      "oracle": null,
+      "priceDescription": "UNKNOWN",
+      "provider": "term-oracle",
+      "rawDescription": null,
+      "source": null,
+      "sourcePath": [],
+      "underlyingAggregator": null
+    },
+    "0x280839980a7ed0d7717f64125fe241012e5f5815": {
+      "asset": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "assetSymbol": "strUSD",
+      "correctOracle": null,
+      "denominator": null,
+      "denominatorMatch": null,
+      "fixedRate": null,
+      "intendedPair": "strUSD / USD",
+      "oracle": "0xf6c44f69c7996e9b2162061a3f4fe1ee3e138345",
+      "priceDescription": "UNKNOWN",
+      "provider": "unknown",
+      "rawDescription": "Term strUSD Price Feed",
+      "source": "0xf6c44f69c7996e9b2162061a3f4fe1ee3e138345",
+      "sourcePath": [
+        {
+          "address": "0xf6c44f69c7996e9b2162061a3f4fe1ee3e138345",
+          "description": "Term strUSD Price Feed",
+          "decimals": 8,
+          "kind": "unknown"
         }
       ],
       "underlyingAggregator": null
@@ -96,65 +158,13 @@
           "kind": "chainlink"
         },
         {
-          "address": "0xc9e1a09622afdb659913fefe800feae5dbbfe9d7",
+          "address": "0x54bcc589d9743e521c64233706fc8cb36d275b07",
           "description": null,
           "decimals": 8,
           "kind": "unknown"
         }
       ],
-      "underlyingAggregator": "0xc9e1a09622afdb659913fefe800feae5dbbfe9d7"
-    },
-    "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": {
-      "asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-      "assetSymbol": "WETH",
-      "correctOracle": true,
-      "denominator": "USD",
-      "denominatorMatch": true,
-      "fixedRate": null,
-      "intendedPair": "WETH / USD",
-      "oracle": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
-      "priceDescription": "ETH / USD",
-      "provider": "chainlink",
-      "rawDescription": "ETH / USD",
-      "source": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
-      "sourcePath": [
-        {
-          "address": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
-          "description": "ETH / USD",
-          "decimals": 8,
-          "kind": "chainlink"
-        },
-        {
-          "address": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
-          "description": null,
-          "decimals": 8,
-          "kind": "unknown"
-        }
-      ],
-      "underlyingAggregator": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5"
-    },
-    "0xc26a6fa2c37b38e549a4a1807543801db684f99c": {
-      "asset": "0xc26a6fa2c37b38e549a4a1807543801db684f99c",
-      "assetSymbol": "AA_FalconXUSDC",
-      "correctOracle": null,
-      "denominator": null,
-      "denominatorMatch": null,
-      "fixedRate": null,
-      "intendedPair": "AA_FalconXUSDC / USD",
-      "oracle": "0x50449b3d1f5931d568a1951ee506a9534e7f7dff",
-      "priceDescription": "UNKNOWN",
-      "provider": "exchange-rate",
-      "rawDescription": "Idle Tranches exchange rate",
-      "source": "0x50449b3d1f5931d568a1951ee506a9534e7f7dff",
-      "sourcePath": [
-        {
-          "address": "0x50449b3d1f5931d568a1951ee506a9534e7f7dff",
-          "description": "Idle Tranches exchange rate",
-          "decimals": 6,
-          "kind": "exchange-rate"
-        }
-      ],
-      "underlyingAggregator": null
+      "underlyingAggregator": "0x54bcc589d9743e521c64233706fc8cb36d275b07"
     },
     "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": {
       "asset": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
@@ -203,52 +213,6 @@
           "address": "0xfcf599843026bb014ff9afce7b3cc3237fab222e",
           "description": "Term weETH Price Feed",
           "decimals": 8,
-          "kind": "unknown"
-        }
-      ],
-      "underlyingAggregator": null
-    },
-    "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb": {
-      "asset": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb",
-      "assetSymbol": "siUSD",
-      "correctOracle": null,
-      "denominator": null,
-      "denominatorMatch": null,
-      "fixedRate": null,
-      "intendedPair": "siUSD / USD",
-      "oracle": "0x26289df02e3fa6ac90d00c9235a254b848fe21e2",
-      "priceDescription": "UNKNOWN",
-      "provider": "unknown",
-      "rawDescription": "Term siUSD Price Feed",
-      "source": "0x26289df02e3fa6ac90d00c9235a254b848fe21e2",
-      "sourcePath": [
-        {
-          "address": "0x26289df02e3fa6ac90d00c9235a254b848fe21e2",
-          "description": "Term siUSD Price Feed",
-          "decimals": 8,
-          "kind": "unknown"
-        }
-      ],
-      "underlyingAggregator": null
-    },
-    "0xecfafdc7741323a945a163ed068b5a3c43483957": {
-      "asset": "0xecfafdc7741323a945a163ed068b5a3c43483957",
-      "assetSymbol": "PT-reUSD-10DEC2026",
-      "correctOracle": null,
-      "denominator": null,
-      "denominatorMatch": null,
-      "fixedRate": null,
-      "intendedPair": "PT-reUSD-10DEC2026 / USD",
-      "oracle": "0xbb65c9085a749ff5d00e11804e3947417f89261c",
-      "priceDescription": "UNKNOWN",
-      "provider": "unknown",
-      "rawDescription": "Term PT-reUSD-10DEC2026 Price Feed",
-      "source": "0xbb65c9085a749ff5d00e11804e3947417f89261c",
-      "sourcePath": [
-        {
-          "address": "0xbb65c9085a749ff5d00e11804e3947417f89261c",
-          "description": "Term PT-reUSD-10DEC2026 Price Feed",
-          "decimals": 6,
           "kind": "unknown"
         }
       ],

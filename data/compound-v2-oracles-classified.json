@@ -2323,13 +2323,13 @@
       },
       "0x65883978ada0e707c3b2be2a6825b1c4bdf76a90": {
         "asset": "0x8ab7404063ec4dbcfd4598215992dc3f8ec853d7",
-        "assetSymbol": "KAON",
+        "assetSymbol": "LGKAON",
         "correctOracle": null,
         "cToken": "0x65883978ada0e707c3b2be2a6825b1c4bdf76a90",
         "denominator": null,
         "denominatorMatch": null,
         "fixedRate": null,
-        "intendedPair": "KAON / USD",
+        "intendedPair": "LGKAON / USD",
         "oracle": "0x338eee1f7b89ce6272f302bdc4b952c13b221f1d",
         "priceDescription": "UNKNOWN",
         "provider": "compound-v2-oracle",
@@ -4433,19 +4433,12 @@
         "denominatorMatch": null,
         "fixedRate": null,
         "intendedPair": "WETH / USD",
-        "oracle": "0xe0c2f67e7533cf7d8d80f649eec22a45ea7a7ba8",
+        "oracle": "0x580bef00fa3ae215913cccc62a8d0e74160569e8",
         "priceDescription": "UNKNOWN",
-        "provider": "unknown",
+        "provider": "compound-v2-oracle",
         "rawDescription": null,
-        "source": "0x160345fc359604fc6e70e3c5facbde5f7a9342d8",
-        "sourcePath": [
-          {
-            "address": "0x160345fc359604fc6e70e3c5facbde5f7a9342d8",
-            "description": null,
-            "decimals": 18,
-            "kind": "unknown"
-          }
-        ],
+        "source": null,
+        "sourcePath": [],
         "underlyingAggregator": null
       },
       "0x260817581206317e2665080a2e66854e922269d0": {
@@ -4457,19 +4450,12 @@
         "denominatorMatch": null,
         "fixedRate": null,
         "intendedPair": "wIOTA / USD",
-        "oracle": "0xe0c2f67e7533cf7d8d80f649eec22a45ea7a7ba8",
+        "oracle": "0x580bef00fa3ae215913cccc62a8d0e74160569e8",
         "priceDescription": "UNKNOWN",
-        "provider": "unknown",
+        "provider": "compound-v2-oracle",
         "rawDescription": null,
-        "source": "0x6e47f8d48a01b44df3fff35d258a10a3aedc114c",
-        "sourcePath": [
-          {
-            "address": "0x6e47f8d48a01b44df3fff35d258a10a3aedc114c",
-            "description": null,
-            "decimals": 18,
-            "kind": "unknown"
-          }
-        ],
+        "source": null,
+        "sourcePath": [],
         "underlyingAggregator": null
       },
       "0x5041af7b6461717d97ea3422dfc61553c1f8f8b4": {
@@ -4481,19 +4467,12 @@
         "denominatorMatch": null,
         "fixedRate": null,
         "intendedPair": "DEEPR / USD",
-        "oracle": "0xe0c2f67e7533cf7d8d80f649eec22a45ea7a7ba8",
+        "oracle": "0x580bef00fa3ae215913cccc62a8d0e74160569e8",
         "priceDescription": "UNKNOWN",
-        "provider": "unknown",
+        "provider": "compound-v2-oracle",
         "rawDescription": null,
-        "source": "0x0000000000000000000000000de0b6b3a7640000",
-        "sourcePath": [
-          {
-            "address": "0x0000000000000000000000000de0b6b3a7640000",
-            "description": null,
-            "decimals": null,
-            "kind": "unknown"
-          }
-        ],
+        "source": null,
+        "sourcePath": [],
         "underlyingAggregator": null
       },
       "0xf96adbfcd3eb9fd61fada3f2ed70ac47e3e1e045": {
@@ -4505,19 +4484,12 @@
         "denominatorMatch": null,
         "fixedRate": null,
         "intendedPair": "USDC.e / USD",
-        "oracle": "0xe0c2f67e7533cf7d8d80f649eec22a45ea7a7ba8",
+        "oracle": "0x580bef00fa3ae215913cccc62a8d0e74160569e8",
         "priceDescription": "UNKNOWN",
-        "provider": "unknown",
+        "provider": "compound-v2-oracle",
         "rawDescription": null,
-        "source": "0xfbda5f676cb37624f28265a144a48b0d6e87d3b6",
-        "sourcePath": [
-          {
-            "address": "0xfbda5f676cb37624f28265a144a48b0d6e87d3b6",
-            "description": null,
-            "decimals": 6,
-            "kind": "unknown"
-          }
-        ],
+        "source": null,
+        "sourcePath": [],
         "underlyingAggregator": null
       }
     }
@@ -4541,14 +4513,14 @@
         "sourcePath": [
           {
             "address": "0xca236e327f629f9fc2c30a4e95775ebf0b89fac8",
-            "decimals": 8,
             "description": "LINK / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x93ddef5bf5796d86fc622073f7617bb0dd129a87",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -4571,14 +4543,14 @@
         "sourcePath": [
           {
             "address": "0xb57f259e7c24e56a1da00f66b55a5640d9f9e7e4",
-            "decimals": 8,
             "description": "UNI / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x44def9a23bceb396b33bdfdd6d244a8a7ef83c7e",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -4601,14 +4573,14 @@
         "sourcePath": [
           {
             "address": "0x9ef1b8c0e4f7dc8bf5719ea496883dc6401d5b2e",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x4b09a53349f9a59015521406ce580fd2e40d4e36",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -4631,14 +4603,14 @@
         "sourcePath": [
           {
             "address": "0x43d80f616daf0b0b42a928eed32147dc59027d41",
-            "decimals": 8,
             "description": "BCH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xde1edd2d23b5f654d0065d670bb7429d910206f5",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -4661,14 +4633,14 @@
         "sourcePath": [
           {
             "address": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
-            "decimals": 8,
             "description": "BNB / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -4691,14 +4663,14 @@
         "sourcePath": [
           {
             "address": "0xe5dbfd9003bff9df5feb2f4f445ca00fb121fb83",
-            "decimals": 8,
             "description": "FIL / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x14431d7ed5d03888136bd32b634f95cd33de16e0",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -4721,14 +4693,14 @@
         "sourcePath": [
           {
             "address": "0x264990fbd0a4796a3e3d8e37c4d5f87a3aca5ebf",
-            "decimals": 8,
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x5ecf6303bf228ee55ef50cba4f173b467d87c300",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -4751,14 +4723,14 @@
         "sourcePath": [
           {
             "address": "0xb97ad0e74fa7d920791e90258a6e2085088b4320",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x63f4ff1c8c16c312f4b9792bdfde149622293934",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -4781,14 +4753,14 @@
         "sourcePath": [
           {
             "address": "0xc333eb0086309a16aa7c8308dfd32c8bba0a2592",
-            "decimals": 8,
             "description": "DOT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x0765d9ef5e38a2e742d2c3a58c4944a3fb6d25c5",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -4811,14 +4783,14 @@
         "sourcePath": [
           {
             "address": "0xcbb98864ef56e9042e7d2efef76141f15731b82f",
-            "decimals": 8,
             "description": "BUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x8137c8d92798790950909b980a63b341d3fd34ec",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -4845,8 +4817,8 @@
         "sourcePath": [
           {
             "address": "0x24c8964338deb5204b096039147b8e8c3aea42cc",
-            "decimals": 8,
             "description": "scETH / USD",
+            "decimals": 8,
             "kind": "redstone"
           }
         ],
@@ -4869,8 +4841,8 @@
         "sourcePath": [
           {
             "address": "0x7f5635fac36506f131ae5e5a328fea4bfc126d85",
-            "decimals": null,
             "description": "via USDC",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -4893,8 +4865,8 @@
         "sourcePath": [
           {
             "address": "0x52041acd6a69a1847e4c41c8bdddb0b37dae94f3",
-            "decimals": null,
             "description": "via USDC",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -4917,8 +4889,8 @@
         "sourcePath": [
           {
             "address": "0x90bd4a5ef184f41f6083fcc25cb6c3494aef6e02",
-            "decimals": 8,
             "description": "xUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -4941,8 +4913,8 @@
         "sourcePath": [
           {
             "address": "0xd730ea9122505fb043a68ee1f128415a5a807606",
-            "decimals": null,
             "description": "via scETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -4965,8 +4937,8 @@
         "sourcePath": [
           {
             "address": "0xc4b0b077e5a5a6dd8372ac7610772fefbbc7b300",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -4989,8 +4961,8 @@
         "sourcePath": [
           {
             "address": "0x6e4e95fab7db1f0524b4b0a05f0b9c96380b7dfa",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -5013,8 +4985,8 @@
         "sourcePath": [
           {
             "address": "0x62870a572e9beb11d71ccbb296bef5bd79df3050",
-            "decimals": null,
             "description": "via scUSD",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -5037,8 +5009,8 @@
         "sourcePath": [
           {
             "address": "0xc48fdda5de969f893ed21eb0ce480e504ef74a3e",
-            "decimals": null,
             "description": "via scUSD",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -5061,8 +5033,8 @@
         "sourcePath": [
           {
             "address": "0x5b0cf2b36a65a6bb085d501b971e4c102b9cd473",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -5085,8 +5057,8 @@
         "sourcePath": [
           {
             "address": "0xd3dce716f3ef535c5ff8d041c1a41c3bd89b97ae",
-            "decimals": 6,
             "description": null,
+            "decimals": 6,
             "kind": "unknown"
           }
         ],
@@ -5109,14 +5081,14 @@
         "sourcePath": [
           {
             "address": "0x8f0240dc9c7644d121d370d8ee61ff9f2356521e",
-            "decimals": 8,
             "description": "EURC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xc40650248c96027e8a7a86cf96aa492004873e5d",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -5139,8 +5111,8 @@
         "sourcePath": [
           {
             "address": "0xd3c586eec1c6c3ec41d276a23944dea080edcf7f",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -5163,8 +5135,8 @@
         "sourcePath": [
           {
             "address": "0xf100f6adfba11337062068334bff73dc1d8b25c5",
-            "decimals": null,
             "description": "via scUSD",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -5187,8 +5159,8 @@
         "sourcePath": [
           {
             "address": "0x726d2e87d73567eca1b75c063bd09c1493655918",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -5211,8 +5183,8 @@
         "sourcePath": [
           {
             "address": "0x65d0f14f7809cdc4f90c3978c753c4671b6b815b",
-            "decimals": 8,
             "description": "stS / USD",
+            "decimals": 8,
             "kind": "redstone"
           }
         ],
@@ -5237,14 +5209,14 @@
         "sourcePath": [
           {
             "address": "0x0dfdcf9af39be41e40a52a80fa86e23a69a69c3b",
-            "decimals": 8,
             "description": "USDE / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x90f5131df5ebfb54e27c6c89f542ef2b4a399b6e",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -5267,8 +5239,8 @@
         "sourcePath": [
           {
             "address": "0xfe5ae64f5ba6a45b9267a5ba274620539fa59566",
-            "decimals": 8,
             "description": "splUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -5291,14 +5263,14 @@
         "sourcePath": [
           {
             "address": "0x802033dc696b92e5ed5bf68e1750f7ed3329eabd",
-            "decimals": 18,
             "description": "SUSDE / USDE",
+            "decimals": 18,
             "kind": "exchange-rate"
           },
           {
             "address": "0x05cc5530bd1a80a643d96660b3917402b6c52817",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -5321,14 +5293,14 @@
         "sourcePath": [
           {
             "address": "0x43a7dd2125266c5c4c26eb86cd61241132426fe7",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xe63662c518b738905d99bd234e2f118e546bf76e",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -5351,8 +5323,8 @@
         "sourcePath": [
           {
             "address": "0x4718e64c12cae76552696934f0b346cfc1e9a7d3",
-            "decimals": 8,
             "description": "plUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -5375,8 +5347,8 @@
         "sourcePath": [
           {
             "address": "0x51d947b18f546696c31d9a1c81b55d84e6d8e959",
-            "decimals": 8,
             "description": "xUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -5399,14 +5371,14 @@
         "sourcePath": [
           {
             "address": "0x70b77fcdbe2293423e41add2fb599808396807bc",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x441082eaba817532eba20166c52d0723895baf0c",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -5429,14 +5401,14 @@
         "sourcePath": [
           {
             "address": "0xf932477c37715ae6657ab884414bd9876fe3f750",
-            "decimals": 8,
             "description": "XPL / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x9f9c2126d92f2068180bd6c3fea0e394a19c5fa0",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -5463,8 +5435,8 @@
         "sourcePath": [
           {
             "address": "0x233f1c2df407fe0e5c71986b805f138519d88be4",
-            "decimals": null,
             "description": "via wS",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -5487,8 +5459,8 @@
         "sourcePath": [
           {
             "address": "0x726d2e87d73567eca1b75c063bd09c1493655918",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -5511,8 +5483,8 @@
         "sourcePath": [
           {
             "address": "0xd3c586eec1c6c3ec41d276a23944dea080edcf7f",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -5539,8 +5511,8 @@
         "sourcePath": [
           {
             "address": "0xd3dce716f3ef535c5ff8d041c1a41c3bd89b97ae",
-            "decimals": 6,
             "description": null,
+            "decimals": 6,
             "kind": "unknown"
           }
         ],
@@ -5563,8 +5535,8 @@
         "sourcePath": [
           {
             "address": "0x1582d8a007f09ab7fe3a395ebe0c9025dc69889c",
-            "decimals": null,
             "description": "via scUSD",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -5591,8 +5563,8 @@
         "sourcePath": [
           {
             "address": "0x24c8964338deb5204b096039147b8e8c3aea42cc",
-            "decimals": 8,
             "description": "scETH / USD",
+            "decimals": 8,
             "kind": "redstone"
           }
         ],
@@ -5615,8 +5587,8 @@
         "sourcePath": [
           {
             "address": "0x93749babd99d3c687efd3679bc04762982a014df",
-            "decimals": null,
             "description": "via scETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -5643,8 +5615,8 @@
         "sourcePath": [
           {
             "address": "0x5e7b8000f967ada54edb8696d21ccfeb7ec36ec6",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -5667,8 +5639,8 @@
         "sourcePath": [
           {
             "address": "0x726d2e87d73567eca1b75c063bd09c1493655918",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -5691,8 +5663,8 @@
         "sourcePath": [
           {
             "address": "0xd3c586eec1c6c3ec41d276a23944dea080edcf7f",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -5715,8 +5687,8 @@
         "sourcePath": [
           {
             "address": "0x2306c741c273a8a179fc0be19bc8062351938b7c",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -5739,8 +5711,8 @@
         "sourcePath": [
           {
             "address": "0x9fdbc3f8abc05fa8f3ad3c17d2f806c1230c4564",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -7017,86 +6989,121 @@
       "0x1e5bbc19e0b17d7d38f318c79401b3d16f2b93bb": {
         "asset": "0x0b38e83b86d491735feaa0a791f65c2b99535396",
         "assetSymbol": "USDT",
-        "correctOracle": null,
+        "correctOracle": true,
         "cToken": "0x1e5bbc19e0b17d7d38f318c79401b3d16f2b93bb",
-        "denominator": null,
-        "denominatorMatch": null,
+        "denominator": "USD",
+        "denominatorMatch": true,
         "fixedRate": null,
         "intendedPair": "USDT / USD",
         "oracle": "0xc1d7029c970d9b683da9d37b49d84d081dbed54c",
-        "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
-        "rawDescription": null,
+        "priceDescription": "USDT / USD",
+        "provider": "ftso",
+        "rawDescription": "USDT / USD (FTSOv2 0x01555344542f555344000000000000000000000000, max stale 420s)",
         "source": null,
-        "sourcePath": [],
+        "sourcePath": [
+          {
+            "address": "0x01555344542f555344000000000000000000000000",
+            "description": "USDT / USD",
+            "decimals": null,
+            "kind": "ftso"
+          }
+        ],
         "underlyingAggregator": null
       },
       "0x291487bec339c2fe5d83dd45f0a15efc9ac45656": {
         "asset": "0x12e605bc104e93b45e1ad99f9e555f659051c2bb",
         "assetSymbol": "sFLR",
-        "correctOracle": null,
+        "correctOracle": true,
         "cToken": "0x291487bec339c2fe5d83dd45f0a15efc9ac45656",
-        "denominator": null,
-        "denominatorMatch": null,
+        "denominator": "USD",
+        "denominatorMatch": true,
         "fixedRate": null,
         "intendedPair": "sFLR / USD",
         "oracle": "0xc1d7029c970d9b683da9d37b49d84d081dbed54c",
-        "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
-        "rawDescription": null,
+        "priceDescription": "sFLR / USD",
+        "provider": "exchange-rate",
+        "rawDescription": "sFLR / FLR exchange rate (0x7e0182d284c39a0b4db0e870c59dcf5cdb6f65cc.getExchangeRate()) * FLR / USD (FTSOv2 0x01464c522f55534400000000000000000000000000)",
         "source": null,
-        "sourcePath": [],
+        "sourcePath": [
+          {
+            "address": "0x01464c522f55534400000000000000000000000000",
+            "description": "FLR / USD",
+            "decimals": null,
+            "kind": "ftso"
+          }
+        ],
         "underlyingAggregator": null
       },
       "0x40ee5dfe1d4a957ca8ac4dd4adaf8a8fa76b1c16": {
         "asset": "0x26a1fab310bd080542dc864647d05985360b16a5",
         "assetSymbol": "flrETH",
-        "correctOracle": null,
+        "correctOracle": true,
         "cToken": "0x40ee5dfe1d4a957ca8ac4dd4adaf8a8fa76b1c16",
-        "denominator": null,
-        "denominatorMatch": null,
+        "denominator": "USD",
+        "denominatorMatch": true,
         "fixedRate": null,
         "intendedPair": "flrETH / USD",
         "oracle": "0xc1d7029c970d9b683da9d37b49d84d081dbed54c",
-        "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
-        "rawDescription": null,
+        "priceDescription": "flrETH / USD",
+        "provider": "exchange-rate",
+        "rawDescription": "flrETH / ETH exchange rate (0x1347192f6ce9ee6c6ff4ac899ef5ca7379892d94.getExchangeRate()) * ETH / USD (FTSOv2 0x014554482f55534400000000000000000000000000)",
         "source": null,
-        "sourcePath": [],
+        "sourcePath": [
+          {
+            "address": "0x014554482f55534400000000000000000000000000",
+            "description": "ETH / USD",
+            "decimals": null,
+            "kind": "ftso"
+          }
+        ],
         "underlyingAggregator": null
       },
       "0x5c2400019017ae61f811d517d088df732642dbd0": {
         "asset": "0x1502fa4be69d526124d453619276faccab275d3d",
         "assetSymbol": "WETH",
-        "correctOracle": null,
+        "correctOracle": true,
         "cToken": "0x5c2400019017ae61f811d517d088df732642dbd0",
-        "denominator": null,
-        "denominatorMatch": null,
+        "denominator": "USD",
+        "denominatorMatch": true,
         "fixedRate": null,
         "intendedPair": "WETH / USD",
         "oracle": "0xc1d7029c970d9b683da9d37b49d84d081dbed54c",
-        "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
-        "rawDescription": null,
+        "priceDescription": "ETH / USD",
+        "provider": "ftso",
+        "rawDescription": "ETH / USD (FTSOv2 0x014554482f55534400000000000000000000000000, max stale 420s)",
         "source": null,
-        "sourcePath": [],
+        "sourcePath": [
+          {
+            "address": "0x014554482f55534400000000000000000000000000",
+            "description": "ETH / USD",
+            "decimals": null,
+            "kind": "ftso"
+          }
+        ],
         "underlyingAggregator": null
       },
       "0x76809abd690b77488ffb5277e0a8300a7e77b779": {
         "asset": "0xe7cd86e13ac4309349f30b3435a9d337750fc82d",
         "assetSymbol": "USD₮0",
-        "correctOracle": null,
+        "correctOracle": true,
         "cToken": "0x76809abd690b77488ffb5277e0a8300a7e77b779",
-        "denominator": null,
-        "denominatorMatch": null,
+        "denominator": "USD",
+        "denominatorMatch": true,
         "fixedRate": null,
         "intendedPair": "USD₮0 / USD",
         "oracle": "0xc1d7029c970d9b683da9d37b49d84d081dbed54c",
-        "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
-        "rawDescription": null,
+        "priceDescription": "USDT / USD",
+        "provider": "ftso",
+        "rawDescription": "USDT / USD (FTSOv2 0x01555344542f555344000000000000000000000000, max stale 420s)",
         "source": null,
-        "sourcePath": [],
+        "sourcePath": [
+          {
+            "address": "0x01555344542f555344000000000000000000000000",
+            "description": "USDT / USD",
+            "decimals": null,
+            "kind": "ftso"
+          }
+        ],
         "underlyingAggregator": null
       },
       "0xb84f771305d10607dd086b2f89712c0ced379407": {
@@ -7110,7 +7117,7 @@
         "intendedPair": "FLR / USD",
         "oracle": "0xc1d7029c970d9b683da9d37b49d84d081dbed54c",
         "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
+        "provider": "ftso",
         "rawDescription": null,
         "source": null,
         "sourcePath": [],
@@ -7119,18 +7126,25 @@
       "0xdeebabe05bda7e8c1740873abf715f16164c29b8": {
         "asset": "0xfbda5f676cb37624f28265a144a48b0d6e87d3b6",
         "assetSymbol": "USDC.e",
-        "correctOracle": null,
+        "correctOracle": true,
         "cToken": "0xdeebabe05bda7e8c1740873abf715f16164c29b8",
-        "denominator": null,
-        "denominatorMatch": null,
+        "denominator": "USD",
+        "denominatorMatch": true,
         "fixedRate": null,
         "intendedPair": "USDC.e / USD",
         "oracle": "0xc1d7029c970d9b683da9d37b49d84d081dbed54c",
-        "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
-        "rawDescription": null,
+        "priceDescription": "USDC / USD",
+        "provider": "ftso",
+        "rawDescription": "USDC / USD (FTSOv2 0x01555344432f555344000000000000000000000000, max stale 420s)",
         "source": null,
-        "sourcePath": [],
+        "sourcePath": [
+          {
+            "address": "0x01555344432f555344000000000000000000000000",
+            "description": "USDC / USD",
+            "decimals": null,
+            "kind": "ftso"
+          }
+        ],
         "underlyingAggregator": null
       }
     }
@@ -7140,52 +7154,73 @@
       "0x870f7b89f0d408d7ca2e6586df26d00ea03aa358": {
         "asset": "0x4c18ff3c89632c3dd62e796c0afa5c07c4c1b2b3",
         "assetSymbol": "stXRP",
-        "correctOracle": null,
+        "correctOracle": false,
         "cToken": "0x870f7b89f0d408d7ca2e6586df26d00ea03aa358",
-        "denominator": null,
-        "denominatorMatch": null,
+        "denominator": "USD",
+        "denominatorMatch": true,
         "fixedRate": null,
         "intendedPair": "stXRP / USD",
         "oracle": "0x61f77ef0064736ffa68c31d960e55baf67f79a4b",
-        "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
-        "rawDescription": null,
+        "priceDescription": "XRP / USD",
+        "provider": "ftso",
+        "rawDescription": "XRP / USD (FTSOv2 0x015852502f55534400000000000000000000000000, max stale 420s)",
         "source": null,
-        "sourcePath": [],
+        "sourcePath": [
+          {
+            "address": "0x015852502f55534400000000000000000000000000",
+            "description": "XRP / USD",
+            "decimals": null,
+            "kind": "ftso"
+          }
+        ],
         "underlyingAggregator": null
       },
       "0xad7e7989796414c9572da9854deb1b920724fd09": {
         "asset": "0xe7cd86e13ac4309349f30b3435a9d337750fc82d",
         "assetSymbol": "USD₮0",
-        "correctOracle": null,
+        "correctOracle": true,
         "cToken": "0xad7e7989796414c9572da9854deb1b920724fd09",
-        "denominator": null,
-        "denominatorMatch": null,
+        "denominator": "USD",
+        "denominatorMatch": true,
         "fixedRate": null,
         "intendedPair": "USD₮0 / USD",
         "oracle": "0x61f77ef0064736ffa68c31d960e55baf67f79a4b",
-        "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
-        "rawDescription": null,
+        "priceDescription": "USDT / USD",
+        "provider": "ftso",
+        "rawDescription": "USDT / USD (FTSOv2 0x01555344542f555344000000000000000000000000, max stale 420s)",
         "source": null,
-        "sourcePath": [],
+        "sourcePath": [
+          {
+            "address": "0x01555344542f555344000000000000000000000000",
+            "description": "USDT / USD",
+            "decimals": null,
+            "kind": "ftso"
+          }
+        ],
         "underlyingAggregator": null
       },
       "0xd1b7a5efa9bd88f291f7a4563a8f6185c0249cb3": {
         "asset": "0xad552a648c74d49e10027ab8a618a3ad4901c5be",
         "assetSymbol": "FXRP",
-        "correctOracle": null,
+        "correctOracle": false,
         "cToken": "0xd1b7a5efa9bd88f291f7a4563a8f6185c0249cb3",
-        "denominator": null,
-        "denominatorMatch": null,
+        "denominator": "USD",
+        "denominatorMatch": true,
         "fixedRate": null,
         "intendedPair": "FXRP / USD",
         "oracle": "0x61f77ef0064736ffa68c31d960e55baf67f79a4b",
-        "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
-        "rawDescription": null,
+        "priceDescription": "XRP / USD",
+        "provider": "ftso",
+        "rawDescription": "XRP / USD (FTSOv2 0x015852502f55534400000000000000000000000000, max stale 420s)",
         "source": null,
-        "sourcePath": [],
+        "sourcePath": [
+          {
+            "address": "0x015852502f55534400000000000000000000000000",
+            "description": "XRP / USD",
+            "decimals": null,
+            "kind": "ftso"
+          }
+        ],
         "underlyingAggregator": null
       }
     }
@@ -7203,7 +7238,7 @@
         "intendedPair": "USDC.e / USD",
         "oracle": "0x30edf82b2b75bbbf8e0b04b0f59086d321af964d",
         "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
+        "provider": "ftso",
         "rawDescription": null,
         "source": null,
         "sourcePath": [],
@@ -7220,7 +7255,7 @@
         "intendedPair": "JOULE / USD",
         "oracle": "0x30edf82b2b75bbbf8e0b04b0f59086d321af964d",
         "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
+        "provider": "ftso",
         "rawDescription": null,
         "source": null,
         "sourcePath": [],
@@ -7237,7 +7272,7 @@
         "intendedPair": "FLR / USD",
         "oracle": "0x30edf82b2b75bbbf8e0b04b0f59086d321af964d",
         "priceDescription": "UNKNOWN",
-        "provider": "compound-v2-oracle",
+        "provider": "ftso",
         "rawDescription": null,
         "source": null,
         "sourcePath": [],
@@ -7973,24 +8008,24 @@
         "priceDescription": "cbBTC / USD",
         "provider": "chainlink",
         "rawDescription": "cbBTC / USD",
-        "source": "0x86a1f72ffeafd397ead099a5a359fe81749351b5",
+        "source": "0x82e5e038a1d93f371f02768b09b2c6c4b98f6250",
         "sourcePath": [
           {
-            "address": "0x86a1f72ffeafd397ead099a5a359fe81749351b5",
-            "decimals": 8,
+            "address": "0x82e5e038a1d93f371f02768b09b2c6c4b98f6250",
             "description": "cbBTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x2665701293fcbeb223d11a08d826563edcce423a",
-            "decimals": 8,
             "description": "cbBTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x5e2420cace3650622f62b2713b2b3727fc8bcdd1",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8009,24 +8044,24 @@
         "priceDescription": "ETH / USD",
         "provider": "chainlink",
         "rawDescription": "ETH / USD",
-        "source": "0xe28454de12d1bad21cace063f4f095da7e4350d2",
+        "source": "0xa0f82711a8b228455a2dfe0656763a60833b5e25",
         "sourcePath": [
           {
-            "address": "0xe28454de12d1bad21cace063f4f095da7e4350d2",
-            "decimals": 8,
+            "address": "0xa0f82711a8b228455a2dfe0656763a60833b5e25",
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8045,24 +8080,24 @@
         "priceDescription": "USDC / USD",
         "provider": "chainlink",
         "rawDescription": "USDC / USD",
-        "source": "0x019b18f787abc756520ddc48bf92b0222c85bcbe",
+        "source": "0x52be9e53cc22e9b08350206b55e486734206b3eb",
         "sourcePath": [
           {
-            "address": "0x019b18f787abc756520ddc48bf92b0222c85bcbe",
-            "decimals": 8,
+            "address": "0x52be9e53cc22e9b08350206b55e486734206b3eb",
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x54bcc589d9743e521c64233706fc8cb36d275b07",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8081,24 +8116,24 @@
         "priceDescription": "USDT / USD",
         "provider": "chainlink",
         "rawDescription": "USDT / USD",
-        "source": "0x4d46d74ccfe86ed3aa0c9c2487fcd977967c5ae7",
+        "source": "0x1796720c9441f8f18a3aa570ab7c10597a57c08e",
         "sourcePath": [
           {
-            "address": "0x4d46d74ccfe86ed3aa0c9c2487fcd977967c5ae7",
-            "decimals": 8,
+            "address": "0x1796720c9441f8f18a3aa570ab7c10597a57c08e",
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x3e7d1eab13ad0104d2750b8863b489d65364e32d",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8119,12 +8154,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0x5fddda4866db63685018faa1bfc9bfce7072014c",
+        "source": "0xf5f2ae75d762b7e2b42d53f48018436f52ce5401",
         "sourcePath": [
           {
-            "address": "0x5fddda4866db63685018faa1bfc9bfce7072014c",
-            "decimals": 18,
+            "address": "0xf5f2ae75d762b7e2b42d53f48018436f52ce5401",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -8143,24 +8178,24 @@
         "priceDescription": "VELODROME / USD",
         "provider": "chainlink",
         "rawDescription": "VELODROME / USD",
-        "source": "0xa061ed814bbd1b03e8df0b7abebc40f4a6feb895",
+        "source": "0x3fca08493283e79cbd1e733ca3cb8ec8c6074dec",
         "sourcePath": [
           {
-            "address": "0xa061ed814bbd1b03e8df0b7abebc40f4a6feb895",
-            "decimals": 8,
+            "address": "0x3fca08493283e79cbd1e733ca3cb8ec8c6074dec",
             "description": "VELODROME / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x0f2ed59657e391746c1a097bda98f2abb94b1120",
-            "decimals": 8,
             "description": "VELODROME / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xa3df300f33aa13570265bc9bf634c7edd3a8b3e8",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8179,24 +8214,24 @@
         "priceDescription": "DAI / USD",
         "provider": "chainlink",
         "rawDescription": "DAI / USD",
-        "source": "0xfa1eb770dd37870a4eb0bfe8e70e809852cd0a06",
+        "source": "0x7d856ef0be8c28a3746eed09273923e22d533dfd",
         "sourcePath": [
           {
-            "address": "0xfa1eb770dd37870a4eb0bfe8e70e809852cd0a06",
-            "decimals": 8,
+            "address": "0x7d856ef0be8c28a3746eed09273923e22d533dfd",
             "description": "DAI / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x8dba75e83da73cc766a7e5a0ee71f656bab470d6",
-            "decimals": 8,
             "description": "DAI / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x0a0edee6d069e93a3077cfa25d799b6e0d4b2919",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8215,12 +8250,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0x48ce24c1d1da86158da2dd8aee23f906161e3433",
+        "source": "0x8769b70ac7c93af0e75de0d69877709b66d75838",
         "sourcePath": [
           {
-            "address": "0x48ce24c1d1da86158da2dd8aee23f906161e3433",
-            "decimals": 18,
+            "address": "0x8769b70ac7c93af0e75de0d69877709b66d75838",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -8239,24 +8274,24 @@
         "priceDescription": "WBTC / USD",
         "provider": "chainlink",
         "rawDescription": "WBTC / USD",
-        "source": "0x452f29e1942a29fabdef3620f9e989c294234c71",
+        "source": "0x16dd9fe1e075f262ddc3c1aa91920c8bd29edb42",
         "sourcePath": [
           {
-            "address": "0x452f29e1942a29fabdef3620f9e989c294234c71",
-            "decimals": 8,
+            "address": "0x16dd9fe1e075f262ddc3c1aa91920c8bd29edb42",
             "description": "WBTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x718a5788b89454aae3a028ae9c111a29be6c2a6f",
-            "decimals": 8,
             "description": "WBTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x525a27268f0006b237bc21efd2d21499a6d1f729",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8275,24 +8310,24 @@
         "priceDescription": "VELODROME / USD",
         "provider": "chainlink",
         "rawDescription": "VELODROME / USD",
-        "source": "0xa061ed814bbd1b03e8df0b7abebc40f4a6feb895",
+        "source": "0x3fca08493283e79cbd1e733ca3cb8ec8c6074dec",
         "sourcePath": [
           {
-            "address": "0xa061ed814bbd1b03e8df0b7abebc40f4a6feb895",
-            "decimals": 8,
+            "address": "0x3fca08493283e79cbd1e733ca3cb8ec8c6074dec",
             "description": "VELODROME / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x0f2ed59657e391746c1a097bda98f2abb94b1120",
-            "decimals": 8,
             "description": "VELODROME / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xa3df300f33aa13570265bc9bf634c7edd3a8b3e8",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8311,24 +8346,24 @@
         "priceDescription": "USDC / USD",
         "provider": "chainlink",
         "rawDescription": "USDC / USD",
-        "source": "0xd05b7d0d156798a85335ecd283d20c7ae07142e4",
+        "source": "0xc53bc247f28b79167c8960b33da8a765be41a750",
         "sourcePath": [
           {
-            "address": "0xd05b7d0d156798a85335ecd283d20c7ae07142e4",
-            "decimals": 8,
+            "address": "0xc53bc247f28b79167c8960b33da8a765be41a750",
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x16a9fa2fda030272ce99b29cf780dfa30361e0f3",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xdb5a1d830b72ce47b881c0093dbc9c6321091e78",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8347,12 +8382,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0x6250e204ba6f722c7d498f659f8d3c5550ec811e",
+        "source": "0x78c504b6c0ea2adbf6a58b208c9888f3692db169",
         "sourcePath": [
           {
-            "address": "0x6250e204ba6f722c7d498f659f8d3c5550ec811e",
-            "decimals": 18,
+            "address": "0x78c504b6c0ea2adbf6a58b208c9888f3692db169",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -8371,24 +8406,24 @@
         "priceDescription": "OP / USD",
         "provider": "chainlink",
         "rawDescription": "OP / USD",
-        "source": "0xf613dc4cc612d19dff308e77d65d34db27c46303",
+        "source": "0xcf6b619f3ebf8fc52998431d1798cdaf9259fd28",
         "sourcePath": [
           {
-            "address": "0xf613dc4cc612d19dff308e77d65d34db27c46303",
-            "decimals": 8,
+            "address": "0xcf6b619f3ebf8fc52998431d1798cdaf9259fd28",
             "description": "OP / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x0d276fc14719f9292d5c1ea2198673d1f4269246",
-            "decimals": 8,
             "description": "OP / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x07c15082440a5e435ba15fe9ab704daead84897a",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8407,24 +8442,24 @@
         "priceDescription": "USDT / USD",
         "provider": "chainlink",
         "rawDescription": "USDT / USD",
-        "source": "0x9427a800f5618deb7162a4cdd74b613f30a1554a",
+        "source": "0x76a6613b5bdfd0560356e40fd7703600f8192ec7",
         "sourcePath": [
           {
-            "address": "0x9427a800f5618deb7162a4cdd74b613f30a1554a",
-            "decimals": 8,
+            "address": "0x76a6613b5bdfd0560356e40fd7703600f8192ec7",
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xecef79e109e997bca29c1c0897ec9d7b03647f5e",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xfd7f8e6ba7b6d36f4b3c9013de5fa527d8347643",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8443,24 +8478,24 @@
         "priceDescription": "ETH / USD",
         "provider": "chainlink",
         "rawDescription": "ETH / USD",
-        "source": "0x6fb1e8b41fcdd1fafa75d5281fbbe7dbb87434d2",
+        "source": "0xd7a07488d2024e577b23cc81e43dd8f43a67276b",
         "sourcePath": [
           {
-            "address": "0x6fb1e8b41fcdd1fafa75d5281fbbe7dbb87434d2",
-            "decimals": 8,
+            "address": "0xd7a07488d2024e577b23cc81e43dd8f43a67276b",
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x13e3ee699d1909e989722e753853ae30b17e08c5",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x16c04812fa9db1d0236c3841dda8e86225bc3f3e",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8479,12 +8514,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0xecd80fbc47b1689445a1adfc278bcb41eb9bc766",
+        "source": "0x4da5872c158763ae092d38f5e71f93173f8ca986",
         "sourcePath": [
           {
-            "address": "0xecd80fbc47b1689445a1adfc278bcb41eb9bc766",
-            "decimals": 18,
+            "address": "0x4da5872c158763ae092d38f5e71f93173f8ca986",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -8503,12 +8538,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0xe770bd40b6976efbbb095174395dd2cb794c938a",
+        "source": "0x24af32b0c4c94f0d406fbc3c8815666356299c58",
         "sourcePath": [
           {
-            "address": "0xe770bd40b6976efbbb095174395dd2cb794c938a",
-            "decimals": 18,
+            "address": "0x24af32b0c4c94f0d406fbc3c8815666356299c58",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -8527,24 +8562,24 @@
         "priceDescription": "USDT / USD",
         "provider": "chainlink",
         "rawDescription": "USDT / USD",
-        "source": "0x9427a800f5618deb7162a4cdd74b613f30a1554a",
+        "source": "0x76a6613b5bdfd0560356e40fd7703600f8192ec7",
         "sourcePath": [
           {
-            "address": "0x9427a800f5618deb7162a4cdd74b613f30a1554a",
-            "decimals": 8,
+            "address": "0x76a6613b5bdfd0560356e40fd7703600f8192ec7",
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xecef79e109e997bca29c1c0897ec9d7b03647f5e",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xfd7f8e6ba7b6d36f4b3c9013de5fa527d8347643",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8848,12 +8883,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0xb9059d6ace87b699e67ec750fe4399d29797d232",
+        "source": "0x9dc26493aa3da4586eec568b4985600a75f9dbde",
         "sourcePath": [
           {
-            "address": "0xb9059d6ace87b699e67ec750fe4399d29797d232",
-            "decimals": 18,
+            "address": "0x9dc26493aa3da4586eec568b4985600a75f9dbde",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -8872,24 +8907,24 @@
         "priceDescription": "MAMO / USD",
         "provider": "chainlink",
         "rawDescription": "MAMO / USD",
-        "source": "0xdbd37c274a70a8a3f92a227c843a6a8d3203afe6",
+        "source": "0x0ae6b5663317376a55c2990002b43548322e3f15",
         "sourcePath": [
           {
-            "address": "0xdbd37c274a70a8a3f92a227c843a6a8d3203afe6",
-            "decimals": 8,
+            "address": "0x0ae6b5663317376a55c2990002b43548322e3f15",
             "description": "MAMO / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xef7541b388a77c1709a3d44bfbfc5c1ed3f0ac94",
-            "decimals": 8,
             "description": "MAMO / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x6f49f44436a220c8aebd5776ab58b80ecb41622e",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -8908,12 +8943,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0xb0ba0c5d7da4ec400c1c3e5ef2485134f89918c5",
+        "source": "0xb46b3856f87305aa76dc59349de0b518368e318b",
         "sourcePath": [
           {
-            "address": "0xb0ba0c5d7da4ec400c1c3e5ef2485134f89918c5",
-            "decimals": 18,
+            "address": "0xb46b3856f87305aa76dc59349de0b518368e318b",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -8932,12 +8967,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0xa5a5892bcfca4642c6bd789ca75f27774309dcb7",
+        "source": "0x826d8ecd5e9ec46a63f1b0a2da7a8929a8590c29",
         "sourcePath": [
           {
-            "address": "0xa5a5892bcfca4642c6bd789ca75f27774309dcb7",
-            "decimals": 18,
+            "address": "0x826d8ecd5e9ec46a63f1b0a2da7a8929a8590c29",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -8956,24 +8991,24 @@
         "priceDescription": "ETH / USD",
         "provider": "chainlink",
         "rawDescription": "ETH / USD",
-        "source": "0x57da741ad933869cc9ebfb9668288053a0738f3c",
+        "source": "0x8109f72495df4161fd6b70dfd4b4ee6abb1bc6a5",
         "sourcePath": [
           {
-            "address": "0x57da741ad933869cc9ebfb9668288053a0738f3c",
-            "decimals": 8,
+            "address": "0x8109f72495df4161fd6b70dfd4b4ee6abb1bc6a5",
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
-            "address": "0x71041dddad3595f9ced3dccfbe3d1f4b0a16bb70",
-            "decimals": 8,
+            "address": "0x50015f8b17fb2c290dde41fdc246ed0dcee93a8b",
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x05c84a58fe042275b37db038baacd15f410c7bb0",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -8992,24 +9027,24 @@
         "priceDescription": "MORPHO / USD",
         "provider": "chainlink",
         "rawDescription": "MORPHO / USD",
-        "source": "0x769e8d347c75502878c1844eafacea3547d9a225",
+        "source": "0x4c5e144c531b2f4d0485ebb61aaafad99181b260",
         "sourcePath": [
           {
-            "address": "0x769e8d347c75502878c1844eafacea3547d9a225",
-            "decimals": 8,
+            "address": "0x4c5e144c531b2f4d0485ebb61aaafad99181b260",
             "description": "MORPHO / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xe95e258bb6615d47515fc849f8542da651f12bf6",
-            "decimals": 8,
             "description": "MORPHO / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xdfc69e4fcd4c17d14417ce986df949a8320fb767",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -9028,24 +9063,24 @@
         "priceDescription": "USDC / USD",
         "provider": "chainlink",
         "rawDescription": "USDC / USD",
-        "source": "0xb7967d184907737a955f39a8067bc1a0cc313292",
+        "source": "0x48623630aff8d1eaa8f64959e9a7a674d1f3f470",
         "sourcePath": [
           {
-            "address": "0xb7967d184907737a955f39a8067bc1a0cc313292",
-            "decimals": 8,
+            "address": "0x48623630aff8d1eaa8f64959e9a7a674d1f3f470",
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x7e860098f58bbfc8648a4311b374b1d669a2bc6b",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x68be4c50235205ede361ac8244b1ee221cdda5e2",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -9064,24 +9099,24 @@
         "priceDescription": "AERO / USD",
         "provider": "chainlink",
         "rawDescription": "AERO / USD",
-        "source": "0x3623c921bfd9d7e9d88e5cbb436b68be2c2bc0b7",
+        "source": "0x518f2be16c6644066d126b03f25d1c194d1741da",
         "sourcePath": [
           {
-            "address": "0x3623c921bfd9d7e9d88e5cbb436b68be2c2bc0b7",
-            "decimals": 8,
+            "address": "0x518f2be16c6644066d126b03f25d1c194d1741da",
             "description": "AERO / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x4ec5970fc728c5f65ba413992cd5ff6fd70fcff0",
-            "decimals": 8,
             "description": "AERO / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xfcddfb2294beba43987516371febb2e677eb403e",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -9100,24 +9135,24 @@
         "priceDescription": "DAI / USD",
         "provider": "chainlink",
         "rawDescription": "DAI / USD",
-        "source": "0x0eab3b9ae08b43077ad1aeb9820462faf99bcec8",
+        "source": "0xc6b490d8790dd86414f19b6bccfb03d7b1554635",
         "sourcePath": [
           {
-            "address": "0x0eab3b9ae08b43077ad1aeb9820462faf99bcec8",
-            "decimals": 8,
+            "address": "0xc6b490d8790dd86414f19b6bccfb03d7b1554635",
             "description": "DAI / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x591e79239a7d679378ec8c847e5038150364c78f",
-            "decimals": 8,
             "description": "DAI / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x4bb0a4edbafd66e6891fdcf23f95428fd5b27564",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -9136,24 +9171,24 @@
         "priceDescription": "TBTC / USD",
         "provider": "chainlink",
         "rawDescription": "TBTC / USD",
-        "source": "0xd46e01f8517319784c58dfe2004440999a75ea66",
+        "source": "0x6522004eacddb7b61aafd69fff07785565276d63",
         "sourcePath": [
           {
-            "address": "0xd46e01f8517319784c58dfe2004440999a75ea66",
-            "decimals": 8,
+            "address": "0x6522004eacddb7b61aafd69fff07785565276d63",
             "description": "TBTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x6d75bfb5a5885f841b132198c9f0be8c872057bf",
-            "decimals": 8,
             "description": "TBTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xb9df6b5ac0a6679a8677741d5b7db6302e563620",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -9172,24 +9207,24 @@
         "priceDescription": "XRP / USD",
         "provider": "chainlink",
         "rawDescription": "XRP / USD",
-        "source": "0xe5c91119dff7e04cd6834a9c9d0a66380edb4af5",
+        "source": "0xb6af8c9a9d1e847494bc7c8f845ba4c0355251e9",
         "sourcePath": [
           {
-            "address": "0xe5c91119dff7e04cd6834a9c9d0a66380edb4af5",
-            "decimals": 8,
+            "address": "0xb6af8c9a9d1e847494bc7c8f845ba4c0355251e9",
             "description": "XRP / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
-            "address": "0x9f0c1dd78c4cbdf5b9cf923a549a201edc676d34",
-            "decimals": 8,
+            "address": "0x281f1d237fa1382d96f7a4fd190500d182042e3b",
             "description": "XRP / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xfa9ebd1fc381c5babb495bb53664ae9b6665e4e4",
-            "decimals": 8,
             "description": "XRP / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -9208,24 +9243,24 @@
         "priceDescription": "USDS / USD",
         "provider": "chainlink",
         "rawDescription": "USDS / USD",
-        "source": "0xf655eedede0cd9f7a3de5e8018909c429dcfbf9b",
+        "source": "0x2640558cefe965ecf81bb12aed3d6adaea7f7010",
         "sourcePath": [
           {
-            "address": "0xf655eedede0cd9f7a3de5e8018909c429dcfbf9b",
-            "decimals": 8,
+            "address": "0x2640558cefe965ecf81bb12aed3d6adaea7f7010",
             "description": "USDS / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x2330aae3bca5f05169d5f4597964d44522f62930",
-            "decimals": 8,
             "description": "USDS / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x4a42c94ac72879954c91d8958d933d70eae83f35",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -9244,24 +9279,24 @@
         "priceDescription": "EURC / USD",
         "provider": "chainlink",
         "rawDescription": "EURC / USD",
-        "source": "0x945ab3891d7963214833b4d51f54f068c8e6b55e",
+        "source": "0x7262ed679a224a251151b3b29dfc141affb37389",
         "sourcePath": [
           {
-            "address": "0x945ab3891d7963214833b4d51f54f068c8e6b55e",
-            "decimals": 8,
+            "address": "0x7262ed679a224a251151b3b29dfc141affb37389",
             "description": "EURC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xdae398520e2b67cd3f27aef9cf14d93d927f8250",
-            "decimals": 8,
             "description": "EURC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x9b3d0ccded2343cf7ffbaec5a7ed1db00b09f996",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -9280,12 +9315,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0xe44b816fe6bc5047c22b9fa5e4d4c5c9747476b3",
+        "source": "0x78c504b6c0ea2adbf6a58b208c9888f3692db169",
         "sourcePath": [
           {
-            "address": "0xe44b816fe6bc5047c22b9fa5e4d4c5c9747476b3",
-            "decimals": 18,
+            "address": "0x78c504b6c0ea2adbf6a58b208c9888f3692db169",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -9304,12 +9339,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0x98819cc6c48ee912508454b0f1f4e68bd35ca313",
+        "source": "0x24af32b0c4c94f0d406fbc3c8815666356299c58",
         "sourcePath": [
           {
-            "address": "0x98819cc6c48ee912508454b0f1f4e68bd35ca313",
-            "decimals": 18,
+            "address": "0x24af32b0c4c94f0d406fbc3c8815666356299c58",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -9328,24 +9363,24 @@
         "priceDescription": "VVV / USD",
         "provider": "unknown",
         "rawDescription": "VVV / USD",
-        "source": "0x0208810d9d0d639d6e212ad1b42cfb22ab3e51a2",
+        "source": "0xc29d815e64bbe550fa8dac13379b7f93d18eb4a8",
         "sourcePath": [
           {
-            "address": "0x0208810d9d0d639d6e212ad1b42cfb22ab3e51a2",
-            "decimals": 18,
+            "address": "0xc29d815e64bbe550fa8dac13379b7f93d18eb4a8",
             "description": "VVV / USD",
+            "decimals": 18,
             "kind": "unknown"
           },
           {
             "address": "0xaabc55ca55d70b034e4daa2551a224239890282f",
-            "decimals": 18,
             "description": "VVV / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xe18a8d430d611e79d978cf7396fda01018b1102b",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -9364,24 +9399,24 @@
         "priceDescription": "WELL / USD",
         "provider": "chainlink",
         "rawDescription": "WELL / USD",
-        "source": "0x605f14438a6b44a78975fa6bec37f041687a8bae",
+        "source": "0x25a9efc128ce943e5c873d06de10b4e0b5321c6f",
         "sourcePath": [
           {
-            "address": "0x605f14438a6b44a78975fa6bec37f041687a8bae",
-            "decimals": 8,
+            "address": "0x25a9efc128ce943e5c873d06de10b4e0b5321c6f",
             "description": "WELL / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xc15d9944daefe2db03e53bef8dda25a56832c5fe",
-            "decimals": 8,
             "description": "WELL / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x82a8739c5c19daaf33802db4aeffbd03d8ee3c04",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -9400,24 +9435,24 @@
         "priceDescription": "VIRTUAL / USD",
         "provider": "chainlink",
         "rawDescription": "VIRTUAL / USD",
-        "source": "0xc19b9ff59e445e267283ca6618ea647268f200b0",
+        "source": "0xb77ef5360d1b40d00a0abea5087478fdc59c1c3b",
         "sourcePath": [
           {
-            "address": "0xc19b9ff59e445e267283ca6618ea647268f200b0",
-            "decimals": 8,
+            "address": "0xb77ef5360d1b40d00a0abea5087478fdc59c1c3b",
             "description": "VIRTUAL / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xeaf310161c9ef7c813a14f8fef6fb271434019f7",
-            "decimals": 8,
             "description": "VIRTUAL / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xf9036c275a07f5ce669416ca1108388e071d6ab2",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -9436,24 +9471,24 @@
         "priceDescription": "USDC / USD",
         "provider": "chainlink",
         "rawDescription": "USDC / USD",
-        "source": "0xb7967d184907737a955f39a8067bc1a0cc313292",
+        "source": "0x48623630aff8d1eaa8f64959e9a7a674d1f3f470",
         "sourcePath": [
           {
-            "address": "0xb7967d184907737a955f39a8067bc1a0cc313292",
-            "decimals": 8,
+            "address": "0x48623630aff8d1eaa8f64959e9a7a674d1f3f470",
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x7e860098f58bbfc8648a4311b374b1d669a2bc6b",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x68be4c50235205ede361ac8244b1ee221cdda5e2",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -9472,24 +9507,24 @@
         "priceDescription": "BTC / USD",
         "provider": "chainlink",
         "rawDescription": "BTC / USD",
-        "source": "0xfea70a74d94a6b6f9764db9c4867bbe4678a5da6",
+        "source": "0x1b7b50d74818201613968d9c0ba10f087afa4458",
         "sourcePath": [
           {
-            "address": "0xfea70a74d94a6b6f9764db9c4867bbe4678a5da6",
-            "decimals": 8,
+            "address": "0x1b7b50d74818201613968d9c0ba10f087afa4458",
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
-            "address": "0x64c911996d3c6ac71f9b455b1e8e7266bcbd848f",
-            "decimals": 8,
+            "address": "0xc01502b887d09b0f329981764268fc32a94cb453",
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xe5ec87a39445b8d5b751b116802a53c5ae7e9df1",
-            "decimals": 8,
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -9508,12 +9543,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0xccc994a46c0d81c934fd6c82d89f626aee336ade",
+        "source": "0x8769b70ac7c93af0e75de0d69877709b66d75838",
         "sourcePath": [
           {
-            "address": "0xccc994a46c0d81c934fd6c82d89f626aee336ade",
-            "decimals": 18,
+            "address": "0x8769b70ac7c93af0e75de0d69877709b66d75838",
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -9962,8 +9997,8 @@
         "sourcePath": [
           {
             "address": "0x150d690792da3ed178afd819f4f00d92b0a6d71b",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -9986,8 +10021,8 @@
         "sourcePath": [
           {
             "address": "0x5cdf1bd22ee150811ae255d0dfd8ca1f0cf6e85f",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10010,8 +10045,8 @@
         "sourcePath": [
           {
             "address": "0x7c0641313c59bc06829bbc72652ef7de4a0540e7",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10034,8 +10069,8 @@
         "sourcePath": [
           {
             "address": "0x7c0641313c59bc06829bbc72652ef7de4a0540e7",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10058,8 +10093,8 @@
         "sourcePath": [
           {
             "address": "0x7c0641313c59bc06829bbc72652ef7de4a0540e7",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10099,8 +10134,8 @@
         "sourcePath": [
           {
             "address": "0x150d690792da3ed178afd819f4f00d92b0a6d71b",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10123,8 +10158,8 @@
         "sourcePath": [
           {
             "address": "0x150d690792da3ed178afd819f4f00d92b0a6d71b",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10149,8 +10184,8 @@
         "sourcePath": [
           {
             "address": "0xf183bba317f6650a0afe445d159e07d441b808a2",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10173,14 +10208,14 @@
         "sourcePath": [
           {
             "address": "0x264990fbd0a4796a3e3d8e37c4d5f87a3aca5ebf",
-            "decimals": 8,
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x5ecf6303bf228ee55ef50cba4f173b467d87c300",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -10203,8 +10238,8 @@
         "sourcePath": [
           {
             "address": "0xf183bba317f6650a0afe445d159e07d441b808a2",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10227,14 +10262,14 @@
         "sourcePath": [
           {
             "address": "0x9ef1b8c0e4f7dc8bf5719ea496883dc6401d5b2e",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x4b09a53349f9a59015521406ce580fd2e40d4e36",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -10257,14 +10292,14 @@
         "sourcePath": [
           {
             "address": "0xb97ad0e74fa7d920791e90258a6e2085088b4320",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x63f4ff1c8c16c312f4b9792bdfde149622293934",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -10287,14 +10322,14 @@
         "sourcePath": [
           {
             "address": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
-            "decimals": 8,
             "description": "BNB / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -10317,14 +10352,14 @@
         "sourcePath": [
           {
             "address": "0x51597f405303c4377e36123cbc172b13269ea163",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x3a6e756431b01e0b1a1fcb466c357e0806d496dc",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -10347,8 +10382,8 @@
         "sourcePath": [
           {
             "address": "0xf183bba317f6650a0afe445d159e07d441b808a2",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10495,8 +10530,8 @@
         "sourcePath": [
           {
             "address": "0x830f6a9f4720acdc4293174266ad421eac500104",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10519,8 +10554,8 @@
         "sourcePath": [
           {
             "address": "0x827aa5bc7b83391902b428b2647d0212cfeef475",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10543,8 +10578,8 @@
         "sourcePath": [
           {
             "address": "0x827aa5bc7b83391902b428b2647d0212cfeef475",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10567,8 +10602,8 @@
         "sourcePath": [
           {
             "address": "0x827aa5bc7b83391902b428b2647d0212cfeef475",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10591,8 +10626,8 @@
         "sourcePath": [
           {
             "address": "0x827aa5bc7b83391902b428b2647d0212cfeef475",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10615,8 +10650,8 @@
         "sourcePath": [
           {
             "address": "0x827aa5bc7b83391902b428b2647d0212cfeef475",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10641,8 +10676,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10665,8 +10700,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10689,8 +10724,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10713,8 +10748,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10737,8 +10772,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10761,8 +10796,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10785,8 +10820,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10809,8 +10844,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10833,8 +10868,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10874,8 +10909,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10898,8 +10933,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10922,8 +10957,8 @@
         "sourcePath": [
           {
             "address": "0x77135d8d32fb7ea84b26473f2f47bf0f04755512",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10948,8 +10983,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10972,8 +11007,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -10996,8 +11031,8 @@
         "sourcePath": [
           {
             "address": "0xdc99f23af49fe9ccf65bf61f1e7bbc54f14bea92",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11020,8 +11055,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11044,8 +11079,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11068,8 +11103,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11092,8 +11127,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11116,8 +11151,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11140,8 +11175,8 @@
         "sourcePath": [
           {
             "address": "0x19b19ab29175851dc5008a69ed1943e3ff3f6d22",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11164,8 +11199,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11188,8 +11223,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11212,8 +11247,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11236,8 +11271,8 @@
         "sourcePath": [
           {
             "address": "0x3f50d07e0ce87465c3bfc0732901fff0ef099945",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11260,8 +11295,8 @@
         "sourcePath": [
           {
             "address": "0x3f50d07e0ce87465c3bfc0732901fff0ef099945",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11284,8 +11319,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11308,8 +11343,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11332,8 +11367,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11356,8 +11391,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11397,8 +11432,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -11421,8 +11456,8 @@
         "sourcePath": [
           {
             "address": "0xd6129c7a67050c1af4ab579b438b1980dc643878",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -17526,14 +17561,14 @@
         "sourcePath": [
           {
             "address": "0xff30586cd0f29ed462364c7e81375fc0c71219b1",
-            "decimals": 8,
             "description": "USDS / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x592700e4fcdd674dc54d2681ded3b63f54f63f9a",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -17556,14 +17591,14 @@
         "sourcePath": [
           {
             "address": "0xdf2917806e30300537aeb49a7663062f4d1f2b5f",
-            "decimals": 8,
             "description": "BAL / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x2a29c3696dd424d3e703f5f3f2d6af86598e9303",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -17586,14 +17621,14 @@
         "sourcePath": [
           {
             "address": "0xec746ecf986e2927abd291a2a1716c940100f8ba",
-            "decimals": 8,
             "description": "TUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xffb5820df5f3366949754b31ab1e48331b943c1f",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -17616,8 +17651,8 @@
         "sourcePath": [
           {
             "address": "0x1adce75bb3164bbf6060a4f44262df5414473110",
-            "decimals": null,
             "description": "via FRAX",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -17640,14 +17675,14 @@
         "sourcePath": [
           {
             "address": "0x37be050e75c7f0a80f0e8abbfc2c4ff826728caa",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xd340fbf7f18fca1117f42552bfae7c7c0b19c05e",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -17670,14 +17705,14 @@
         "sourcePath": [
           {
             "address": "0xf2917e602c2dca458937fad715bb1e465305a4a1",
-            "decimals": 8,
             "description": "EIGEN / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x5b4728ba4f1a210b3545959a4e0fb6c3a16fe8f7",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -17700,8 +17735,8 @@
         "sourcePath": [
           {
             "address": "0x54b033d102db7dd734e0ad649463e90ffa78d853",
-            "decimals": null,
             "description": "via WBTC",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -17724,8 +17759,8 @@
         "sourcePath": [
           {
             "address": "0x04d6096a6f089047c7af6e4644d18fb766b8d4ce",
-            "decimals": null,
             "description": "via WBTC",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -17748,8 +17783,8 @@
         "sourcePath": [
           {
             "address": "0xbc0289bfbf3f14af0829f10640a7b7e539910723",
-            "decimals": null,
             "description": "via USDT",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -17772,14 +17807,14 @@
         "sourcePath": [
           {
             "address": "0xb9e1e3a9feff48998e45fa90847ed4d467e8bcfd",
-            "decimals": 8,
             "description": "FRAX / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x8f73090a7c58b8bdcc9a93cbb6816e5cc4f01e8c",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -17802,8 +17837,8 @@
         "sourcePath": [
           {
             "address": "0xe6eb6a0321ca8c18a3e4c31e36954467f72670ef",
-            "decimals": null,
             "description": "via USDS",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -17826,14 +17861,14 @@
         "sourcePath": [
           {
             "address": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
-            "decimals": 8,
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -17856,14 +17891,14 @@
         "sourcePath": [
           {
             "address": "0xeef0c605546958c1f899b6fb336c20671f9cd49f",
-            "decimals": 8,
             "description": "CRVUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xf3a0a2363ee3e5fc1ccf923f4ea9c06bac1a6834",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -17886,14 +17921,14 @@
         "sourcePath": [
           {
             "address": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -17916,14 +17951,14 @@
         "sourcePath": [
           {
             "address": "0x91d32e6f01d6473b596f54c6e304e06d774f86b2",
-            "decimals": 8,
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
-            "decimals": 8,
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -17946,14 +17981,14 @@
         "sourcePath": [
           {
             "address": "0x023dfc789db466dd5c900dc04706727a3a9cf3de",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xf73207def92fab66f014b383ceaeb1bfa28dd34b",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -17976,8 +18011,8 @@
         "sourcePath": [
           {
             "address": "0xbc5fbcf58ceaea19d523abc76515b9aefb5cfd58",
-            "decimals": 8,
             "description": "USDe / USD",
+            "decimals": 8,
             "kind": "redstone"
           }
         ],
@@ -18000,8 +18035,8 @@
         "sourcePath": [
           {
             "address": "0xae847e81ff6dd2bdfb1fd563ccb4f848c74d2b70",
-            "decimals": null,
             "description": "via USDe",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -18024,8 +18059,8 @@
         "sourcePath": [
           {
             "address": "0x38b3643c1b5160591073cc4121bd91a456f14acd",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -18048,8 +18083,8 @@
         "sourcePath": [
           {
             "address": "0x47f7a7f3486b08a019e0c10af969adc4b6e415cd",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -18072,14 +18107,14 @@
         "sourcePath": [
           {
             "address": "0xaed0c38402a5d19df6e4c03f4e2dced6e29c1ee9",
-            "decimals": 8,
             "description": "DAI / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x709783ab12b65fd6cd948214eee6448f3bdd72a3",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18102,8 +18137,8 @@
         "sourcePath": [
           {
             "address": "0xec3865a8a5dcb8c507781da17a38b754e3d01c50",
-            "decimals": null,
             "description": "via USDS",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -18126,8 +18161,8 @@
         "sourcePath": [
           {
             "address": "0xa938effc4f68262e17eacfafd41ee68b0f8874d1",
-            "decimals": null,
             "description": "via USDC",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -18152,14 +18187,14 @@
         "sourcePath": [
           {
             "address": "0x16a9fa2fda030272ce99b29cf780dfa30361e0f3",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xdb5a1d830b72ce47b881c0093dbc9c6321091e78",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18182,14 +18217,14 @@
         "sourcePath": [
           {
             "address": "0xecef79e109e997bca29c1c0897ec9d7b03647f5e",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xfd7f8e6ba7b6d36f4b3c9013de5fa527d8347643",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18212,14 +18247,14 @@
         "sourcePath": [
           {
             "address": "0x13e3ee699d1909e989722e753853ae30b17e08c5",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x16c04812fa9db1d0236c3841dda8e86225bc3f3e",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18242,14 +18277,14 @@
         "sourcePath": [
           {
             "address": "0x0d276fc14719f9292d5c1ea2198673d1f4269246",
-            "decimals": 8,
             "description": "OP / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x07c15082440a5e435ba15fe9ab704daead84897a",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18272,14 +18307,14 @@
         "sourcePath": [
           {
             "address": "0xd702dd976fb76fffc2d3963d037dfdae5b04e593",
-            "decimals": 8,
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xf012c39384440e1daa0e11136f6f3ff384dcbf9f",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18304,14 +18339,14 @@
         "sourcePath": [
           {
             "address": "0xa3334a9762090e827413a7495afece76f41dfc06",
-            "decimals": 8,
             "description": "TUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xb8a62d647b176b9ab10fa0c2078b718f62ae2ebe",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18330,22 +18365,22 @@
         "priceDescription": "USD1 / USD",
         "provider": "chainlink",
         "rawDescription": "USD1 / USD",
-        "source": "0xad8b4e59a7f25b68945faf0f3a3eaf027832ffb0",
+        "source": "0xee7fb910b9c5e80a40106c8f00ad26de1c94a0c8",
         "sourcePath": [
           {
-            "address": "0xad8b4e59a7f25b68945faf0f3a3eaf027832ffb0",
-            "decimals": 8,
+            "address": "0xee7fb910b9c5e80a40106c8f00ad26de1c94a0c8",
             "description": "USD1 / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
-            "address": "0x48db0adeabfacc84d567cd520e48c1f677d05311",
-            "decimals": 8,
-            "description": null,
+            "address": "0xd4c7fd2175953346a249e38535d3565d23826482",
+            "description": "USD1 / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
-        "underlyingAggregator": "0x48db0adeabfacc84d567cd520e48c1f677d05311"
+        "underlyingAggregator": "0xd4c7fd2175953346a249e38535d3565d23826482"
       },
       "0x151b1e2635a717bcdc836ecd6fbb62b674fe3e1d": {
         "asset": "0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63",
@@ -18364,14 +18399,14 @@
         "sourcePath": [
           {
             "address": "0x04c584ce3ef042f32818ecfeedc625a353a0960a",
-            "decimals": 18,
             "description": "XVS / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x182a1dc5eb5a8bff82e324ecb69ed1ffbd5a3ff3",
-            "decimals": 18,
             "description": "XVS / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -18394,14 +18429,14 @@
         "sourcePath": [
           {
             "address": "0xc333eb0086309a16aa7c8308dfd32c8bba0a2592",
-            "decimals": 8,
             "description": "DOT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x0765d9ef5e38a2e742d2c3a58c4944a3fb6d25c5",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18424,14 +18459,14 @@
         "sourcePath": [
           {
             "address": "0x1fa0d75d5b90d230da2a610f2b1b2eaf9a44dd5f",
-            "decimals": 18,
             "description": "AAVE / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x703741cfe0ff0ead093b317d79577fd85b259efb",
-            "decimals": 18,
             "description": "AAVE / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -18454,14 +18489,14 @@
         "sourcePath": [
           {
             "address": "0x97e87d0c607ca16e90073d723fead83d3882f4b7",
-            "decimals": 18,
             "description": "UNI / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x1b98955233d396d5a347d081a5b79aae9591a594",
-            "decimals": 18,
             "description": "UNI / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -18484,8 +18519,8 @@
         "sourcePath": [
           {
             "address": "0xe188a9875af525d25334d75f3327863b2b8cd0f1",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -18504,22 +18539,22 @@
         "priceDescription": "DAI / USD",
         "provider": "chainlink",
         "rawDescription": "DAI / USD",
-        "source": "0x132d3c0b1d2cea0bc552588063bdbb210fdeecfa",
+        "source": "0xb82310f6ae632c8c7016d3dbf2a997ca5039292a",
         "sourcePath": [
           {
-            "address": "0x132d3c0b1d2cea0bc552588063bdbb210fdeecfa",
-            "decimals": 8,
+            "address": "0xb82310f6ae632c8c7016d3dbf2a997ca5039292a",
             "description": "DAI / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
-            "address": "0xd61f17d4e525ad1b2aac5cc2651851ad909d4431",
-            "decimals": 8,
-            "description": null,
+            "address": "0x81534a1964b5af6198dffd93aa5cc1c45296e57f",
+            "description": "DAI / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
-        "underlyingAggregator": "0xd61f17d4e525ad1b2aac5cc2651851ad909d4431"
+        "underlyingAggregator": "0x81534a1964b5af6198dffd93aa5cc1c45296e57f"
       },
       "0x3d5e269787d562b74acc55f18bd26c5d09fa245e": {
         "asset": "0xce24439f2d9c6a2289f741120fe202248b666666",
@@ -18538,14 +18573,14 @@
         "sourcePath": [
           {
             "address": "0x2ab73dc1c8a23bcddb4850ff811850e0d2a0c72f",
-            "decimals": 18,
             "description": "U / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xb853d89cf8b515455e43a5eb8bb3d3dcc8e20da2",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -18568,8 +18603,8 @@
         "sourcePath": [
           {
             "address": "0x8a87b38d4c8ef07546a1dd87a9d58f0b36b11a2b",
-            "decimals": 18,
             "description": "SKHYB / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -18592,8 +18627,8 @@
         "sourcePath": [
           {
             "address": "0x87f6986a5c061b0b5a51914e829b25d6d588d25b",
-            "decimals": 18,
             "description": "TWT / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -18616,14 +18651,14 @@
         "sourcePath": [
           {
             "address": "0x74e72f37a8c415c8f1a98ed42e78ff997435791d",
-            "decimals": 8,
             "description": "LTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xfdee651eb10140bcde7346fdbccf32e508bcad39",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18646,14 +18681,14 @@
         "sourcePath": [
           {
             "address": "0x081195b56674bb87b2b92f6d58f7c5f449ace19d",
-            "decimals": 8,
             "description": "POL / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x7e9c7675f05dbc245b2f6168aacae5082f1473ea",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18672,22 +18707,22 @@
         "priceDescription": "BCH / USD",
         "provider": "chainlink",
         "rawDescription": "BCH / USD",
-        "source": "0x43d80f616daf0b0b42a928eed32147dc59027d41",
+        "source": "0x472750d4112edbf65162f43b1c8f8e92486b6798",
         "sourcePath": [
           {
-            "address": "0x43d80f616daf0b0b42a928eed32147dc59027d41",
-            "decimals": 8,
+            "address": "0x472750d4112edbf65162f43b1c8f8e92486b6798",
             "description": "BCH / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
-            "address": "0xde1edd2d23b5f654d0065d670bb7429d910206f5",
-            "decimals": 8,
-            "description": null,
+            "address": "0xcff3236af9e56e0ad26469911bdad5dc116dc999",
+            "description": "BCH / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
-        "underlyingAggregator": "0xde1edd2d23b5f654d0065d670bb7429d910206f5"
+        "underlyingAggregator": "0xcff3236af9e56e0ad26469911bdad5dc116dc999"
       },
       "0x61edcfe8dd6ba3c891cb9bec2dc7657b3b422e93": {
         "asset": "0x85eac5ac2f758618dfa09bdbe0cf174e7d574d5b",
@@ -18706,14 +18741,14 @@
         "sourcePath": [
           {
             "address": "0xf4c5e535756d11994fcbb12ba8add0192d9b88be",
-            "decimals": 8,
             "description": "TRX / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x084eecf8f633b294dd1db3f28d52891e20a700a4",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -18732,22 +18767,22 @@
         "priceDescription": "LINK / USD",
         "provider": "chainlink",
         "rawDescription": "LINK / USD",
-        "source": "0xca236e327f629f9fc2c30a4e95775ebf0b89fac8",
+        "source": "0x933458f222023b7e9f0ab2194e30d7accfe3603d",
         "sourcePath": [
           {
-            "address": "0xca236e327f629f9fc2c30a4e95775ebf0b89fac8",
-            "decimals": 8,
+            "address": "0x933458f222023b7e9f0ab2194e30d7accfe3603d",
             "description": "LINK / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
-            "address": "0x93ddef5bf5796d86fc622073f7617bb0dd129a87",
-            "decimals": 8,
-            "description": null,
+            "address": "0x3333a2df25c26eea361dd7fd6afc43a15d89b595",
+            "description": "LINK / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
-        "underlyingAggregator": "0x93ddef5bf5796d86fc622073f7617bb0dd129a87"
+        "underlyingAggregator": "0x3333a2df25c26eea361dd7fd6afc43a15d89b595"
       },
       "0x689e0dab47ab16bcae87ec18491692bf621dc6ab": {
         "asset": "0x0782b6d8c4551b9760e74c0545a9bcd90bdc41e5",
@@ -18766,8 +18801,8 @@
         "sourcePath": [
           {
             "address": "0x84b1c686a1cc5d43ab7fc7555eccf8483ab2462d",
-            "decimals": 18,
             "description": "lisUSD / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -18790,8 +18825,8 @@
         "sourcePath": [
           {
             "address": "0x2b2895104f958e1ec042e6ba5cbfecbad3c5bedb",
-            "decimals": null,
             "description": "via USDe",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -18814,14 +18849,14 @@
         "sourcePath": [
           {
             "address": "0xa59395678bb6a010a7206f46b6dab8a1e7ac7221",
-            "decimals": 18,
             "description": "BNB / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x494ae7afbe8a4cc90adb6b574e2c63b79a574a42",
-            "decimals": 18,
             "description": "BNB / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -18844,8 +18879,8 @@
         "sourcePath": [
           {
             "address": "0x49938fc72262c126eb5d4bdf6430c55189aeb2ba",
-            "decimals": null,
             "description": "via ETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -18868,8 +18903,8 @@
         "sourcePath": [
           {
             "address": "0xaa5138e86c078fd2859a929173b3870b5003ec30",
-            "decimals": null,
             "description": "via USDe",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -18892,8 +18927,8 @@
         "sourcePath": [
           {
             "address": "0x0fffbb55d51cd46cd10c7dc865dc73bd76201310",
-            "decimals": null,
             "description": "via slisBNB",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -18912,22 +18947,22 @@
         "priceDescription": "USDT / USD",
         "provider": "chainlink",
         "rawDescription": "USDT / USD",
-        "source": "0xb97ad0e74fa7d920791e90258a6e2085088b4320",
+        "source": "0xb631f3cb6b3a5eebf72c97e30c377de061c6a87c",
         "sourcePath": [
           {
-            "address": "0xb97ad0e74fa7d920791e90258a6e2085088b4320",
-            "decimals": 8,
+            "address": "0xb631f3cb6b3a5eebf72c97e30c377de061c6a87c",
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
-            "address": "0x63f4ff1c8c16c312f4b9792bdfde149622293934",
-            "decimals": 8,
-            "description": null,
+            "address": "0xd21abb25bd2cbda43b1396ba1745eacfaa30a7d2",
+            "description": "USDT / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
-        "underlyingAggregator": "0x63f4ff1c8c16c312f4b9792bdfde149622293934"
+        "underlyingAggregator": "0xd21abb25bd2cbda43b1396ba1745eacfaa30a7d2"
       },
       "0x78366446547d062f45b4c0f320cdaa6d710d87bb": {
         "asset": "0x3d4350cd54aef9f9b2c29435e0fa809957b3f30a",
@@ -18946,8 +18981,8 @@
         "sourcePath": [
           {
             "address": "0x1b2103441a0a108dad8848d8f5d790e4d402921f",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -18970,8 +19005,8 @@
         "sourcePath": [
           {
             "address": "0x5b3735f362ed89b51fbe244509e398bfddac8da9",
-            "decimals": null,
             "description": "via U",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -18994,14 +19029,14 @@
         "sourcePath": [
           {
             "address": "0x4e3464353e99e7cfb0e53918222411c08ae3606a",
-            "decimals": 18,
             "description": "CAKE / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x9f62d4c1b9581faf48a3690f87f558bcbf9b2aaf",
-            "decimals": 18,
             "description": "CAKE / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19024,14 +19059,14 @@
         "sourcePath": [
           {
             "address": "0xd55a9e7e00b6b86ee5c92ca0d9dd218b251e8e4b",
-            "decimals": 8,
             "description": "THE / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xf9c05ae2436a6e1b58ed95f4fea7f4b62959b178",
-            "decimals": 8,
             "description": "THE / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -19054,14 +19089,14 @@
         "sourcePath": [
           {
             "address": "0x8ecf7de377f788a813f5215668e282556b35f300",
-            "decimals": 18,
             "description": "BTC / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x10cad61af7b534f18db2e39e9b8515a78b116433",
-            "decimals": 18,
             "description": "BTC / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19084,8 +19119,8 @@
         "sourcePath": [
           {
             "address": "0xdde6446e66c786aff4cd3d183a908bcda57df9c1",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -19108,14 +19143,14 @@
         "sourcePath": [
           {
             "address": "0xfa54c1c5f62ea3a5653a0b1b7148e26008ea1501",
-            "decimals": 18,
             "description": "XAUM Reference Rate",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x66815140e049c986ca00fae75591958c4c322a5e",
-            "decimals": 18,
             "description": null,
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19138,14 +19173,14 @@
         "sourcePath": [
           {
             "address": "0xcbb98864ef56e9042e7d2efef76141f15731b82f",
-            "decimals": 8,
             "description": "BUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x8137c8d92798790950909b980a63b341d3fd34ec",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -19168,14 +19203,14 @@
         "sourcePath": [
           {
             "address": "0x2a3796273d47c4ed363b361d3aefb7f7e2a13782",
-            "decimals": 8,
             "description": "BETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x56a860c32abb5c7bb770aafac68f32294dc88301",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -19198,8 +19233,8 @@
         "sourcePath": [
           {
             "address": "0x63950c265e7cdb4016ba60c288c46291c0148ce2",
-            "decimals": 18,
             "description": "TSLAB / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19222,14 +19257,14 @@
         "sourcePath": [
           {
             "address": "0x131ac00f2cfa72dc06fede8c594b3e842d0e864a",
-            "decimals": 18,
             "description": "ADA / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x82836d0b28a8bda21d3de13520776918a8055dd9",
-            "decimals": 18,
             "description": "ADA / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19252,8 +19287,8 @@
         "sourcePath": [
           {
             "address": "0xc407403fa78bce509821d776b6be7f91cc04474f",
-            "decimals": null,
             "description": "via sUSDe",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -19276,14 +19311,14 @@
         "sourcePath": [
           {
             "address": "0xa59395678bb6a010a7206f46b6dab8a1e7ac7221",
-            "decimals": 18,
             "description": "BNB / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x494ae7afbe8a4cc90adb6b574e2c63b79a574a42",
-            "decimals": 18,
             "description": "BNB / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19306,8 +19341,8 @@
         "sourcePath": [
           {
             "address": "0x85aa49526287f06cb36d57121bc7abaf58a8787a",
-            "decimals": null,
             "description": "via USDC",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -19330,14 +19365,14 @@
         "sourcePath": [
           {
             "address": "0xb5543da4d87d13b736c31b9c2c21f95667e20df7",
-            "decimals": 18,
             "description": "XRP / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xe39712410f824e7b46d4f2409ead5246c4294a95",
-            "decimals": 18,
             "description": "XRP / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19360,8 +19395,8 @@
         "sourcePath": [
           {
             "address": "0x1b2103441a0a108dad8848d8f5d790e4d402921f",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -19384,14 +19419,14 @@
         "sourcePath": [
           {
             "address": "0x0e8a53dd9c13589df6382f13da6b3ec8f919b323",
-            "decimals": 8,
             "description": "SOL / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x6c33e05482ca4f9374feae55724dcf516028e685",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -19414,14 +19449,14 @@
         "sourcePath": [
           {
             "address": "0xa3334a9762090e827413a7495afece76f41dfc06",
-            "decimals": 8,
             "description": "TUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xb8a62d647b176b9ab10fa0c2078b718f62ae2ebe",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -19444,8 +19479,8 @@
         "sourcePath": [
           {
             "address": "0x50a998cf59fe719129702125c9078b0b429da6e7",
-            "decimals": null,
             "description": "via USDT",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -19468,8 +19503,8 @@
         "sourcePath": [
           {
             "address": "0x0072e55bff6fec200708ce82612569a1c0eb4b24",
-            "decimals": 18,
             "description": "SPCXB / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19488,22 +19523,22 @@
         "priceDescription": "FDUSD / USD",
         "provider": "chainlink",
         "rawDescription": "FDUSD / USD",
-        "source": "0x390180e80058a8499930f0c13963ad3e0d86bfc9",
+        "source": "0x4214a460f33767e9b5516b694f9948cdef3ee927",
         "sourcePath": [
           {
-            "address": "0x390180e80058a8499930f0c13963ad3e0d86bfc9",
-            "decimals": 8,
+            "address": "0x4214a460f33767e9b5516b694f9948cdef3ee927",
             "description": "FDUSD / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
-            "address": "0xd1e056ff22947c951df2f5ca4e61df787de3f4d0",
-            "decimals": 8,
-            "description": null,
+            "address": "0xac91cfb2531002a48cbc5348245a6c7cc9ce9384",
+            "description": "FDUSD / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
-        "underlyingAggregator": "0xd1e056ff22947c951df2f5ca4e61df787de3f4d0"
+        "underlyingAggregator": "0xac91cfb2531002a48cbc5348245a6c7cc9ce9384"
       },
       "0xc5d3466aa484b040ee977073fcf337f2c00071c1": {
         "asset": "0xce7de646e7208a4ef112cb6ed5038fa6cc6b12e3",
@@ -19522,14 +19557,14 @@
         "sourcePath": [
           {
             "address": "0xf4c5e535756d11994fcbb12ba8add0192d9b88be",
-            "decimals": 8,
             "description": "TRX / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x084eecf8f633b294dd1db3f28d52891e20a700a4",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -19552,8 +19587,8 @@
         "sourcePath": [
           {
             "address": "0x652b90d1d45a7cd5be82c5fb61a4a00ba126dde5",
-            "decimals": null,
             "description": "via slisBNB",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -19576,8 +19611,8 @@
         "sourcePath": [
           {
             "address": "0xdfdbf9dafbc94cb1f827d3364637ddbb26823739",
-            "decimals": null,
             "description": "via SolvBTC",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -19600,8 +19635,8 @@
         "sourcePath": [
           {
             "address": "0x8a44cf4e55add99eb8bac5d5db749c63106d54aa",
-            "decimals": 18,
             "description": "NVDAB / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19624,8 +19659,8 @@
         "sourcePath": [
           {
             "address": "0x1b2103441a0a108dad8848d8f5d790e4d402921f",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -19648,14 +19683,14 @@
         "sourcePath": [
           {
             "address": "0xf884002406ac6fd93ff5c989506220f781a97eea",
-            "decimals": 18,
             "description": "DOGE / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x2493e08824cef5a467b927059489f016913e977d",
-            "decimals": 18,
             "description": "DOGE / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19678,14 +19713,14 @@
         "sourcePath": [
           {
             "address": "0x4641327e9ad5df9568af01363d9e7aedddeb33e9",
-            "decimals": 18,
             "description": "USDC / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xc9c151e68e56873fce63b81cea0070e54e90480a",
-            "decimals": 18,
             "description": "USDC / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19708,14 +19743,14 @@
         "sourcePath": [
           {
             "address": "0xe48a5fd74d4a5524d76960ef3b52204c0e11fcd1",
-            "decimals": 18,
             "description": "ETH / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x290a47e6b5e2021f8fd47da5784f57c144683ff2",
-            "decimals": 18,
             "description": "ETH / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19738,8 +19773,8 @@
         "sourcePath": [
           {
             "address": "0x3f4bc081e749032cfff29dca2e8408ec375e745a",
-            "decimals": null,
             "description": "via BTCB",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -19758,22 +19793,22 @@
         "priceDescription": "FIL / USD",
         "provider": "chainlink",
         "rawDescription": "FIL / USD",
-        "source": "0xe5dbfd9003bff9df5feb2f4f445ca00fb121fb83",
+        "source": "0x26d77e724ae4394d7719a2cbf56008f0b3ae6886",
         "sourcePath": [
           {
-            "address": "0xe5dbfd9003bff9df5feb2f4f445ca00fb121fb83",
-            "decimals": 8,
+            "address": "0x26d77e724ae4394d7719a2cbf56008f0b3ae6886",
             "description": "FIL / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
-            "address": "0x14431d7ed5d03888136bd32b634f95cd33de16e0",
-            "decimals": 8,
-            "description": null,
+            "address": "0xe44468fff3f870a14e99114e3de257938c56e088",
+            "description": "FIL / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
-        "underlyingAggregator": "0x14431d7ed5d03888136bd32b634f95cd33de16e0"
+        "underlyingAggregator": "0xe44468fff3f870a14e99114e3de257938c56e088"
       },
       "0xfd5840cd36d94d7229439859c0112a4185bc0255": {
         "asset": "0x55d398326f99059ff775485246999027b3197955",
@@ -19792,14 +19827,14 @@
         "sourcePath": [
           {
             "address": "0xb631f3cb6b3a5eebf72c97e30c377de061c6a87c",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xd21abb25bd2cbda43b1396ba1745eacfaa30a7d2",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -19824,8 +19859,8 @@
         "sourcePath": [
           {
             "address": "0xf9eca470e2458fe2b6fcae660bed1e2c0fb87e01",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -19848,8 +19883,8 @@
         "sourcePath": [
           {
             "address": "0xf1454949c6dedfb500ae63aa6c784aa1dde08a6c",
-            "decimals": 8,
             "description": "UNI / USD",
+            "decimals": 8,
             "kind": "redstone"
           }
         ],
@@ -19872,8 +19907,8 @@
         "sourcePath": [
           {
             "address": "0xc44be6d00307c3565fdf753e852fc003036cbc13",
-            "decimals": 8,
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "redstone"
           }
         ],
@@ -19896,8 +19931,8 @@
         "sourcePath": [
           {
             "address": "0xd15862fc3d5407a03b696548b6902d6464a69b8c",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "redstone"
           }
         ],
@@ -19920,8 +19955,8 @@
         "sourcePath": [
           {
             "address": "0x3938d6414c261c6f450f1bd059df9af2bbfb603d",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -19944,8 +19979,8 @@
         "sourcePath": [
           {
             "address": "0xe8d9fbc10e00ecc9f0694617075fdaf657a76fb2",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "redstone"
           }
         ],
@@ -19968,8 +20003,8 @@
         "sourcePath": [
           {
             "address": "0x58fa68a373956285ddfb340edf755246f8dfca16",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "redstone"
           }
         ],
@@ -20116,8 +20151,8 @@
         "sourcePath": [
           {
             "address": "0x2daaeb94e19145ba7633cab2c38c76fd8c493198",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20140,8 +20175,8 @@
         "sourcePath": [
           {
             "address": "0x22ce94e302c8c80a6c2dcfa9da6c5286e9f28692",
-            "decimals": null,
             "description": "via USDM",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20164,14 +20199,14 @@
         "sourcePath": [
           {
             "address": "0x1824d297c6d6d311a204495277b63e943c2d376e",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x4e6c0b59348064053feacc608167fe69bf283a5f",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20194,14 +20229,14 @@
         "sourcePath": [
           {
             "address": "0x6d41d1dc818112880b40e26bd6fd347e41008eda",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xb43ea5b13f41aac35703124f826ec0f3a3cabe0e",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20224,14 +20259,14 @@
         "sourcePath": [
           {
             "address": "0xd1ce60dc8ae060ddd17ca8716c96f193bc88dd13",
-            "decimals": 8,
             "description": "ZK / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xe5bad080aadcef1ba36cafb7773086fa2b57d5ea",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20254,14 +20289,14 @@
         "sourcePath": [
           {
             "address": "0xb615075979ae1836b476f651f1eb79f0cd3956a9",
-            "decimals": 8,
             "description": "USDT / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xea94720ec9c7ff881ee18160afa950bf1c3411d1",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20284,14 +20319,14 @@
         "sourcePath": [
           {
             "address": "0x1824d297c6d6d311a204495277b63e943c2d376e",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x4e6c0b59348064053feacc608167fe69bf283a5f",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20314,14 +20349,14 @@
         "sourcePath": [
           {
             "address": "0x4cba285c15e3b540c474a114a7b135193e4f1ea6",
-            "decimals": 8,
             "description": "BTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xe45a3ab1a1cedc47f704f83ef7e28b9bb6b0594a",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20344,8 +20379,8 @@
         "sourcePath": [
           {
             "address": "0x407de1229bcbd2ec876d063f3f93c4d8a38bd81a",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20370,8 +20405,8 @@
         "sourcePath": [
           {
             "address": "0xddd4f0836c8016e11fc6741a4886e97b3c3d20c1",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20394,14 +20429,14 @@
         "sourcePath": [
           {
             "address": "0x7e860098f58bbfc8648a4311b374b1d669a2bc6b",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x68be4c50235205ede361ac8244b1ee221cdda5e2",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20424,8 +20459,8 @@
         "sourcePath": [
           {
             "address": "0xcd1d2c99642165440c2cc023afa2092b487f033e",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20448,14 +20483,14 @@
         "sourcePath": [
           {
             "address": "0x07da0e54543a844a80abe69c8a12f22b3aa59f9d",
-            "decimals": 8,
             "description": "cbBTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x51ce3091cf646587e02cad83b580992f8723e718",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20478,14 +20513,14 @@
         "sourcePath": [
           {
             "address": "0x71041dddad3595f9ced3dccfbe3d1f4b0a16bb70",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x05c84a58fe042275b37db038baacd15f410c7bb0",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -20510,14 +20545,14 @@
         "sourcePath": [
           {
             "address": "0x395d5c5d552df670dc4b2b1cef0c4eabffba492f",
-            "decimals": 8,
             "description": "gmBTC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x3124d909b901be60474d70537d73252a33915c25",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20540,14 +20575,14 @@
         "sourcePath": [
           {
             "address": "0xe4df63bf89fd868a899f2422b030709fd79be921",
-            "decimals": 18,
             "description": "ETH / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x0b6eac11aad4211ad686d1ece56c071e306bd29b",
-            "decimals": 18,
             "description": "ETH / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -20570,14 +20605,14 @@
         "sourcePath": [
           {
             "address": "0xe4c892be702f8e0771122ccaaa0e50bf9639e2fd",
-            "decimals": 18,
             "description": "USDC / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x7c0679827b6892eb4693ab13a083888caf2ecb0c",
-            "decimals": 18,
             "description": "USDC / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -20600,14 +20635,14 @@
         "sourcePath": [
           {
             "address": "0xfb3264d1129824933a52374c2c1696f4470d041e",
-            "decimals": 8,
             "description": "gmETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xfd4bac308670d6372b2fe08f74ad24d4538fcea5",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20630,14 +20665,14 @@
         "sourcePath": [
           {
             "address": "0x06047dd6f43552831bb51319917dc0c99c29a44c",
-            "decimals": 18,
             "description": "BTC / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xa686fa6122d30ebc51843847fef4a0ae759fbac1",
-            "decimals": 18,
             "description": "BTC / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -20660,14 +20695,14 @@
         "sourcePath": [
           {
             "address": "0x54a82bc6c6540f95c0b84690773635acc97a92ff",
-            "decimals": 8,
             "description": "ARB / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x62619470fcba2ae5c2dc22c18cf5251c09c1e618",
-            "decimals": 8,
             "description": "ARB / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -20690,14 +20725,14 @@
         "sourcePath": [
           {
             "address": "0x6aa147e11e423f529bedaed75f3128d5fbe67939",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x2d2918f92e9c0478ea39ccdd39f14f3b1737bf12",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -20724,8 +20759,8 @@
         "sourcePath": [
           {
             "address": "0x652b90d1d45a7cd5be82c5fb61a4a00ba126dde5",
-            "decimals": null,
             "description": "via slisBNB",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20748,8 +20783,8 @@
         "sourcePath": [
           {
             "address": "0xc2e2b6f9cde2bfa5ba5fda2dd113cacd781bdb31",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20772,8 +20807,8 @@
         "sourcePath": [
           {
             "address": "0xea7a92d12196a325c76ed26dbd36629d7ec46459",
-            "decimals": null,
             "description": "via slisBNB",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20796,8 +20831,8 @@
         "sourcePath": [
           {
             "address": "0x4512e9579734f7b8730f0a05cd0d92dc33eb2675",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20820,8 +20855,8 @@
         "sourcePath": [
           {
             "address": "0xdbafd16c5ea8c29d1e94a5c26b31bfac94331ac6",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20844,8 +20879,8 @@
         "sourcePath": [
           {
             "address": "0xdde6446e66c786aff4cd3d183a908bcda57df9c1",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20868,18 +20903,160 @@
         "sourcePath": [
           {
             "address": "0xa59395678bb6a010a7206f46b6dab8a1e7ac7221",
-            "decimals": 18,
             "description": "BNB / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x494ae7afbe8a4cc90adb6b574e2c63b79a574a42",
-            "decimals": 18,
             "description": "BNB / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
         "underlyingAggregator": "0x494ae7afbe8a4cc90adb6b574e2c63b79a574a42"
+      }
+    }
+  },
+  "VENUS_BSTOCK": {
+    "56": {
+      "0x259311a868b49cda457c1843f89d4dda33be0390": {
+        "asset": "0x7138b48df7d98d7e3cc221bfe7192d0a178182d8",
+        "assetSymbol": "SPYB",
+        "correctOracle": true,
+        "cToken": "0x259311a868b49cda457c1843f89d4dda33be0390",
+        "denominator": "USD",
+        "denominatorMatch": true,
+        "fixedRate": null,
+        "intendedPair": "SPYB / USD",
+        "oracle": "0x6592b5de802159f3e74b2486b091d11a8256ab8a",
+        "priceDescription": "SPYB / USD",
+        "provider": "unknown",
+        "rawDescription": "SingleFeed SPYB/USD",
+        "source": "0xcda6d5ce036ac0d6a387a377062ebd18dd531177",
+        "sourcePath": [
+          {
+            "address": "0xcda6d5ce036ac0d6a387a377062ebd18dd531177",
+            "description": "SPYB / USD",
+            "decimals": 18,
+            "kind": "unknown"
+          }
+        ],
+        "underlyingAggregator": null
+      },
+      "0x6adb5e462ac6ea880246f24e3c47d23f70fccbf6": {
+        "asset": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+        "assetSymbol": "USDC",
+        "correctOracle": true,
+        "cToken": "0x6adb5e462ac6ea880246f24e3c47d23f70fccbf6",
+        "denominator": "USD",
+        "denominatorMatch": true,
+        "fixedRate": null,
+        "intendedPair": "USDC / USD",
+        "oracle": "0x6592b5de802159f3e74b2486b091d11a8256ab8a",
+        "priceDescription": "USDC / USD",
+        "provider": "chainlink",
+        "rawDescription": "USDC / USD",
+        "source": "0x4641327e9ad5df9568af01363d9e7aedddeb33e9",
+        "sourcePath": [
+          {
+            "address": "0x4641327e9ad5df9568af01363d9e7aedddeb33e9",
+            "description": "USDC / USD",
+            "decimals": 18,
+            "kind": "chainlink"
+          },
+          {
+            "address": "0xc9c151e68e56873fce63b81cea0070e54e90480a",
+            "description": "USDC / USD",
+            "decimals": 18,
+            "kind": "unknown"
+          }
+        ],
+        "underlyingAggregator": "0xc9c151e68e56873fce63b81cea0070e54e90480a"
+      },
+      "0x713bbaa44dc99e691f1f9fe8086fc328e94b6f27": {
+        "asset": "0xce24439f2d9c6a2289f741120fe202248b666666",
+        "assetSymbol": "U",
+        "correctOracle": true,
+        "cToken": "0x713bbaa44dc99e691f1f9fe8086fc328e94b6f27",
+        "denominator": "USD",
+        "denominatorMatch": true,
+        "fixedRate": null,
+        "intendedPair": "U / USD",
+        "oracle": "0x6592b5de802159f3e74b2486b091d11a8256ab8a",
+        "priceDescription": "U / USD",
+        "provider": "chainlink",
+        "rawDescription": "U / USD",
+        "source": "0x2ab73dc1c8a23bcddb4850ff811850e0d2a0c72f",
+        "sourcePath": [
+          {
+            "address": "0x2ab73dc1c8a23bcddb4850ff811850e0d2a0c72f",
+            "description": "U / USD",
+            "decimals": 18,
+            "kind": "chainlink"
+          },
+          {
+            "address": "0xb853d89cf8b515455e43a5eb8bb3d3dcc8e20da2",
+            "description": null,
+            "decimals": 18,
+            "kind": "unknown"
+          }
+        ],
+        "underlyingAggregator": "0xb853d89cf8b515455e43a5eb8bb3d3dcc8e20da2"
+      },
+      "0xea0096142fbb56aac0f594ed1d4de3e4de638f22": {
+        "asset": "0x55d398326f99059ff775485246999027b3197955",
+        "assetSymbol": "USDT",
+        "correctOracle": true,
+        "cToken": "0xea0096142fbb56aac0f594ed1d4de3e4de638f22",
+        "denominator": "USD",
+        "denominatorMatch": true,
+        "fixedRate": null,
+        "intendedPair": "USDT / USD",
+        "oracle": "0x6592b5de802159f3e74b2486b091d11a8256ab8a",
+        "priceDescription": "USDT / USD",
+        "provider": "chainlink",
+        "rawDescription": "USDT / USD",
+        "source": "0xb631f3cb6b3a5eebf72c97e30c377de061c6a87c",
+        "sourcePath": [
+          {
+            "address": "0xb631f3cb6b3a5eebf72c97e30c377de061c6a87c",
+            "description": "USDT / USD",
+            "decimals": 18,
+            "kind": "chainlink"
+          },
+          {
+            "address": "0xd21abb25bd2cbda43b1396ba1745eacfaa30a7d2",
+            "description": "USDT / USD",
+            "decimals": 18,
+            "kind": "unknown"
+          }
+        ],
+        "underlyingAggregator": "0xd21abb25bd2cbda43b1396ba1745eacfaa30a7d2"
+      },
+      "0xea32b70f4106d9ef6f0ff95f7422fa679494c362": {
+        "asset": "0x205812cdbed920aff76c6580abd681a46d11efc7",
+        "assetSymbol": "QQQB",
+        "correctOracle": true,
+        "cToken": "0xea32b70f4106d9ef6f0ff95f7422fa679494c362",
+        "denominator": "USD",
+        "denominatorMatch": true,
+        "fixedRate": null,
+        "intendedPair": "QQQB / USD",
+        "oracle": "0x6592b5de802159f3e74b2486b091d11a8256ab8a",
+        "priceDescription": "QQQB / USD",
+        "provider": "unknown",
+        "rawDescription": "SingleFeed QQQB/USD",
+        "source": "0x7d2f703d2a188f32310dc9707e86ace503207027",
+        "sourcePath": [
+          {
+            "address": "0x7d2f703d2a188f32310dc9707e86ace503207027",
+            "description": "QQQB / USD",
+            "decimals": 18,
+            "kind": "unknown"
+          }
+        ],
+        "underlyingAggregator": null
       }
     }
   },
@@ -20902,8 +21079,8 @@
         "sourcePath": [
           {
             "address": "0xe11965a3513f537d91d73d9976fbe8c0969bb252",
-            "decimals": null,
             "description": "via xSolvBTC",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -20926,14 +21103,14 @@
         "sourcePath": [
           {
             "address": "0x8ecf7de377f788a813f5215668e282556b35f300",
-            "decimals": 18,
             "description": "BTC / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x10cad61af7b534f18db2e39e9b8515a78b116433",
-            "decimals": 18,
             "description": "BTC / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -20960,14 +21137,14 @@
         "sourcePath": [
           {
             "address": "0xeef0c605546958c1f899b6fb336c20671f9cd49f",
-            "decimals": 8,
             "description": "CRVUSD / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xf3a0a2363ee3e5fc1ccf923f4ea9c06bac1a6834",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -20990,14 +21167,14 @@
         "sourcePath": [
           {
             "address": "0xcd627aa160a6fa45eb793d19ef54f5062f20f33f",
-            "decimals": 8,
             "description": "CRV / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xda0da298550e8e449b935cea865c8100f3ca1b73",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -21024,8 +21201,8 @@
         "sourcePath": [
           {
             "address": "0xe0073b60833249ffd1bb2af809112c2fbf221df6",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21048,8 +21225,8 @@
         "sourcePath": [
           {
             "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21072,14 +21249,14 @@
         "sourcePath": [
           {
             "address": "0xb631f3cb6b3a5eebf72c97e30c377de061c6a87c",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xd21abb25bd2cbda43b1396ba1745eacfaa30a7d2",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -21102,8 +21279,8 @@
         "sourcePath": [
           {
             "address": "0x4512e9579734f7b8730f0a05cd0d92dc33eb2675",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21126,8 +21303,8 @@
         "sourcePath": [
           {
             "address": "0x87f6986a5c061b0b5a51914e829b25d6d588d25b",
-            "decimals": 18,
             "description": "TWT / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -21150,8 +21327,8 @@
         "sourcePath": [
           {
             "address": "0x08e70777b982a58d23d05e3d7714f44837c06a21",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21174,8 +21351,8 @@
         "sourcePath": [
           {
             "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21198,8 +21375,8 @@
         "sourcePath": [
           {
             "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21226,8 +21403,8 @@
         "sourcePath": [
           {
             "address": "0x6b51ee3af70b350aaadc05f418502b330c5aad7c",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21250,8 +21427,8 @@
         "sourcePath": [
           {
             "address": "0xb89c0f93442c269271cb4e9acd10e81d3fc237ba",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21274,8 +21451,8 @@
         "sourcePath": [
           {
             "address": "0xa6efef98d9c4e9ff8193f80fbabf92ad92d50500",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21298,8 +21475,8 @@
         "sourcePath": [
           {
             "address": "0xab663d4a701229dff407eb4b45007921029072e9",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21322,14 +21499,14 @@
         "sourcePath": [
           {
             "address": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
-            "decimals": 8,
             "description": "ETH / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -21352,8 +21529,8 @@
         "sourcePath": [
           {
             "address": "0x6ac694f2d118a35e1984ae590b916108f4f9337f",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21376,8 +21553,8 @@
         "sourcePath": [
           {
             "address": "0x4fcbfe445396f31005b3fd2f6de2a986d6e2dcb5",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21400,8 +21577,8 @@
         "sourcePath": [
           {
             "address": "0x47f7a7f3486b08a019e0c10af969adc4b6e415cd",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21424,8 +21601,8 @@
         "sourcePath": [
           {
             "address": "0x5e06a5f48692e4fff376fdfca9e4c0183aaadcd1",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21450,8 +21627,8 @@
         "sourcePath": [
           {
             "address": "0x0afd33490fbcf537ede00f9cc4607230bbf65774",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21474,14 +21651,14 @@
         "sourcePath": [
           {
             "address": "0xe4df63bf89fd868a899f2422b030709fd79be921",
-            "decimals": 18,
             "description": "ETH / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0x0b6eac11aad4211ad686d1ece56c071e306bd29b",
-            "decimals": 18,
             "description": "ETH / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -21504,8 +21681,8 @@
         "sourcePath": [
           {
             "address": "0x17a5596df05c7bfb2280d5b9cccdaf711e957ed4",
-            "decimals": null,
             "description": "via WETH",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21532,8 +21709,8 @@
         "sourcePath": [
           {
             "address": "0xae847e81ff6dd2bdfb1fd563ccb4f848c74d2b70",
-            "decimals": null,
             "description": "via USDe",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21556,8 +21733,8 @@
         "sourcePath": [
           {
             "address": "0x4cd93dcd2e11835d06a45f7ef9f7225c249bb6db",
-            "decimals": null,
             "description": "via USDe",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21580,14 +21757,14 @@
         "sourcePath": [
           {
             "address": "0x37be050e75c7f0a80f0e8abbfc2c4ff826728caa",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0xd340fbf7f18fca1117f42552bfae7c7c0b19c05e",
-            "decimals": 8,
             "description": "USDC / USD",
+            "decimals": 8,
             "kind": "chainlink"
           }
         ],
@@ -21610,8 +21787,8 @@
         "sourcePath": [
           {
             "address": "0x51b83bbbdca078b2497c41c9f54616d1adbef86f",
-            "decimals": null,
             "description": "via USDe",
+            "decimals": null,
             "kind": "exchange-rate"
           }
         ],
@@ -21638,14 +21815,14 @@
         "sourcePath": [
           {
             "address": "0xb631f3cb6b3a5eebf72c97e30c377de061c6a87c",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xd21abb25bd2cbda43b1396ba1745eacfaa30a7d2",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -21668,8 +21845,8 @@
         "sourcePath": [
           {
             "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21688,12 +21865,12 @@
         "priceDescription": "UNKNOWN",
         "provider": "unknown",
         "rawDescription": null,
-        "source": "0x594810b741d136f1960141c0d8fb4a91be78a820",
+        "source": "0x1b2103441a0a108dad8848d8f5d790e4d402921f",
         "sourcePath": [
           {
-            "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
+            "address": "0x1b2103441a0a108dad8848d8f5d790e4d402921f",
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21716,8 +21893,8 @@
         "sourcePath": [
           {
             "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21744,14 +21921,14 @@
         "sourcePath": [
           {
             "address": "0xb631f3cb6b3a5eebf72c97e30c377de061c6a87c",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xd21abb25bd2cbda43b1396ba1745eacfaa30a7d2",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -21774,8 +21951,8 @@
         "sourcePath": [
           {
             "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21802,14 +21979,14 @@
         "sourcePath": [
           {
             "address": "0xb631f3cb6b3a5eebf72c97e30c377de061c6a87c",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xd21abb25bd2cbda43b1396ba1745eacfaa30a7d2",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -21832,8 +22009,8 @@
         "sourcePath": [
           {
             "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21856,8 +22033,8 @@
         "sourcePath": [
           {
             "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21880,8 +22057,8 @@
         "sourcePath": [
           {
             "address": "0x84b1c686a1cc5d43ab7fc7555eccf8483ab2462d",
-            "decimals": 18,
             "description": "lisUSD / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -21908,14 +22085,14 @@
         "sourcePath": [
           {
             "address": "0xb631f3cb6b3a5eebf72c97e30c377de061c6a87c",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "chainlink"
           },
           {
             "address": "0xd21abb25bd2cbda43b1396ba1745eacfaa30a7d2",
-            "decimals": 18,
             "description": "USDT / USD",
+            "decimals": 18,
             "kind": "unknown"
           }
         ],
@@ -21938,8 +22115,8 @@
         "sourcePath": [
           {
             "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -21962,14 +22139,14 @@
         "sourcePath": [
           {
             "address": "0xf4c5e535756d11994fcbb12ba8add0192d9b88be",
-            "decimals": 8,
             "description": "TRX / USD",
+            "decimals": 8,
             "kind": "chainlink"
           },
           {
             "address": "0x084eecf8f633b294dd1db3f28d52891e20a700a4",
-            "decimals": 8,
             "description": null,
+            "decimals": 8,
             "kind": "unknown"
           }
         ],
@@ -21992,8 +22169,8 @@
         "sourcePath": [
           {
             "address": "0x9e7377e194e41d63795907c92c3eb351a2eb0233",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],
@@ -22016,8 +22193,8 @@
         "sourcePath": [
           {
             "address": "0x594810b741d136f1960141c0d8fb4a91be78a820",
-            "decimals": null,
             "description": null,
+            "decimals": null,
             "kind": "unknown"
           }
         ],

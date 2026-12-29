@@ -2336,6 +2336,23 @@
       "source": null,
       "sourcePath": [],
       "underlyingAggregator": null
+    },
+    "77": {
+      "asset": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
+      "assetSymbol": "USDG",
+      "correctOracle": null,
+      "denominator": null,
+      "denominatorMatch": null,
+      "fixedRate": null,
+      "intendedPair": "USDG / USD",
+      "marketId": "77",
+      "oracle": "0xbfca44ab734e57dc823ca609a0714eec9ed06ca0",
+      "priceDescription": "UNKNOWN",
+      "provider": "dolomite-oracle",
+      "rawDescription": null,
+      "source": null,
+      "sourcePath": [],
+      "underlyingAggregator": null
     }
   },
   "80094": {
@@ -2392,12 +2409,12 @@
     },
     "3": {
       "asset": "0xfcbd14dc51f0a4d49d5e53c2e0950e0bc26d0dce",
-      "assetSymbol": "HONEY",
+      "assetSymbol": "BUSD",
       "correctOracle": null,
       "denominator": null,
       "denominatorMatch": null,
       "fixedRate": null,
-      "intendedPair": "HONEY / USD",
+      "intendedPair": "BUSD / USD",
       "marketId": "3",
       "oracle": "0xa150ef2d5827db283321d15d62d5d07fb41d636e",
       "priceDescription": "UNKNOWN",

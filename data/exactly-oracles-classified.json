@@ -22,13 +22,13 @@
           "kind": "chainlink"
         },
         {
-          "address": "0x0d110cc7876d73c3c4190324bcf4c59416bbd259",
+          "address": "0xc9aed1320c0c8698365057c82c44b7e2edf2227c",
           "description": null,
           "decimals": 8,
           "kind": "unknown"
         }
       ],
-      "underlyingAggregator": "0x0d110cc7876d73c3c4190324bcf4c59416bbd259"
+      "underlyingAggregator": "0xc9aed1320c0c8698365057c82c44b7e2edf2227c"
     },
     "0x6926b434cce9b5b7966ae1bfeef6d0a7dcf3a8bb": {
       "asset": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
@@ -52,13 +52,13 @@
           "kind": "chainlink"
         },
         {
-          "address": "0xd1cb03cc31caa72d34dba7ebe21897d9580c4af0",
+          "address": "0xdb5a1d830b72ce47b881c0093dbc9c6321091e78",
           "description": null,
           "decimals": 8,
           "kind": "unknown"
         }
       ],
-      "underlyingAggregator": "0xd1cb03cc31caa72d34dba7ebe21897d9580c4af0"
+      "underlyingAggregator": "0xdb5a1d830b72ce47b881c0093dbc9c6321091e78"
     },
     "0x6f748fd65d7c71949ba6641b3248c4c191f3b322": {
       "asset": "0x68f180fcce6836688e9084f035309e29bf0a2095",
@@ -82,13 +82,13 @@
           "kind": "chainlink"
         },
         {
-          "address": "0x65f2c716937fb44b2c28417a7afc2daccf1c2d61",
+          "address": "0x525a27268f0006b237bc21efd2d21499a6d1f729",
           "description": null,
           "decimals": 8,
           "kind": "unknown"
         }
       ],
-      "underlyingAggregator": "0x65f2c716937fb44b2c28417a7afc2daccf1c2d61"
+      "underlyingAggregator": "0x525a27268f0006b237bc21efd2d21499a6d1f729"
     },
     "0x81c9a7b55a4df39a9b7b5f781ec0e53539694873": {
       "asset": "0x7f5c764cbc14f9669b88837ca1490cca17c31607",
@@ -112,13 +112,13 @@
           "kind": "chainlink"
         },
         {
-          "address": "0xd1cb03cc31caa72d34dba7ebe21897d9580c4af0",
+          "address": "0xdb5a1d830b72ce47b881c0093dbc9c6321091e78",
           "description": null,
           "decimals": 8,
           "kind": "unknown"
         }
       ],
-      "underlyingAggregator": "0xd1cb03cc31caa72d34dba7ebe21897d9580c4af0"
+      "underlyingAggregator": "0xdb5a1d830b72ce47b881c0093dbc9c6321091e78"
     },
     "0xa430a427bd00210506589906a71b54d6c256cedb": {
       "asset": "0x4200000000000000000000000000000000000042",
@@ -142,13 +142,13 @@
           "kind": "chainlink"
         },
         {
-          "address": "0x4f6dfdfd4d68f68b2692e79f9e94796fc8015770",
+          "address": "0x07c15082440a5e435ba15fe9ab704daead84897a",
           "description": null,
           "decimals": 8,
           "kind": "unknown"
         }
       ],
-      "underlyingAggregator": "0x4f6dfdfd4d68f68b2692e79f9e94796fc8015770"
+      "underlyingAggregator": "0x07c15082440a5e435ba15fe9ab704daead84897a"
     },
     "0xc4d4500326981eacd020e20a81b1c479c161c7ef": {
       "asset": "0x4200000000000000000000000000000000000006",
@@ -172,13 +172,13 @@
           "kind": "chainlink"
         },
         {
-          "address": "0x02f5e9e9dcc66ba6392f6904d5fcf8625d9b19c9",
+          "address": "0x16c04812fa9db1d0236c3841dda8e86225bc3f3e",
           "description": null,
           "decimals": 8,
           "kind": "unknown"
         }
       ],
-      "underlyingAggregator": "0x02f5e9e9dcc66ba6392f6904d5fcf8625d9b19c9"
+      "underlyingAggregator": "0x16c04812fa9db1d0236c3841dda8e86225bc3f3e"
     }
   },
   "8453": {
@@ -204,13 +204,13 @@
           "kind": "chainlink"
         },
         {
-          "address": "0x92a7c3a57e17aff701c159c5480073b095100b62",
-          "description": null,
+          "address": "0xfa9ebd1fc381c5babb495bb53664ae9b6665e4e4",
+          "description": "XRP / USD",
           "decimals": 8,
-          "kind": "unknown"
+          "kind": "chainlink"
         }
       ],
-      "underlyingAggregator": "0x92a7c3a57e17aff701c159c5480073b095100b62"
+      "underlyingAggregator": "0xfa9ebd1fc381c5babb495bb53664ae9b6665e4e4"
     },
     "0x52ee5238e5676598551c8d2bbccb62c72fc3a0c4": {
       "asset": "0x4200000000000000000000000000000000000006",
@@ -234,13 +234,13 @@
           "kind": "chainlink"
         },
         {
-          "address": "0x1e0b2c3896338fbb201c4f0a27c6904801dca06b",
-          "description": null,
+          "address": "0x05c84a58fe042275b37db038baacd15f410c7bb0",
+          "description": "ETH / USD",
           "decimals": 8,
-          "kind": "unknown"
+          "kind": "chainlink"
         }
       ],
-      "underlyingAggregator": "0x1e0b2c3896338fbb201c4f0a27c6904801dca06b"
+      "underlyingAggregator": "0x05c84a58fe042275b37db038baacd15f410c7bb0"
     },
     "0x61edacb54aa8a689013682529df8914c87692e4b": {
       "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
@@ -264,13 +264,13 @@
           "kind": "chainlink"
         },
         {
-          "address": "0xe2f30af46dddddb7795995d615c828f722e2e6f0",
+          "address": "0x68be4c50235205ede361ac8244b1ee221cdda5e2",
           "description": null,
           "decimals": 8,
           "kind": "unknown"
         }
       ],
-      "underlyingAggregator": "0xe2f30af46dddddb7795995d615c828f722e2e6f0"
+      "underlyingAggregator": "0x68be4c50235205ede361ac8244b1ee221cdda5e2"
     },
     "0x8c2f35c8076bcb5d4b696bae11aca0ac0dd873e4": {
       "asset": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",

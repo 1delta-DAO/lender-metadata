@@ -138,31 +138,168 @@
         "fixedRate": null,
         "intendedPair": "cbBTC / USD",
         "isBase": false,
-        "oracle": "0x8df378453ff9deffa513367cdf9b3b53726303e9",
+        "oracle": "0x8c74b2811d2f1ad65517adb5c65773c1e520ed2f",
         "priceDescription": "cbBTC / USD",
         "provider": "chainlink",
-        "rawDescription": "cbBTC / USD",
+        "rawDescription": "cbBTC / USD SVR price feed",
         "sourcePath": [
           {
-            "address": "0x8df378453ff9deffa513367cdf9b3b53726303e9",
+            "address": "0x8c74b2811d2f1ad65517adb5c65773c1e520ed2f",
             "description": "cbBTC / USD",
             "decimals": 8,
             "kind": "chainlink"
           },
           {
-            "address": "0x07da0e54543a844a80abe69c8a12f22b3aa59f9d",
-            "description": "cbBTC / USD",
+            "address": "0x2231aedef63bef7f32fa1cec5851c5cd72746263",
+            "description": "CBBTC / USD",
+            "decimals": 18,
+            "kind": "chainlink"
+          },
+          {
+            "address": "0x3f335b20039774a46eaa7d33d762a2f3a1184fd1",
+            "description": "CBBTC / USD",
+            "decimals": 18,
+            "kind": "unknown"
+          }
+        ],
+        "underlyingAggregator": "0x3f335b20039774a46eaa7d33d762a2f3a1184fd1"
+      }
+    }
+  },
+  "COMPOUND_V3_INSTITUTIONAL_USDC": {
+    "1": {
+      "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": {
+        "asset": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "assetSymbol": "WBTC",
+        "correctOracle": true,
+        "denominator": "USD",
+        "denominatorMatch": true,
+        "fixedRate": null,
+        "intendedPair": "WBTC / USD",
+        "isBase": false,
+        "oracle": "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+        "priceDescription": "WBTC / USD",
+        "provider": "compound-wrapper",
+        "rawDescription": "Custom price feed for WBTC / USD",
+        "sourcePath": [
+          {
+            "address": "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+            "description": "WBTC / USD",
+            "decimals": 8,
+            "kind": "compound-wrapper"
+          }
+        ],
+        "underlyingAggregator": null
+      },
+      "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0": {
+        "asset": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "assetSymbol": "wstETH",
+        "correctOracle": true,
+        "denominator": "USD",
+        "denominatorMatch": true,
+        "fixedRate": null,
+        "intendedPair": "wstETH / USD",
+        "isBase": false,
+        "oracle": "0xa2699232b341881b1ed85d91592b7c259e029acf",
+        "priceDescription": "wstETH / USD",
+        "provider": "chainlink",
+        "rawDescription": "wstETH / USD CAPO SVR Price Feed",
+        "sourcePath": [
+          {
+            "address": "0xa2699232b341881b1ed85d91592b7c259e029acf",
+            "description": "wstETH / USD",
+            "decimals": 8,
+            "kind": "chainlink"
+          }
+        ],
+        "underlyingAggregator": null
+      },
+      "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
+        "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "assetSymbol": "USDC",
+        "correctOracle": true,
+        "denominator": "USD",
+        "denominatorMatch": true,
+        "fixedRate": null,
+        "intendedPair": "USDC / USD",
+        "isBase": true,
+        "oracle": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+        "priceDescription": "USDC / USD",
+        "provider": "chainlink",
+        "rawDescription": "USDC / USD",
+        "sourcePath": [
+          {
+            "address": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+            "description": "USDC / USD",
             "decimals": 8,
             "kind": "chainlink"
           },
           {
-            "address": "0x51ce3091cf646587e02cad83b580992f8723e718",
+            "address": "0x54bcc589d9743e521c64233706fc8cb36d275b07",
             "description": null,
             "decimals": 8,
             "kind": "unknown"
           }
         ],
-        "underlyingAggregator": "0x51ce3091cf646587e02cad83b580992f8723e718"
+        "underlyingAggregator": "0x54bcc589d9743e521c64233706fc8cb36d275b07"
+      },
+      "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": {
+        "asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "assetSymbol": "WETH",
+        "correctOracle": true,
+        "denominator": "USD",
+        "denominatorMatch": true,
+        "fixedRate": null,
+        "intendedPair": "WETH / USD",
+        "isBase": false,
+        "oracle": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+        "priceDescription": "ETH / USD",
+        "provider": "chainlink",
+        "rawDescription": "ETH / USD",
+        "sourcePath": [
+          {
+            "address": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+            "description": "ETH / USD",
+            "decimals": 8,
+            "kind": "chainlink"
+          },
+          {
+            "address": "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+            "description": "ETH / USD",
+            "decimals": 8,
+            "kind": "chainlink"
+          }
+        ],
+        "underlyingAggregator": "0xad88fc1a810379ef4efbf2d97ede57e306178e5a"
+      },
+      "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": {
+        "asset": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "assetSymbol": "cbBTC",
+        "correctOracle": true,
+        "denominator": "USD",
+        "denominatorMatch": true,
+        "fixedRate": null,
+        "intendedPair": "cbBTC / USD",
+        "isBase": false,
+        "oracle": "0x50c1008722ffa2d3170f3ba5cb9e7c0238bfa2a9",
+        "priceDescription": "CBBTC / USD",
+        "provider": "chainlink",
+        "rawDescription": "CBBTC / USD",
+        "sourcePath": [
+          {
+            "address": "0x50c1008722ffa2d3170f3ba5cb9e7c0238bfa2a9",
+            "description": "CBBTC / USD",
+            "decimals": 8,
+            "kind": "chainlink"
+          },
+          {
+            "address": "0x305f1d140768df6d5e3cf7c696c384fd839a2ef8",
+            "description": "CBBTC / USD",
+            "decimals": 8,
+            "kind": "chainlink"
+          }
+        ],
+        "underlyingAggregator": "0x305f1d140768df6d5e3cf7c696c384fd839a2ef8"
       }
     }
   },
@@ -488,13 +625,13 @@
             "kind": "chainlink"
           },
           {
-            "address": "0xc9e1a09622afdb659913fefe800feae5dbbfe9d7",
+            "address": "0x54bcc589d9743e521c64233706fc8cb36d275b07",
             "description": null,
             "decimals": 8,
             "kind": "unknown"
           }
         ],
-        "underlyingAggregator": "0xc9e1a09622afdb659913fefe800feae5dbbfe9d7"
+        "underlyingAggregator": "0x54bcc589d9743e521c64233706fc8cb36d275b07"
       },
       "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7": {
         "asset": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
@@ -2754,13 +2891,13 @@
             "kind": "chainlink"
           },
           {
-            "address": "0x0d5f4aadf3fde31bbb55db5f42c080f18ad54df5",
+            "address": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3",
             "description": null,
             "decimals": 8,
             "kind": "unknown"
           }
         ],
-        "underlyingAggregator": "0x0d5f4aadf3fde31bbb55db5f42c080f18ad54df5"
+        "underlyingAggregator": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3"
       }
     },
     "10": {
@@ -3453,37 +3590,25 @@
       "0xf469fbd2abcd6b9de8e169d128226c0fc90a012e": {
         "asset": "0xf469fbd2abcd6b9de8e169d128226c0fc90a012e",
         "assetSymbol": "pumpBTC",
-        "correctOracle": true,
-        "denominator": "BTC",
-        "denominatorMatch": true,
-        "fixedRate": null,
+        "correctOracle": null,
+        "denominator": null,
+        "denominatorMatch": null,
+        "fixedRate": true,
         "intendedPair": "pumpBTC / BTC",
         "isBase": false,
-        "oracle": "0x351a133fd850ea81ed8a782016e308acbaddec91",
-        "priceDescription": "PumpBTC / BTC",
-        "provider": "exchange-rate",
-        "rawDescription": "PumpBTC / BTC Exchange Rate",
+        "oracle": "0x7badab7109afbbf48ecd8d6498caacd2630b45b9",
+        "priceDescription": "UNKNOWN",
+        "provider": "constant",
+        "rawDescription": "Constant price feed",
         "sourcePath": [
           {
-            "address": "0x351a133fd850ea81ed8a782016e308acbaddec91",
-            "description": "PumpBTC / BTC",
+            "address": "0x7badab7109afbbf48ecd8d6498caacd2630b45b9",
+            "description": "Constant price feed",
             "decimals": 8,
-            "kind": "exchange-rate"
-          },
-          {
-            "address": "0x6ce4ef3689f26edd40ed3ccbe3cc29dab62c915f",
-            "description": "PumpBTC / BTC",
-            "decimals": 18,
-            "kind": "exchange-rate"
-          },
-          {
-            "address": "0x918c6cde1cdd940934820b8fa3a2c8b26a60736c",
-            "description": null,
-            "decimals": 18,
-            "kind": "unknown"
+            "kind": "constant"
           }
         ],
-        "underlyingAggregator": "0x918c6cde1cdd940934820b8fa3a2c8b26a60736c"
+        "underlyingAggregator": null
       }
     }
   },
@@ -4303,22 +4428,22 @@
       "0xc3eacf0612346366db554c991d7858716db09f58": {
         "asset": "0xc3eacf0612346366db554c991d7858716db09f58",
         "assetSymbol": "rsETH",
-        "correctOracle": true,
-        "denominator": "ETH",
-        "denominatorMatch": true,
-        "fixedRate": null,
+        "correctOracle": null,
+        "denominator": null,
+        "denominatorMatch": null,
+        "fixedRate": true,
         "intendedPair": "rsETH / ETH",
         "isBase": false,
-        "oracle": "0x0090a563c4832e4e519f5f054483519b1a83c8c3",
-        "priceDescription": "rsETH / ETH",
-        "provider": "chainlink",
-        "rawDescription": "rsETH / ETH CAPO Price Feed",
+        "oracle": "0x3fb418b74ec30bc3e940221f58a04e16afc6378b",
+        "priceDescription": "UNKNOWN",
+        "provider": "constant",
+        "rawDescription": "Constant price feed",
         "sourcePath": [
           {
-            "address": "0x0090a563c4832e4e519f5f054483519b1a83c8c3",
-            "description": "rsETH / ETH",
+            "address": "0x3fb418b74ec30bc3e940221f58a04e16afc6378b",
+            "description": "Constant price feed",
             "decimals": 8,
-            "kind": "chainlink"
+            "kind": "constant"
           }
         ],
         "underlyingAggregator": null
@@ -4607,14 +4732,14 @@
         "fixedRate": null,
         "intendedPair": "cbBTC / ETH",
         "isBase": false,
-        "oracle": "0xc4a9fff2152fe11fbb40f059100ce1271a330c51",
-        "priceDescription": "cBBTC / ETH",
+        "oracle": "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+        "priceDescription": "cbBTC / ETH",
         "provider": "composite",
-        "rawDescription": "cBBTC / ETH SVR price feed",
+        "rawDescription": "cbBTC / ETH SVR price feed",
         "sourcePath": [
           {
-            "address": "0xc4a9fff2152fe11fbb40f059100ce1271a330c51",
-            "description": "cBBTC / ETH",
+            "address": "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+            "description": "cbBTC / ETH",
             "decimals": 8,
             "kind": "composite"
           }
@@ -4979,19 +5104,31 @@
         "fixedRate": null,
         "intendedPair": "wrsETH / ETH",
         "isBase": false,
-        "oracle": "0x8d50b433c0dcf3636c29695122464df5deb37edc",
+        "oracle": "0x9feac5a70435ef209f4013d46945ac1d4cba9397",
         "priceDescription": "wrsETH / ETH",
         "provider": "chainlink",
-        "rawDescription": "wrsETH / ETH CAPO Price Feed",
+        "rawDescription": "wrsETH / ETH price feed",
         "sourcePath": [
           {
-            "address": "0x8d50b433c0dcf3636c29695122464df5deb37edc",
+            "address": "0x9feac5a70435ef209f4013d46945ac1d4cba9397",
             "description": "wrsETH / ETH",
             "decimals": 8,
             "kind": "chainlink"
+          },
+          {
+            "address": "0xeedf0b095b5dfe75f3881cb26c19da209a27463a",
+            "description": "wrsETH / ETH",
+            "decimals": 18,
+            "kind": "exchange-rate"
+          },
+          {
+            "address": "0x92b4b8511059ade8e1b8145ca66c9eeed8323263",
+            "description": null,
+            "decimals": 18,
+            "kind": "unknown"
           }
         ],
-        "underlyingAggregator": null
+        "underlyingAggregator": "0x92b4b8511059ade8e1b8145ca66c9eeed8323263"
       },
       "0xe5d7c2a44ffddf6b295a15c148167daaaf5cf34f": {
         "asset": "0xe5d7c2a44ffddf6b295a15c148167daaaf5cf34f",

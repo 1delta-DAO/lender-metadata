@@ -145,6 +145,35 @@
       "underlyingAggregator": null,
       "version": "v2"
     },
+    "0x0742f7afcafa4ad3a7f296635de610f6cad67c99": {
+      "configuredPair": "wsyb-cbBTC / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0x547a29629c8dc1e5b8df56d5a40a24994e3f219f",
+      "intendedPair": "wsyb-cbBTC / crvUSD",
+      "market": "wsyb-cbBTC-crvUSD",
+      "maxLtvOracle": "0x1bfa2d5a4c79d4eedf9effe7f6dfb5dc399c6c8f",
+      "numeraire": "crvUSD",
+      "priceDescription": "wsyb-cbBTC / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0x0742f7afcafa4ad3a7f296635de610f6cad67c99",
+      "solvencyOracle": "0x1bfa2d5a4c79d4eedf9effe7f6dfb5dc399c6c8f",
+      "sourcePath": [
+        {
+          "address": "0x547a29629c8dc1e5b8df56d5a40a24994e3f219f",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xfc6317c2d3279e13bf39da20c8fd5d77078d19f5",
+      "tokenSymbol": "wsyb-cbBTC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
     "0x07fbd3b04f5f9a310f89c8f28cd2a9ef8290f4aa": {
       "configuredPair": "siUSD / USDC",
       "correctOracle": true,
@@ -635,6 +664,35 @@
       ],
       "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "tokenSymbol": "USDC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0x1d735e653cd510d2945a618078d8746083ac922f": {
+      "configuredPair": "yb-cbBTC / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0xfc80a4570c04b060ef73f8a59195e909f863912b",
+      "intendedPair": "yb-cbBTC / crvUSD",
+      "market": "yb-cbBTC-crvUSD",
+      "maxLtvOracle": "0x746c1a9a34986948992df4961ffe92ae3076a340",
+      "numeraire": "crvUSD",
+      "priceDescription": "yb-cbBTC / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0x1d735e653cd510d2945a618078d8746083ac922f",
+      "solvencyOracle": "0x746c1a9a34986948992df4961ffe92ae3076a340",
+      "sourcePath": [
+        {
+          "address": "0xfc80a4570c04b060ef73f8a59195e909f863912b",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x722fc3640ba007c3e9867ccdb0dca59f2e2f29f9",
+      "tokenSymbol": "yb-cbBTC",
       "underlyingAggregator": null,
       "version": "v3"
     },
@@ -1331,6 +1389,35 @@
       ],
       "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "tokenSymbol": "USDC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0x3314afc9a584ebe20f5e957183f3fa5c6912a075": {
+      "configuredPair": "yb-cbBTC / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0xfc80a4570c04b060ef73f8a59195e909f863912b",
+      "intendedPair": "yb-cbBTC / crvUSD",
+      "market": "yb-cbBTC-crvUSD",
+      "maxLtvOracle": "0x746c1a9a34986948992df4961ffe92ae3076a340",
+      "numeraire": "crvUSD",
+      "priceDescription": "yb-cbBTC / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0x3314afc9a584ebe20f5e957183f3fa5c6912a075",
+      "solvencyOracle": "0x746c1a9a34986948992df4961ffe92ae3076a340",
+      "sourcePath": [
+        {
+          "address": "0xfc80a4570c04b060ef73f8a59195e909f863912b",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x722fc3640ba007c3e9867ccdb0dca59f2e2f29f9",
+      "tokenSymbol": "yb-cbBTC",
       "underlyingAggregator": null,
       "version": "v3"
     },
@@ -2900,6 +2987,64 @@
       "underlyingAggregator": null,
       "version": "v2"
     },
+    "0x7448798c55c24b1fdc4b2a159750c261ba12bfc9": {
+      "configuredPair": "yb-cbBTC / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": null,
+      "intendedPair": "yb-cbBTC / crvUSD",
+      "market": "yb-cbBTC-crvUSD",
+      "maxLtvOracle": "0xf4d9c21bbd7ab13caed14cd51f6337b605805c62",
+      "numeraire": "crvUSD",
+      "priceDescription": "yb-cbBTC / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0x7448798c55c24b1fdc4b2a159750c261ba12bfc9",
+      "solvencyOracle": "0xf4d9c21bbd7ab13caed14cd51f6337b605805c62",
+      "sourcePath": [
+        {
+          "address": "0xf4d9c21bbd7ab13caed14cd51f6337b605805c62",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x722fc3640ba007c3e9867ccdb0dca59f2e2f29f9",
+      "tokenSymbol": "yb-cbBTC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0x74c2cfc65b98303d6957a460bf151e1f1606bc48": {
+      "configuredPair": "wsyb-WETH / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0xa38ab6007c158f2f23112a2e9d4134f2f4fd956a",
+      "intendedPair": "wsyb-WETH / crvUSD",
+      "market": "wsyb-WETH-crvUSD",
+      "maxLtvOracle": "0x97cfc790f79f5163fa2e062793c9b8bdc9ab6822",
+      "numeraire": "crvUSD",
+      "priceDescription": "wsyb-WETH / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0x74c2cfc65b98303d6957a460bf151e1f1606bc48",
+      "solvencyOracle": "0x97cfc790f79f5163fa2e062793c9b8bdc9ab6822",
+      "sourcePath": [
+        {
+          "address": "0xa38ab6007c158f2f23112a2e9d4134f2f4fd956a",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x7ca3231ddd67b8eebc94fa7f75e07a2cd59ef56f",
+      "tokenSymbol": "wsyb-WETH",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
     "0x751ab1285d93bb33b8e84629459b254bbe049686": {
       "configuredPair": "PENDLE-LPT-WRAPPED / SVA8D",
       "correctOracle": true,
@@ -3364,6 +3509,35 @@
       "underlyingAggregator": null,
       "version": "v2"
     },
+    "0x848b59bc0f87ce48361f21bee26da83424dca048": {
+      "configuredPair": "yb-WETH / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0xaaa57cc2ec80fc3a2b545dcba1bbce1db7899f33",
+      "intendedPair": "yb-WETH / crvUSD",
+      "market": "yb-WETH-crvUSD",
+      "maxLtvOracle": "0x8d18463619397e43c947582f7a33fccd32c6738a",
+      "numeraire": "crvUSD",
+      "priceDescription": "yb-WETH / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0x848b59bc0f87ce48361f21bee26da83424dca048",
+      "solvencyOracle": "0x8d18463619397e43c947582f7a33fccd32c6738a",
+      "sourcePath": [
+        {
+          "address": "0xaaa57cc2ec80fc3a2b545dcba1bbce1db7899f33",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x2b9c9f3bdceb5d8e36a4704f08a78fca53343cea",
+      "tokenSymbol": "yb-WETH",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
     "0x86cd464afa52c8aa07137fe437b0afdbd2d8c680": {
       "configuredPair": "USDC / USDC",
       "correctOracle": true,
@@ -3421,6 +3595,35 @@
       "tokenSymbol": "slvlUSD",
       "underlyingAggregator": null,
       "version": "v2"
+    },
+    "0x8b3f7dc8f76e0883c24daaaf7a4da43212c116f4": {
+      "configuredPair": "wsyb-WETH / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": null,
+      "intendedPair": "wsyb-WETH / crvUSD",
+      "market": "wsyb-WETH-crvUSD",
+      "maxLtvOracle": "0x3fd3e6817f4b12605b6cf890b661848bf4464113",
+      "numeraire": "crvUSD",
+      "priceDescription": "wsyb-WETH / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0x8b3f7dc8f76e0883c24daaaf7a4da43212c116f4",
+      "solvencyOracle": "0x3fd3e6817f4b12605b6cf890b661848bf4464113",
+      "sourcePath": [
+        {
+          "address": "0x3fd3e6817f4b12605b6cf890b661848bf4464113",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x7ca3231ddd67b8eebc94fa7f75e07a2cd59ef56f",
+      "tokenSymbol": "wsyb-WETH",
+      "underlyingAggregator": null,
+      "version": "v3"
     },
     "0x8c6564ad2f1728a0e024dbdbfe8108680b909008": {
       "configuredPair": "USDC / SVA8D",
@@ -3682,6 +3885,35 @@
       "tokenSymbol": "PT-xUSD-25SEP2025",
       "underlyingAggregator": null,
       "version": "v2"
+    },
+    "0x983d9a5527d6eb92603e125b1ecc59190e380c8a": {
+      "configuredPair": "wsyb-cbBTC / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": null,
+      "intendedPair": "wsyb-cbBTC / crvUSD",
+      "market": "wsyb-cbBTC-crvUSD",
+      "maxLtvOracle": "0x7b1877f88a2638fd13fa666d42ece14e1835a051",
+      "numeraire": "crvUSD",
+      "priceDescription": "wsyb-cbBTC / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0x983d9a5527d6eb92603e125b1ecc59190e380c8a",
+      "solvencyOracle": "0x7b1877f88a2638fd13fa666d42ece14e1835a051",
+      "sourcePath": [
+        {
+          "address": "0x7b1877f88a2638fd13fa666d42ece14e1835a051",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xfc6317c2d3279e13bf39da20c8fd5d77078d19f5",
+      "tokenSymbol": "wsyb-cbBTC",
+      "underlyingAggregator": null,
+      "version": "v3"
     },
     "0x98a631fe0427e6b32a52f1fbbe3a2c735e3676f3": {
       "configuredPair": "USDC / SVA8D",
@@ -4002,6 +4234,35 @@
       "underlyingAggregator": null,
       "version": "v3"
     },
+    "0xa189ad3e3953c8b0646e35a32c7832ed32758ff9": {
+      "configuredPair": "wsyb-cbBTC / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": null,
+      "intendedPair": "wsyb-cbBTC / crvUSD",
+      "market": "wsyb-cbBTC-crvUSD",
+      "maxLtvOracle": "0x7b1877f88a2638fd13fa666d42ece14e1835a051",
+      "numeraire": "crvUSD",
+      "priceDescription": "wsyb-cbBTC / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xa189ad3e3953c8b0646e35a32c7832ed32758ff9",
+      "solvencyOracle": "0x7b1877f88a2638fd13fa666d42ece14e1835a051",
+      "sourcePath": [
+        {
+          "address": "0x7b1877f88a2638fd13fa666d42ece14e1835a051",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xfc6317c2d3279e13bf39da20c8fd5d77078d19f5",
+      "tokenSymbol": "wsyb-cbBTC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
     "0xa1be362167103bd7c8b414897fd76c240fcf3537": {
       "configuredPair": "USDC / SVA8D",
       "correctOracle": true,
@@ -4144,6 +4405,35 @@
       ],
       "token": "0x722fc3640ba007c3e9867ccdb0dca59f2e2f29f9",
       "tokenSymbol": "yb-cbBTC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0xac7bb50615fbeeff6e7eb8f357d52f83cb980634": {
+      "configuredPair": "wsyb-WETH / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0xa38ab6007c158f2f23112a2e9d4134f2f4fd956a",
+      "intendedPair": "wsyb-WETH / crvUSD",
+      "market": "wsyb-WETH-crvUSD",
+      "maxLtvOracle": "0x97cfc790f79f5163fa2e062793c9b8bdc9ab6822",
+      "numeraire": "crvUSD",
+      "priceDescription": "wsyb-WETH / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xac7bb50615fbeeff6e7eb8f357d52f83cb980634",
+      "solvencyOracle": "0x97cfc790f79f5163fa2e062793c9b8bdc9ab6822",
+      "sourcePath": [
+        {
+          "address": "0xa38ab6007c158f2f23112a2e9d4134f2f4fd956a",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x7ca3231ddd67b8eebc94fa7f75e07a2cd59ef56f",
+      "tokenSymbol": "wsyb-WETH",
       "underlyingAggregator": null,
       "version": "v3"
     },
@@ -4930,6 +5220,35 @@
       "underlyingAggregator": null,
       "version": "v3"
     },
+    "0xd08d3916a48cfc0b805b0796d1d89677031da12e": {
+      "configuredPair": "yb-WETH / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": null,
+      "intendedPair": "yb-WETH / crvUSD",
+      "market": "yb-WETH-crvUSD",
+      "maxLtvOracle": "0xa8f7af5bc0e8568b2b6774a4a9564c22e5518e6f",
+      "numeraire": "crvUSD",
+      "priceDescription": "yb-WETH / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xd08d3916a48cfc0b805b0796d1d89677031da12e",
+      "solvencyOracle": "0xa8f7af5bc0e8568b2b6774a4a9564c22e5518e6f",
+      "sourcePath": [
+        {
+          "address": "0xa8f7af5bc0e8568b2b6774a4a9564c22e5518e6f",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x2b9c9f3bdceb5d8e36a4704f08a78fca53343cea",
+      "tokenSymbol": "yb-WETH",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
     "0xd294a37a72bac84dfe3548c3e5cbd64e6db704f5": {
       "configuredPair": "PT-savUSD-14MAY2026 / SVA8D",
       "correctOracle": true,
@@ -5161,6 +5480,35 @@
       "tokenSymbol": "weETH",
       "underlyingAggregator": null,
       "version": "v2"
+    },
+    "0xdd7771c92742cc38b11a6d733951912aa716ea1f": {
+      "configuredPair": "yb-cbBTC / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": null,
+      "intendedPair": "yb-cbBTC / crvUSD",
+      "market": "yb-cbBTC-crvUSD",
+      "maxLtvOracle": "0xf4d9c21bbd7ab13caed14cd51f6337b605805c62",
+      "numeraire": "crvUSD",
+      "priceDescription": "yb-cbBTC / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xdd7771c92742cc38b11a6d733951912aa716ea1f",
+      "solvencyOracle": "0xf4d9c21bbd7ab13caed14cd51f6337b605805c62",
+      "sourcePath": [
+        {
+          "address": "0xf4d9c21bbd7ab13caed14cd51f6337b605805c62",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x722fc3640ba007c3e9867ccdb0dca59f2e2f29f9",
+      "tokenSymbol": "yb-cbBTC",
+      "underlyingAggregator": null,
+      "version": "v3"
     },
     "0xdf539fc31b03c095039a2baed157d671867b46ba": {
       "configuredPair": "PT-eUSDE-14AUG2025 / USDC",
@@ -5423,6 +5771,35 @@
       "underlyingAggregator": null,
       "version": "v2"
     },
+    "0xe7ed4a2282e220064f9c22c40f88951612d13129": {
+      "configuredPair": "wsyb-WETH / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": null,
+      "intendedPair": "wsyb-WETH / crvUSD",
+      "market": "wsyb-WETH-crvUSD",
+      "maxLtvOracle": "0x3fd3e6817f4b12605b6cf890b661848bf4464113",
+      "numeraire": "crvUSD",
+      "priceDescription": "wsyb-WETH / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xe7ed4a2282e220064f9c22c40f88951612d13129",
+      "solvencyOracle": "0x3fd3e6817f4b12605b6cf890b661848bf4464113",
+      "sourcePath": [
+        {
+          "address": "0x3fd3e6817f4b12605b6cf890b661848bf4464113",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x7ca3231ddd67b8eebc94fa7f75e07a2cd59ef56f",
+      "tokenSymbol": "wsyb-WETH",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
     "0xe81e1844d48b8fd43a0a569c51510cf09b1ebd2e": {
       "configuredPair": "USDC / USDC",
       "correctOracle": true,
@@ -5451,6 +5828,35 @@
       "tokenSymbol": "USDC",
       "underlyingAggregator": null,
       "version": "v2"
+    },
+    "0xe88589a376e217f0f6c94975313b40a491d65eb5": {
+      "configuredPair": "wsyb-cbBTC / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0x547a29629c8dc1e5b8df56d5a40a24994e3f219f",
+      "intendedPair": "wsyb-cbBTC / crvUSD",
+      "market": "wsyb-cbBTC-crvUSD",
+      "maxLtvOracle": "0x1bfa2d5a4c79d4eedf9effe7f6dfb5dc399c6c8f",
+      "numeraire": "crvUSD",
+      "priceDescription": "wsyb-cbBTC / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xe88589a376e217f0f6c94975313b40a491d65eb5",
+      "solvencyOracle": "0x1bfa2d5a4c79d4eedf9effe7f6dfb5dc399c6c8f",
+      "sourcePath": [
+        {
+          "address": "0x547a29629c8dc1e5b8df56d5a40a24994e3f219f",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xfc6317c2d3279e13bf39da20c8fd5d77078d19f5",
+      "tokenSymbol": "wsyb-cbBTC",
+      "underlyingAggregator": null,
+      "version": "v3"
     },
     "0xe8b5d7fa42bf186e6cb7c97bd10a44f4e9852fd8": {
       "configuredPair": "wsyb-cbBTC / cbBTC",
@@ -5481,6 +5887,35 @@
       "underlyingAggregator": null,
       "version": "v3"
     },
+    "0xea728eefb9a0ee928b474eae1a1a785b28028612": {
+      "configuredPair": "yb-WETH / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": null,
+      "intendedPair": "yb-WETH / crvUSD",
+      "market": "yb-WETH-crvUSD",
+      "maxLtvOracle": "0xa8f7af5bc0e8568b2b6774a4a9564c22e5518e6f",
+      "numeraire": "crvUSD",
+      "priceDescription": "yb-WETH / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xea728eefb9a0ee928b474eae1a1a785b28028612",
+      "solvencyOracle": "0xa8f7af5bc0e8568b2b6774a4a9564c22e5518e6f",
+      "sourcePath": [
+        {
+          "address": "0xa8f7af5bc0e8568b2b6774a4a9564c22e5518e6f",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x2b9c9f3bdceb5d8e36a4704f08a78fca53343cea",
+      "tokenSymbol": "yb-WETH",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
     "0xec9ff453634f29729083ae11e87dcba39f7ddaa2": {
       "configuredPair": "yb-cbBTC / cbBTC",
       "correctOracle": true,
@@ -5507,6 +5942,35 @@
       ],
       "token": "0x722fc3640ba007c3e9867ccdb0dca59f2e2f29f9",
       "tokenSymbol": "yb-cbBTC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0xef051efdc9d6517ea88a823ebecfbecdeb2f7db9": {
+      "configuredPair": "yb-WETH / crvUSD",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0xaaa57cc2ec80fc3a2b545dcba1bbce1db7899f33",
+      "intendedPair": "yb-WETH / crvUSD",
+      "market": "yb-WETH-crvUSD",
+      "maxLtvOracle": "0x8d18463619397e43c947582f7a33fccd32c6738a",
+      "numeraire": "crvUSD",
+      "priceDescription": "yb-WETH / crvUSD",
+      "provider": "silo-oracle",
+      "quoteToken": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xef051efdc9d6517ea88a823ebecfbecdeb2f7db9",
+      "solvencyOracle": "0x8d18463619397e43c947582f7a33fccd32c6738a",
+      "sourcePath": [
+        {
+          "address": "0xaaa57cc2ec80fc3a2b545dcba1bbce1db7899f33",
+          "description": null,
+          "decimals": null,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x2b9c9f3bdceb5d8e36a4704f08a78fca53343cea",
+      "tokenSymbol": "yb-WETH",
       "underlyingAggregator": null,
       "version": "v3"
     },
@@ -6007,14 +6471,14 @@
   "50": {
     "0x00fcf6d60aa804f485cd99a9cae3a7a2793704ca": {
       "configuredPair": "ynRWAx / USDC",
-      "correctOracle": true,
-      "denominatorMatch": true,
+      "correctOracle": null,
+      "denominatorMatch": null,
       "innerOracle": "0xc9461ac9816e019ff0e80356438affe4b8ae1f0c",
       "intendedPair": "ynRWAx / USDC",
       "market": "ynRWAx-USDC",
       "maxLtvOracle": "0x3950da31597ee487243d592cd7d32fe222df0b03",
       "numeraire": "USDC",
-      "priceDescription": "ynRWAx / USDC",
+      "priceDescription": "UNKNOWN",
       "provider": "Silo Oracle",
       "quoteToken": "0xfa2958cb79b0491cc627c1557f441ef849ca8eb1",
       "sameOracle": true,
@@ -6210,14 +6674,14 @@
     },
     "0x66a4c6a0facc520bdad6dd500d4bed495cc38240": {
       "configuredPair": "ynRWAx / USDC",
-      "correctOracle": true,
-      "denominatorMatch": true,
+      "correctOracle": null,
+      "denominatorMatch": null,
       "innerOracle": "0x14797ef82c71e9c058bacb2272da77546bd3c30a",
       "intendedPair": "ynRWAx / USDC",
       "market": "ynRWAx-USDC",
       "maxLtvOracle": "0x28e8564115dc922e29c6039f1fa223bf0a9516af",
       "numeraire": "USDC",
-      "priceDescription": "ynRWAx / USDC",
+      "priceDescription": "UNKNOWN",
       "provider": "Silo Oracle",
       "quoteToken": "0xfa2958cb79b0491cc627c1557f441ef849ca8eb1",
       "sameOracle": true,
@@ -6939,14 +7403,14 @@
     },
     "0x6ac3b234a7e918423a9e4768655515bb942535de": {
       "configuredPair": "USSD / USD",
-      "correctOracle": true,
-      "denominatorMatch": true,
+      "correctOracle": null,
+      "denominatorMatch": null,
       "innerOracle": "0xba1de60f5118befb594315c6e2a051f6a5bea704",
       "intendedPair": "USSD / USD",
       "market": "wS-USSD",
       "maxLtvOracle": "0x6ed3d6606da349093c4edca34acf34d9bac5a566",
       "numeraire": "USD",
-      "priceDescription": "USSD / USD",
+      "priceDescription": "UNKNOWN",
       "provider": "Silo Oracle",
       "quoteToken": "0xb477131cf512fe4d2f46888b7a352763a168a30c",
       "sameOracle": true,
@@ -7284,6 +7748,298 @@
       "tokenSymbol": "S",
       "underlyingAggregator": null,
       "version": "v2"
+    }
+  },
+  "1672": {
+    "0x0477a7b435aac99ab51a6890ebe42d85ce5a8d71": {
+      "configuredPair": "stPROS / WPROS",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0x4c4ca210805c7b4badaa77d86c616051c183643a",
+      "intendedPair": "stPROS / WPROS",
+      "market": "stPROS-WPROS",
+      "maxLtvOracle": "0x8a5e82cea438ad0de9af226a6906652545aa693f",
+      "numeraire": "WPROS",
+      "priceDescription": "stPROS / WPROS",
+      "provider": "Silo Oracle",
+      "quoteToken": "0x52c48d4213107b20bc583832b0d951fb9ca8f0b0",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0x0477a7b435aac99ab51a6890ebe42d85ce5a8d71",
+      "solvencyOracle": "0x8a5e82cea438ad0de9af226a6906652545aa693f",
+      "sourcePath": [
+        {
+          "address": "0x4c4ca210805c7b4badaa77d86c616051c183643a",
+          "description": "Silo Oracle",
+          "decimals": 18,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0x6b0a44c64190279f7034b77c13a566e914fe5ec4",
+      "tokenSymbol": "stPROS",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0x157849a7d6e6827118cdf519f6e40d575e268d31": {
+      "configuredPair": "USDC / USDC",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": null,
+      "intendedPair": "USDC / USDC",
+      "market": "APC3M-USDC",
+      "maxLtvOracle": "0xd4d7c169354045256492c2c5a854593f93703050",
+      "numeraire": "USDC",
+      "priceDescription": "USDC / USDC",
+      "provider": "Silo Oracle",
+      "quoteToken": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "sameOracle": true,
+      "side": "silo1",
+      "silo": "0x157849a7d6e6827118cdf519f6e40d575e268d31",
+      "solvencyOracle": "0xd4d7c169354045256492c2c5a854593f93703050",
+      "sourcePath": [
+        {
+          "address": "0xd4d7c169354045256492c2c5a854593f93703050",
+          "description": "Silo Oracle",
+          "decimals": 18,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "tokenSymbol": "USDC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0x3dc21a76d2e722e6b03f8b9b808d4ec38b49b86d": {
+      "configuredPair": "pALPHA / USDC",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0xadbac9a21e392d231e1a3355558e24d12fd6343b",
+      "intendedPair": "pALPHA / USDC",
+      "market": "pALPHA-USDC",
+      "maxLtvOracle": "0xe8c163ba02e589cd6cd3eb738cbd3a13f208621c",
+      "numeraire": "USDC",
+      "priceDescription": "pALPHA / USDC",
+      "provider": "Silo Oracle",
+      "quoteToken": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0x3dc21a76d2e722e6b03f8b9b808d4ec38b49b86d",
+      "solvencyOracle": "0xe8c163ba02e589cd6cd3eb738cbd3a13f208621c",
+      "sourcePath": [
+        {
+          "address": "0xadbac9a21e392d231e1a3355558e24d12fd6343b",
+          "description": "Silo Oracle",
+          "decimals": 18,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xe47e9ba4ea2320a6ed87246d02fd5c38485ed7d1",
+      "tokenSymbol": "pALPHA",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0x632c0d16a9e6d575e06a09c1b5404d9aff784fab": {
+      "configuredPair": "USDC / USDC",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": null,
+      "intendedPair": "USDC / USDC",
+      "market": "APC3M-USDC",
+      "maxLtvOracle": "0xd4d7c169354045256492c2c5a854593f93703050",
+      "numeraire": "USDC",
+      "priceDescription": "USDC / USDC",
+      "provider": "Silo Oracle",
+      "quoteToken": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "sameOracle": true,
+      "side": "silo1",
+      "silo": "0x632c0d16a9e6d575e06a09c1b5404d9aff784fab",
+      "solvencyOracle": "0xd4d7c169354045256492c2c5a854593f93703050",
+      "sourcePath": [
+        {
+          "address": "0xd4d7c169354045256492c2c5a854593f93703050",
+          "description": "Silo Oracle",
+          "decimals": 18,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "tokenSymbol": "USDC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0xa648ab407a8224f4e671d7118dd0db6196040169": {
+      "configuredPair": "USDC / WPROS",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0xecea3a85f4b50fd2f1ac44f93a9546620e7a0d70",
+      "intendedPair": "USDC / WPROS",
+      "market": "USDC-WPROS",
+      "maxLtvOracle": "0xb0bfd6cf3fa69b7b86c114b365590cdd492de85d",
+      "numeraire": "WPROS",
+      "priceDescription": "USDC / WPROS",
+      "provider": "Silo Oracle",
+      "quoteToken": "0x52c48d4213107b20bc583832b0d951fb9ca8f0b0",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xa648ab407a8224f4e671d7118dd0db6196040169",
+      "solvencyOracle": "0xb0bfd6cf3fa69b7b86c114b365590cdd492de85d",
+      "sourcePath": [
+        {
+          "address": "0xecea3a85f4b50fd2f1ac44f93a9546620e7a0d70",
+          "description": "USDC / WPROS",
+          "decimals": 18,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "tokenSymbol": "USDC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0xb2346507c37bb914f0155292fd9c4742a2cd6d25": {
+      "configuredPair": "APC3M / USDC",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0xe07a1f1a35af00fd52f267132dd5f58069362686",
+      "intendedPair": "APC3M / USDC",
+      "market": "APC3M-USDC",
+      "maxLtvOracle": "0xce4de38fc53692511f5a1b7dba4c2be1624a2c8b",
+      "numeraire": "USDC",
+      "priceDescription": "APC3M / USDC",
+      "provider": "Silo Oracle",
+      "quoteToken": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xb2346507c37bb914f0155292fd9c4742a2cd6d25",
+      "solvencyOracle": "0xce4de38fc53692511f5a1b7dba4c2be1624a2c8b",
+      "sourcePath": [
+        {
+          "address": "0xe07a1f1a35af00fd52f267132dd5f58069362686",
+          "description": "Silo Oracle",
+          "decimals": 18,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xec47e6f3ef1e7bc8e00f670ac3d5016798fe44d0",
+      "tokenSymbol": "APC3M",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0xb6720495a1e175c84b0031c1cf8ef50bc5e77c78": {
+      "configuredPair": "USDC / USDC",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0x631286476aeae4640a33e1ebc35b49a0c66d36d0",
+      "intendedPair": "USDC / USDC",
+      "market": "pALPHA-USDC",
+      "maxLtvOracle": "0xf49a95b66b2faced220602bcffdecea9133c9cdb",
+      "numeraire": "USDC",
+      "priceDescription": "USDC / USDC",
+      "provider": "Silo Oracle",
+      "quoteToken": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "sameOracle": true,
+      "side": "silo1",
+      "silo": "0xb6720495a1e175c84b0031c1cf8ef50bc5e77c78",
+      "solvencyOracle": "0xf49a95b66b2faced220602bcffdecea9133c9cdb",
+      "sourcePath": [
+        {
+          "address": "0x631286476aeae4640a33e1ebc35b49a0c66d36d0",
+          "description": "Silo Oracle",
+          "decimals": 18,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "tokenSymbol": "USDC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0xb8fd293932f09ba5146e0184f040b21325ea00e4": {
+      "configuredPair": "pALPHA / USDC",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0x689f1b5124039c4ac49660960c4ef5c297bb204d",
+      "intendedPair": "pALPHA / USDC",
+      "market": "pALPHA-USDC",
+      "maxLtvOracle": "0xc1a7453d61eab94cbbe4acab5a9037af1f946e49",
+      "numeraire": "USDC",
+      "priceDescription": "pALPHA / USDC",
+      "provider": "Silo Oracle",
+      "quoteToken": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "sameOracle": true,
+      "side": "silo0",
+      "silo": "0xb8fd293932f09ba5146e0184f040b21325ea00e4",
+      "solvencyOracle": "0xc1a7453d61eab94cbbe4acab5a9037af1f946e49",
+      "sourcePath": [
+        {
+          "address": "0x689f1b5124039c4ac49660960c4ef5c297bb204d",
+          "description": "Silo Oracle",
+          "decimals": 18,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xe47e9ba4ea2320a6ed87246d02fd5c38485ed7d1",
+      "tokenSymbol": "pALPHA",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0xd677a03f1b5f10968341cdec04c1fa3db0184dde": {
+      "configuredPair": "USDC / USDC",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0xc953784183c4a210f9be685d0879645a1c09cbac",
+      "intendedPair": "USDC / USDC",
+      "market": "pALPHA-USDC",
+      "maxLtvOracle": "0x629b1706b536737b3133deb2f1627c72d8322e57",
+      "numeraire": "USDC",
+      "priceDescription": "USDC / USDC",
+      "provider": "Silo Oracle",
+      "quoteToken": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "sameOracle": true,
+      "side": "silo1",
+      "silo": "0xd677a03f1b5f10968341cdec04c1fa3db0184dde",
+      "solvencyOracle": "0x629b1706b536737b3133deb2f1627c72d8322e57",
+      "sourcePath": [
+        {
+          "address": "0xc953784183c4a210f9be685d0879645a1c09cbac",
+          "description": "Silo Oracle",
+          "decimals": 18,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "tokenSymbol": "USDC",
+      "underlyingAggregator": null,
+      "version": "v3"
+    },
+    "0xd8131b910ea064a83e7c8aa9c9f9f648a81d8e3a": {
+      "configuredPair": "USDC / USDC",
+      "correctOracle": true,
+      "denominatorMatch": true,
+      "innerOracle": "0x17ee509855e586bb6dc8b3dcbf42f368b0f66646",
+      "intendedPair": "USDC / USDC",
+      "market": "APC3M-USDC",
+      "maxLtvOracle": "0x30c9eadf4e77bac74dce441c303ac269190680f7",
+      "numeraire": "USDC",
+      "priceDescription": "USDC / USDC",
+      "provider": "Silo Oracle",
+      "quoteToken": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "sameOracle": true,
+      "side": "silo1",
+      "silo": "0xd8131b910ea064a83e7c8aa9c9f9f648a81d8e3a",
+      "solvencyOracle": "0x30c9eadf4e77bac74dce441c303ac269190680f7",
+      "sourcePath": [
+        {
+          "address": "0x17ee509855e586bb6dc8b3dcbf42f368b0f66646",
+          "description": "Silo Oracle",
+          "decimals": 18,
+          "kind": "unknown"
+        }
+      ],
+      "token": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+      "tokenSymbol": "USDC",
+      "underlyingAggregator": null,
+      "version": "v3"
     }
   },
   "1776": {
@@ -10137,14 +10893,14 @@
     },
     "0xa7ca1b0d4a36db43e344d4cdfc5758f3db7d42b0": {
       "configuredPair": "PEAS / SVA8D",
-      "correctOracle": true,
-      "denominatorMatch": true,
+      "correctOracle": null,
+      "denominatorMatch": null,
       "innerOracle": null,
       "intendedPair": "PEAS / SVA8D",
       "market": "PEAS/USDC",
       "maxLtvOracle": "0xd8d1e589e5a8b154d3b8ca6bb08aadb3596187d1",
       "numeraire": "SVA8D",
-      "priceDescription": "PEAS / SVA8D",
+      "priceDescription": "UNKNOWN",
       "provider": "silo-oracle",
       "quoteToken": "0xf66c3c5661d870a46b0ac1bc7676b03e5f93e4ec",
       "sameOracle": true,
@@ -10369,14 +11125,14 @@
     },
     "0xb1d9a73f7f5f7c06618ca70561945880c661444e": {
       "configuredPair": "PEAS / SVA8D",
-      "correctOracle": true,
-      "denominatorMatch": true,
+      "correctOracle": null,
+      "denominatorMatch": null,
       "innerOracle": null,
       "intendedPair": "PEAS / SVA8D",
       "market": "PEAS/USDC",
       "maxLtvOracle": "0xd8d1e589e5a8b154d3b8ca6bb08aadb3596187d1",
       "numeraire": "SVA8D",
-      "priceDescription": "PEAS / SVA8D",
+      "priceDescription": "UNKNOWN",
       "provider": "silo-oracle",
       "quoteToken": "0xf66c3c5661d870a46b0ac1bc7676b03e5f93e4ec",
       "sameOracle": true,
