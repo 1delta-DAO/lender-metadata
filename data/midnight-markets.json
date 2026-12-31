@@ -82,6 +82,51 @@
       "name": "USD3/USDC - 2026-09-20"
     },
     {
+      "marketId": "0x014c2f54a884441e6a67b64ab2c003239422382a39f0e7b0f43acc6480400c19",
+      "loanToken": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xd59836101fF3B1dfB1Da95BA541A68Ae3d5fD76E",
+          "lltv": "915000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0xB7e9C3d06De5C812E91B6bf366Aa5d6B33662c10",
+          "decimals": 6
+        },
+        {
+          "token": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1813935600",
+      "rcfThreshold": "500000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x55da18c4ab1b10cdf30306549259f18294923e6c98c9fb8e10dde8fbcdeebabb",
+      "tenorSeriesId": "4be5c42a-4f8b-485c-8c89-26c315559841",
+      "listed": true,
+      "name": "PT-USD3-15JUL2027+USDT/USDT - 2027-06-25"
+    },
+    {
       "marketId": "0x022499935b70210ff487ce6747834543819a27c6da5d17bb607428b23a7b6195",
       "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
       "loanDecimals": 6,
@@ -1115,6 +1160,51 @@
       "name": "wstETH+WETH/WETH - 2027-02-26"
     },
     {
+      "marketId": "0x0a764a12ad2f2fc74f3bc906ef53a53bc7dffa765145eb1da284c6fe5cc81c94",
+      "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        },
+        {
+          "token": "0xd59836101fF3B1dfB1Da95BA541A68Ae3d5fD76E",
+          "lltv": "860000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x2E803b1DE0a1b283d2d894f9950C3e77beae7aBF",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1813935600",
+      "rcfThreshold": "300000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x1de1eee903a48b232d6ba4be1cc922b9e5d33d50b934d7c67e380e5350b08e4e",
+      "tenorSeriesId": "2d83581e-283e-41bf-881b-bbcf8f2e0fd0",
+      "listed": true,
+      "name": "USDC+PT-USD3-15JUL2027/USDC - 2027-06-25"
+    },
+    {
       "marketId": "0x0af763fe1e9216b7ecd3d2754acba1c0505f687f1f38b518fbedadceccc0e1ce",
       "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
       "loanDecimals": 6,
@@ -1698,6 +1788,51 @@
       "tenorSeriesId": "07b89ad7-3a89-4325-b43c-aef1406596b5",
       "listed": true,
       "name": "PT-sUSDS-27MAY2027+USDS/USDS - 2027-03-26"
+    },
+    {
+      "marketId": "0x100ba036c5782d9f6c5e200f1a00411ed2ab5eb7914934e980639710c33a2d63",
+      "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        },
+        {
+          "token": "0xd59836101fF3B1dfB1Da95BA541A68Ae3d5fD76E",
+          "lltv": "860000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x2E803b1DE0a1b283d2d894f9950C3e77beae7aBF",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1801234800",
+      "rcfThreshold": "300000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x1de1eee903a48b232d6ba4be1cc922b9e5d33d50b934d7c67e380e5350b08e4e",
+      "tenorSeriesId": "2d83581e-283e-41bf-881b-bbcf8f2e0fd0",
+      "listed": true,
+      "name": "USDC+PT-USD3-15JUL2027/USDC - 2027-01-29"
     },
     {
       "marketId": "0x1060bd608d36e81371834910686335df0b9056e16ea933f8ec60bde24dc2dca4",
@@ -4272,6 +4407,51 @@
       "name": "USDC+WETH/USDC - 2027-03-26"
     },
     {
+      "marketId": "0x2b06865bc9b81d6241a5419999f606113e38cf5a1d0f6c9b1800badb96ac27f4",
+      "loanToken": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xD4F6826ba5888330001AF787E458909De6E27e6f",
+          "lltv": "915000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x5F1f90cA6DA0412E4771a9b603ED8750CA5f1bbD",
+          "decimals": 18
+        },
+        {
+          "token": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1801234800",
+      "rcfThreshold": "500000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0xebb8f1cbeaeb89fb1328ef41eff7cf7c68204725df134ab2dd8889e482419954",
+      "tenorSeriesId": "dbb5a2cd-5a4a-45ae-a75b-fe74e31770b1",
+      "listed": true,
+      "name": "PT-sUSDD-25FEB2027+USDT/USDT - 2027-01-29"
+    },
+    {
       "marketId": "0x2b17899a2db0fffbc94718a09af5681ee794a78d4d2a4d14ed2b5961bc6654f8",
       "loanToken": "0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD",
       "loanDecimals": 18,
@@ -4450,6 +4630,51 @@
       "tenorSeriesId": "9c91420c-e243-4b11-bfb1-ba657ba1590b",
       "listed": true,
       "name": "EURCV+steakUSDC/EURCV - 2027-01-29"
+    },
+    {
+      "marketId": "0x2cbab47d289e4a70b1df60a04b4e9a258142ee5beab07dafee60eeabf82e6ad3",
+      "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0x5B3F63ED08649Da363a1a86bf9aC11cd2a80Ad0A",
+          "lltv": "860000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x113EFAF7836178169eb7B2dE82502DFA300470f0",
+          "decimals": 18
+        },
+        {
+          "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1801234800",
+      "rcfThreshold": "300000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x62d439d2436a310553d952d45eb47e497422be1697a4fdfb666b52723fa92708",
+      "tenorSeriesId": "5584cd5c-278e-4d6e-9f1d-d486cfcda815",
+      "listed": true,
+      "name": "PT-stcUSD-18MAR2027+USDC/USDC - 2027-01-29"
     },
     {
       "marketId": "0x2cdd25997340730ad7f920ce3925f55495ec21ec50df9ce7ba1aeb90bee87855",
@@ -5619,7 +5844,7 @@
       "marketFamilyId": "0x66ae5cbc1d5d3fb514f61f227b1f7d9b209abfffe1a19a29b79773ae96a17b32",
       "tenorSeriesId": "0528dffa-687e-4cc0-963b-6eb08e3e9421",
       "listed": true,
-      "name": "USDC+PT-strUSD-25FEB2027/USDC - 2027-01-29"
+      "name": "USDC+PT-strUSD-25FEB2027/USDC - 2027-01-29 · oracle 8d1a84/26221b"
     },
     {
       "marketId": "0x3874efeaa0ad6f643985e0e9c79fc5b204406866fc5a3758ab1f51c2b2ae3129",
@@ -7108,6 +7333,51 @@
       "name": "AUTO+USDC/USDC - 2027-02-26"
     },
     {
+      "marketId": "0x47520180061a57d735b7c818ecc5cc74b51f1af10d762c43be5eaabf2c098c53",
+      "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0x5B3F63ED08649Da363a1a86bf9aC11cd2a80Ad0A",
+          "lltv": "860000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x113EFAF7836178169eb7B2dE82502DFA300470f0",
+          "decimals": 18
+        },
+        {
+          "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1803654000",
+      "rcfThreshold": "300000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x62d439d2436a310553d952d45eb47e497422be1697a4fdfb666b52723fa92708",
+      "tenorSeriesId": "5584cd5c-278e-4d6e-9f1d-d486cfcda815",
+      "listed": true,
+      "name": "PT-stcUSD-18MAR2027+USDC/USDC - 2027-02-26"
+    },
+    {
       "marketId": "0x47f1345e0a23bd1b554a23f2b9d8ca1cbe63408ea9dc6d07939577a6f09635f4",
       "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
       "loanDecimals": 6,
@@ -7430,6 +7700,51 @@
       "tenorSeriesId": "2f01a7e2-cd9e-4846-8acf-d9a21e9fb86f",
       "listed": true,
       "name": "PYUSD+sUSDe/PYUSD - 2027-02-26"
+    },
+    {
+      "marketId": "0x4a4c42a481576dadb044508967626254311aec5080d4170de3c734e090f0a903",
+      "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0x49080d5e26227B5c98e0662A7498A9Dd60c56b06",
+          "lltv": "915000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x32b4b9a7Ea0Cd6e551A83fEb108132F6C95DB1B4",
+          "decimals": 18
+        },
+        {
+          "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1806073200",
+      "rcfThreshold": "500000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x684d48470796a2b7632eef7bef98098a4d0c54e50fddf53ff48ebd9cef2ab3ff",
+      "tenorSeriesId": "abe1970c-b808-4f83-9a26-8a17e8a3ea68",
+      "listed": true,
+      "name": "PT-sUSDS-27MAY2027+USDC/USDC - 2027-03-26"
     },
     {
       "marketId": "0x4afa35a69914456327cf6eef01252601068262171573ffbd4f4c2c807bb7158e",
@@ -9521,6 +9836,51 @@
       "name": "AUSD+PST/AUSD - 2027-02-26"
     },
     {
+      "marketId": "0x5ea4eacc29f3ba4cb54edcb908f6ce88ff87a842d9dbf506b4727e0e5ec6c290",
+      "loanToken": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xd59836101fF3B1dfB1Da95BA541A68Ae3d5fD76E",
+          "lltv": "915000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0xB7e9C3d06De5C812E91B6bf366Aa5d6B33662c10",
+          "decimals": 6
+        },
+        {
+          "token": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1806073200",
+      "rcfThreshold": "500000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x55da18c4ab1b10cdf30306549259f18294923e6c98c9fb8e10dde8fbcdeebabb",
+      "tenorSeriesId": "4be5c42a-4f8b-485c-8c89-26c315559841",
+      "listed": true,
+      "name": "PT-USD3-15JUL2027+USDT/USDT - 2027-03-26"
+    },
+    {
       "marketId": "0x5ee208af1419e9863094c00ee50b21314b7b532eb00527222bb63e7c8300632b",
       "loanToken": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
       "loanDecimals": 6,
@@ -9654,6 +10014,51 @@
       "tenorSeriesId": "6061f4c3-a6a8-447b-95b7-62ce4d08ebba",
       "listed": true,
       "name": "RLUSD+FXRP/RLUSD - 2027-01-29"
+    },
+    {
+      "marketId": "0x6009a871daad24594ae4d6852e56b6d53ee1e4083926c0312d05e26f8dc45d3f",
+      "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        },
+        {
+          "token": "0xd59836101fF3B1dfB1Da95BA541A68Ae3d5fD76E",
+          "lltv": "860000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x2E803b1DE0a1b283d2d894f9950C3e77beae7aBF",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1803654000",
+      "rcfThreshold": "300000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x1de1eee903a48b232d6ba4be1cc922b9e5d33d50b934d7c67e380e5350b08e4e",
+      "tenorSeriesId": "2d83581e-283e-41bf-881b-bbcf8f2e0fd0",
+      "listed": true,
+      "name": "USDC+PT-USD3-15JUL2027/USDC - 2027-02-26"
     },
     {
       "marketId": "0x603a3bdce5ab9b4ef22114389c07cde3b8c96ae6cacbc7fc0af64e42aa1963e6",
@@ -14581,6 +14986,51 @@
       "name": "sUSDat+USDT/USDT - 2027-03-26"
     },
     {
+      "marketId": "0x953c6861fca58f8bfc01e77a71037d69e154581eea4b9cd5d12b7b64eb800ff4",
+      "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0x49080d5e26227B5c98e0662A7498A9Dd60c56b06",
+          "lltv": "915000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x32b4b9a7Ea0Cd6e551A83fEb108132F6C95DB1B4",
+          "decimals": 18
+        },
+        {
+          "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1803654000",
+      "rcfThreshold": "500000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x684d48470796a2b7632eef7bef98098a4d0c54e50fddf53ff48ebd9cef2ab3ff",
+      "tenorSeriesId": "abe1970c-b808-4f83-9a26-8a17e8a3ea68",
+      "listed": true,
+      "name": "PT-sUSDS-27MAY2027+USDC/USDC - 2027-02-26"
+    },
+    {
       "marketId": "0x95ad7af42ca33d2ff458f2a8216d3717ed0edf3573f72869b442814294c463b3",
       "loanToken": "0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD",
       "loanDecimals": 18,
@@ -15972,6 +16422,51 @@
       "tenorSeriesId": "f29f9a62-0a5d-4772-bb61-625b429fe59f",
       "listed": true,
       "name": "WETH+cbBTC/WETH - 2027-02-26 · Ethereum"
+    },
+    {
+      "marketId": "0xa3c6a8c1e5590458a233e9d17759630538aad17f6db878353b913fd39c266d2a",
+      "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0x49080d5e26227B5c98e0662A7498A9Dd60c56b06",
+          "lltv": "915000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x32b4b9a7Ea0Cd6e551A83fEb108132F6C95DB1B4",
+          "decimals": 18
+        },
+        {
+          "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1801234800",
+      "rcfThreshold": "500000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x684d48470796a2b7632eef7bef98098a4d0c54e50fddf53ff48ebd9cef2ab3ff",
+      "tenorSeriesId": "abe1970c-b808-4f83-9a26-8a17e8a3ea68",
+      "listed": true,
+      "name": "PT-sUSDS-27MAY2027+USDC/USDC - 2027-01-29"
     },
     {
       "marketId": "0xa3fb72b2a55509799c17245b608f2aa7bc7848a894030a7d1505bed4e2e4797d",
@@ -18306,6 +18801,51 @@
       "name": "USDC+siUSD/USDC - 2027-03-26"
     },
     {
+      "marketId": "0xb97f6ff830db95d060e163333edf6c3f73b05350378b2a65412293fa22431c7c",
+      "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        },
+        {
+          "token": "0xe987Aa6F6e5444cDaa126f987B08f4de47594112",
+          "lltv": "860000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x91b683FF1FEfE24B817FA0B2935202afcA267D56",
+          "decimals": 18
+        }
+      ],
+      "maturity": "1801234800",
+      "rcfThreshold": "300000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x0443935d4438bc500b9a1685ec6d4b10832928717ad1c534fdc546047fab2e65",
+      "tenorSeriesId": "d592247e-b3f7-41a5-a13c-b961a78d23a2",
+      "listed": true,
+      "name": "USDC+PT-strUSD-25FEB2027/USDC - 2027-01-29 · oracle 8d1a84/91b683"
+    },
+    {
       "marketId": "0xba0f1872cc644459f536f48c3c5dbaa2de6662e17d47b28e3daaf61fed02b496",
       "loanToken": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
       "loanDecimals": 6,
@@ -18349,6 +18889,51 @@
       "tenorSeriesId": "463a12f3-cdfa-4b32-a749-0a01e8e61690",
       "listed": true,
       "name": "WETH+USDT/USDT - 2027-01-29"
+    },
+    {
+      "marketId": "0xba5397d688d34e24655578420eb514c0faa5836cf13defc1a796a3079f0f6d39",
+      "loanToken": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xd59836101fF3B1dfB1Da95BA541A68Ae3d5fD76E",
+          "lltv": "915000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0xB7e9C3d06De5C812E91B6bf366Aa5d6B33662c10",
+          "decimals": 6
+        },
+        {
+          "token": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1801234800",
+      "rcfThreshold": "500000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x55da18c4ab1b10cdf30306549259f18294923e6c98c9fb8e10dde8fbcdeebabb",
+      "tenorSeriesId": "4be5c42a-4f8b-485c-8c89-26c315559841",
+      "listed": true,
+      "name": "PT-USD3-15JUL2027+USDT/USDT - 2027-01-29"
     },
     {
       "marketId": "0xba851c7900112e1baf83a5d09cc0a2fe8b75938168af286842d9f22f17835a66",
@@ -18952,6 +19537,51 @@
       "tenorSeriesId": "3ec3f4fd-f5d8-4dd7-aec7-33f1dc0f7fb0",
       "listed": true,
       "name": "AUSD+PST/AUSD - 2027-06-25"
+    },
+    {
+      "marketId": "0xbebec56bd3dad7400971c180f22ded8adea1d5f7359b415e4c5605500f060c63",
+      "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        },
+        {
+          "token": "0xd59836101fF3B1dfB1Da95BA541A68Ae3d5fD76E",
+          "lltv": "860000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x2E803b1DE0a1b283d2d894f9950C3e77beae7aBF",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1806073200",
+      "rcfThreshold": "300000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x1de1eee903a48b232d6ba4be1cc922b9e5d33d50b934d7c67e380e5350b08e4e",
+      "tenorSeriesId": "2d83581e-283e-41bf-881b-bbcf8f2e0fd0",
+      "listed": true,
+      "name": "USDC+PT-USD3-15JUL2027/USDC - 2027-03-26"
     },
     {
       "marketId": "0xbef5b768bba97f4a9dd2960085a7d4be2b743f9f175b8838fbd5721e163fb1dc",
@@ -20587,6 +21217,51 @@
       "tenorSeriesId": "d6d53bf8-907a-472c-95a4-b41cd77754ee",
       "listed": true,
       "name": "USDC+cbBTC/USDC - 2026-12-25 · Ethereum"
+    },
+    {
+      "marketId": "0xcf5ebfde56df549a2f4f6fa7a10421af80a41a7edf7b8fa79d0f7c1777f30ba9",
+      "loanToken": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0xd59836101fF3B1dfB1Da95BA541A68Ae3d5fD76E",
+          "lltv": "915000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0xB7e9C3d06De5C812E91B6bf366Aa5d6B33662c10",
+          "decimals": 6
+        },
+        {
+          "token": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x8d1A84515B54C58bAc3b18315B6b1f17dA5cf6ca",
+          "decimals": 6
+        }
+      ],
+      "maturity": "1803654000",
+      "rcfThreshold": "500000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x55da18c4ab1b10cdf30306549259f18294923e6c98c9fb8e10dde8fbcdeebabb",
+      "tenorSeriesId": "4be5c42a-4f8b-485c-8c89-26c315559841",
+      "listed": true,
+      "name": "PT-USD3-15JUL2027+USDT/USDT - 2027-02-26"
     },
     {
       "marketId": "0xcf7b9b24958ba4add3d758347b8e265943c8d44a9c108e0ddb26a0551db59d8f",
@@ -38363,6 +39038,51 @@
       "name": "TESTRWA/TESTUSD - 2026-10-09"
     },
     {
+      "marketId": "0xa3bf4b67e91b15ed5fc1d269e5b64cb490faa77bc4f6284d92f1bedb9127dbf9",
+      "loanToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x4429112b3C00b40Cf295db81cfcdE39d7d5ADC1d",
+          "decimals": 6
+        },
+        {
+          "token": "0xD0a3FdC6c4D8C427DC57402c837f99942C65a7A8",
+          "lltv": "860000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x660f105b248Ffaf05A8bdFA375088736aE4eDB6D",
+          "decimals": 18
+        }
+      ],
+      "maturity": "1801234800",
+      "rcfThreshold": "3000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x10bb6ccafc57e599afb8721c9f8cdedbb8e5400485e43a592cb6e2e9921a3644",
+      "tenorSeriesId": "550cae55-1e75-4c10-aaa0-7074596e2951",
+      "listed": true,
+      "name": "USDC+PT-USD3-25MAR2027/USDC - 2027-01-29"
+    },
+    {
       "marketId": "0xa562d86f7efa50d4edcbd80dff9f6ff571cba9fc946b30fd2bcbcf8f1fb41e91",
       "loanToken": "0x4750ECf0f135e4fAEc92c8aC452d216b767cBDaC",
       "loanDecimals": 6,
@@ -42277,61 +42997,6 @@
       "name": "yoETH+WETH/WETH - 2027-02-26"
     },
     {
-      "marketId": "0xdc209b64f909313bd3f54133ac5716a0a3ea03f7faa6332f75d906de16bd2893",
-      "loanToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-      "loanDecimals": 6,
-      "collateralParams": [
-        {
-          "token": "0x4200000000000000000000000000000000000006",
-          "lltv": "860000000000000000",
-          "liquidationCursor": "300000000000000000",
-          "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
-          "decimals": 18
-        },
-        {
-          "token": "0xe690a58EF52854513462745237F6A213a0d54dF1",
-          "lltv": "980000000000000000",
-          "liquidationCursor": "300000000000000000",
-          "oracle": "0x784519B1b59A1e1498f077066bB9336672bcc3EE",
-          "decimals": 18,
-          "collateralVault": "0xe690a58EF52854513462745237F6A213a0d54dF1",
-          "collateralVaultGated": true,
-          "collateralVaultSource": {
-            "kind": "morpho-blue",
-            "morpho": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
-            "marketId": "0x8793cf302b8ffd655ab97bd1c695dbd967807e8367a65cb2f4edaf1380ba1bda",
-            "performanceFee": "0",
-            "managementFee": "0"
-          }
-        }
-      ],
-      "maturity": "1798210800",
-      "rcfThreshold": "3000000000",
-      "enterGate": "0x0000000000000000000000000000000000000000",
-      "liquidatorGate": "0x0000000000000000000000000000000000000000",
-      "gating": {
-        "enter": "open",
-        "liquidator": "open",
-        "enterGate": "0x0000000000000000000000000000000000000000",
-        "liquidatorGate": "0x0000000000000000000000000000000000000000"
-      },
-      "settlementFeeCbp": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "continuousFee": "0",
-      "marketFamilyId": "0x0a388bd87704c06817fe94b0b1ba372ca921634e40e13d93978ecc84b16da389",
-      "tenorSeriesId": "c3e775ae-8d49-46f8-91cc-658f233533ed",
-      "listed": false,
-      "deprecatedAt": "1793042417",
-      "name": "WETH+vUSDC/USDC - 2026-12-25"
-    },
-    {
       "marketId": "0xddacae31a5a0d5a0cef4486b2cc5e1fb2e6a46618823ab39613defb6c4ac9c5d",
       "loanToken": "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
       "loanDecimals": 6,
@@ -43452,6 +44117,51 @@
       "tenorSeriesId": "fcb5e353-915b-4e73-abe2-a4348ff23c72",
       "listed": true,
       "name": "USDC+cbADA/USDC - 2027-02-26"
+    },
+    {
+      "marketId": "0xeec13e4f12dff00b39cd2508d17273c1495bdd6e91d4d7b7f63a5874524e972c",
+      "loanToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "loanDecimals": 6,
+      "collateralParams": [
+        {
+          "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "lltv": "980000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x4429112b3C00b40Cf295db81cfcdE39d7d5ADC1d",
+          "decimals": 6
+        },
+        {
+          "token": "0xD0a3FdC6c4D8C427DC57402c837f99942C65a7A8",
+          "lltv": "860000000000000000",
+          "liquidationCursor": "300000000000000000",
+          "oracle": "0x660f105b248Ffaf05A8bdFA375088736aE4eDB6D",
+          "decimals": 18
+        }
+      ],
+      "maturity": "1803654000",
+      "rcfThreshold": "3000000000",
+      "enterGate": "0x0000000000000000000000000000000000000000",
+      "liquidatorGate": "0x0000000000000000000000000000000000000000",
+      "gating": {
+        "enter": "open",
+        "liquidator": "open",
+        "enterGate": "0x0000000000000000000000000000000000000000",
+        "liquidatorGate": "0x0000000000000000000000000000000000000000"
+      },
+      "settlementFeeCbp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "continuousFee": "0",
+      "marketFamilyId": "0x10bb6ccafc57e599afb8721c9f8cdedbb8e5400485e43a592cb6e2e9921a3644",
+      "tenorSeriesId": "550cae55-1e75-4c10-aaa0-7074596e2951",
+      "listed": true,
+      "name": "USDC+PT-USD3-25MAR2027/USDC - 2027-02-26"
     },
     {
       "marketId": "0xf143e713e6007fe1e8c4b305d5fb0e587681cc0ce846dc9f38bb15c1480646c3",
