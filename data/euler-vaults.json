@@ -3743,7 +3743,8 @@
       },
       {
         "underlying": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
-        "vault": "0x3c089C265A86eCFB9BA6D5a3EFBE27eABa29E6c4"
+        "vault": "0x3c089C265A86eCFB9BA6D5a3EFBE27eABa29E6c4",
+        "fixedRate": true
       },
       {
         "underlying": "0x8236a87084f8B84306f72007F36F2618A5634494",
@@ -3791,11 +3792,13 @@
       },
       {
         "underlying": "0xF91F3Ad09B7f93746f8Fe3835A6626E2A8E7b735",
-        "vault": "0x17bFe3915b46600cA3EE89D7494a23B5394102B3"
+        "vault": "0x17bFe3915b46600cA3EE89D7494a23B5394102B3",
+        "fixedRate": true
       },
       {
         "underlying": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
-        "vault": "0x32FB208E390d49A0FA70c22d0625bD4B6Ba460e5"
+        "vault": "0x32FB208E390d49A0FA70c22d0625bD4B6Ba460e5",
+        "fixedRate": true
       },
       {
         "underlying": "0xfEFC603f5049385b01c3c32696434c433547157D",
@@ -3815,11 +3818,13 @@
       },
       {
         "underlying": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
-        "vault": "0x19f5f9Adbb01c05299d9b9ebA4Ab304a17598999"
+        "vault": "0x19f5f9Adbb01c05299d9b9ebA4Ab304a17598999",
+        "fixedRate": true
       },
       {
         "underlying": "0xdC035D45d973E3EC169d2276DDab16f1e407384F",
-        "vault": "0x52DB6a4c6278988873FD91Ee36050f3cAA314f46"
+        "vault": "0x52DB6a4c6278988873FD91Ee36050f3cAA314f46",
+        "fixedRate": true
       }
     ],
     "10": [
@@ -8538,7 +8543,8 @@
       },
       {
         "underlying": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-        "vault": "0x001B992E48e8d29fFf1b6B635B63CdeB02E34e4c"
+        "vault": "0x001B992E48e8d29fFf1b6B635B63CdeB02E34e4c",
+        "fixedRate": true
       },
       {
         "underlying": "0x08Bf8bA59424bF3631F16BAA3488D65D7d0423FA",
@@ -10005,7 +10011,8 @@
       },
       {
         "underlying": "0x4B55c3dA812CA524cF2994349730D3F37a8891Bd",
-        "vault": "0x04cBe8af58fe0b4D245d153FB9331ff680845803"
+        "vault": "0x04cBe8af58fe0b4D245d153FB9331ff680845803",
+        "fixedRate": true
       },
       {
         "underlying": "0xDb1A79026BA57e67C0e769E8bE8318FDCacbc909",
@@ -10041,19 +10048,23 @@
       },
       {
         "underlying": "0x98B41A04a1eAEed0C4bfaC33e23777e7dD1dF9ce",
-        "vault": "0x349fce71A7bd4D33Ed880D9677D087b52a3A2eB6"
+        "vault": "0x349fce71A7bd4D33Ed880D9677D087b52a3A2eB6",
+        "fixedRate": true
       },
       {
         "underlying": "0x809b898C7B55cabB305C2DcdA4BEeaeD95DAFb80",
-        "vault": "0x5099f0c9b9030fD439ed312F44c882ab651c0825"
+        "vault": "0x5099f0c9b9030fD439ed312F44c882ab651c0825",
+        "fixedRate": true
       },
       {
         "underlying": "0x923C30e0E9bE33DCA4D9e6c7C055B132Bab78B47",
-        "vault": "0xAf8cEF6DF7c35FA9E8f4Dc06441DcF6b7c12fee3"
+        "vault": "0xAf8cEF6DF7c35FA9E8f4Dc06441DcF6b7c12fee3",
+        "fixedRate": true
       },
       {
         "underlying": "0x0EE2b4C14e7d3016db60A25241D656A7CFb1d12b",
-        "vault": "0x86CF5B6741350114950AAD16753E661e4B2d5129"
+        "vault": "0x86CF5B6741350114950AAD16753E661e4B2d5129",
+        "fixedRate": true
       },
       {
         "underlying": "0x10FE806857055D3b5ae00d2EAbAFd3e61F0E89aA",
@@ -10165,7 +10176,8 @@
       },
       {
         "underlying": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
-        "vault": "0xf93845D8601614789ac95354eBeD766F41e9CA95"
+        "vault": "0xf93845D8601614789ac95354eBeD766F41e9CA95",
+        "fixedRate": true
       },
       {
         "underlying": "0x3d02Da6B2ECDf8dBFB32143C703b1E864Fb4B0aA",
@@ -10213,7 +10225,8 @@
       },
       {
         "underlying": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
-        "vault": "0x5F1CF347132c50A289A0565fBA3d4467abCBF918"
+        "vault": "0x5F1CF347132c50A289A0565fBA3d4467abCBF918",
+        "fixedRate": true
       },
       {
         "underlying": "0xaBa5e0C80e9f58E391214689fB342049C0d31892",
@@ -10221,7 +10234,8 @@
       },
       {
         "underlying": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
-        "vault": "0xC008349b206f5457F8Ed9d0FAFAdF2A1A48e31fe"
+        "vault": "0xC008349b206f5457F8Ed9d0FAFAdF2A1A48e31fe",
+        "fixedRate": true
       },
       {
         "underlying": "0x943BF64D566c32A2Bcd41AC92FB63C111cC9De8f",
@@ -10233,7 +10247,8 @@
       },
       {
         "underlying": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
-        "vault": "0x65A66AF68B5A6baCd6Ae5Ae0691E921cA0098490"
+        "vault": "0x65A66AF68B5A6baCd6Ae5Ae0691E921cA0098490",
+        "fixedRate": true
       },
       {
         "underlying": "0x943BF64D566c32A2Bcd41AC92FB63C111cC9De8f",
@@ -10245,7 +10260,8 @@
       },
       {
         "underlying": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
-        "vault": "0x8ED4c3ac9c52ff8747B678848e84FC1ddACc758C"
+        "vault": "0x8ED4c3ac9c52ff8747B678848e84FC1ddACc758C",
+        "fixedRate": true
       },
       {
         "underlying": "0xb000a067d068e58CfbF1e78D061B5f4653f5234A",
@@ -10277,7 +10293,8 @@
       },
       {
         "underlying": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
-        "vault": "0x1296b5d145CC0F54C23896F37570D477e22EF9Ec"
+        "vault": "0x1296b5d145CC0F54C23896F37570D477e22EF9Ec",
+        "fixedRate": true
       },
       {
         "underlying": "0x943BF64D566c32A2Bcd41AC92FB63C111cC9De8f",
