@@ -1,29 +1,6 @@
 {
   "1": [
     {
-      "termRepoId": "0x021ad7edbc4a4dfca683a6747d0bf6fc4d803d1ac3422cee7b740a659b7f3fb6",
-      "servicer": "0x11b579d711277595ef320749a080cde67a78bce8",
-      "repoToken": "0x351d0f3899d075c5f49eafcc4cbed47e1efaba4c",
-      "collateralManager": "0x676b6583149e14986e41aaca8a18cd67f238a20c",
-      "purchaseToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-      "loanDecimals": 6,
-      "collateralParams": [
-        {
-          "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
-          "maintenanceRatio": "1250000000000000000",
-          "initialRatio": "1500000000000000000",
-          "decimals": 8,
-          "liquidatedDamages": "80000000000000000"
-        }
-      ],
-      "maturity": "1798041600",
-      "redemptionTimestamp": "1798128000",
-      "name": "USDC / cbBTC — 2026-12-23",
-      "endOfRepurchaseWindow": "1798124400",
-      "redemptionValue": "1000000000000000000",
-      "servicingFee": "0"
-    },
-    {
       "termRepoId": "0x0f9f299ea81831b6f203169364c7d85b0d081cacdf2f9222f54395ac0922fd85",
       "servicer": "0xe43795d5fbd1fb537f7a3d24a5d7dd6b406d8c8e",
       "repoToken": "0x17243b8516565128df8591abd733e584c0211a85",
@@ -158,29 +135,6 @@
       "redemptionTimestamp": "1800633600",
       "name": "USDC / strUSD — 2027-01-21",
       "endOfRepurchaseWindow": "1800630000",
-      "redemptionValue": "1000000000000000000",
-      "servicingFee": "0"
-    },
-    {
-      "termRepoId": "0x40bebcd1ac924dd7a00f45947fdb345e76c4772d377d33e13c9e829a1fc08996",
-      "servicer": "0xd41e6980c4df047c91796440c8b675c6e7c80aec",
-      "repoToken": "0xa5ec8a40872dc36757178235dfe2b3a4fb8f040c",
-      "collateralManager": "0x2a03fd33eed5a767932ff6c63d3977b5442ab9e4",
-      "purchaseToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-      "loanDecimals": 6,
-      "collateralParams": [
-        {
-          "token": "0x68749665ff8d2d112fa859aa293f07a622782f38",
-          "maintenanceRatio": "1333333333333000000",
-          "initialRatio": "1500000000000000000",
-          "decimals": 6,
-          "liquidatedDamages": "80000000000000000"
-        }
-      ],
-      "maturity": "1798041600",
-      "redemptionTimestamp": "1798128000",
-      "name": "USDC / XAUt — 2026-12-23",
-      "endOfRepurchaseWindow": "1798124400",
       "redemptionValue": "1000000000000000000",
       "servicingFee": "0"
     },
